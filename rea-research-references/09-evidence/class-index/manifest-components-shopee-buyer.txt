@@ -1,0 +1,999 @@
+# AndroidManifest component inventory — shopee-buyer
+# Generated: 2026-12-16T02:44:40.135Z
+# Source: 09-evidence/raw/shopee-buyer/android-package.json
+# Generator: 09-evidence/tools/extract-manifest-components.mjs
+# Package: com.shopee.id 3.87.12
+# Scope: base APK manifest only; split APKs carry separate manifests.
+
+## Counts
+activity_total=315
+activity-alias_total=165
+service_total=41
+receiver_total=37
+provider_total=10
+activity_exported=16
+activity-alias_exported=5
+service_exported=5
+receiver_exported=12
+provider_exported=2
+activity_including_alias=480
+intent_filter_blocks=50
+
+## Application
+application.name=com.shopee.app.application.ShopeeApplication_
+application.theme=@style/ShopeeTheme
+application.label=@string/sp_icon_name
+application.networkSecurityConfig=@xml/network_security_config
+application.allowBackup=false
+application.largeHeap=true
+application.extractNativeLibs=true
+application.appComponentFactory=androidx.core.app.CoreComponentFactory
+application.requestLegacyExternalStorage=true
+
+## Launcher activities (MAIN + LAUNCHER)
+LAUNCHER com.shopee.app.biz.home.ui.home.HomeActivity
+
+## Exported components
+ACTIVITY com.shopee.app.biz.home.ui.home.HomeActivity
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.google.GooglePaymentProxyActivity
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.ProxyActivity
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.WebAuthnProxyActivity
+ACTIVITY com.shopee.app.biz.sra.impl.imagesearch.RnImageSearchProxyActivity
+ACTIVITY com.facebook.CustomTabActivity
+ACTIVITY com.google.android.gms.tagmanager.TagManagerPreviewActivity
+ACTIVITY com.shopee.demoluban.portal.block.BlockTestActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.MoveTaskToBackActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivity12
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivityNew
+ACTIVITY com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity
+ACTIVITY com.shopee.datacollection.ui.settings.UserConsentSettingActivity
+ACTIVITY com.shopee.datacollection.ui.settings.RecommendationSettingsActivity
+ACTIVITY ai.migoo.embed.MigooDeepLinkActivity
+ACTIVITY-ALIAS com.shopee.app.ui.home.HomeActivity_
+ACTIVITY-ALIAS com.shopee.app.ui.proxy.GooglePaymentProxyActivity
+ACTIVITY-ALIAS com.shopee.app.ui.proxy.ProxyActivity
+ACTIVITY-ALIAS com.shopee.app.ui.proxy.WebAuthnProxyActivity
+ACTIVITY-ALIAS com.shopee.app.ui.search.RnImageSearchProxyActivity
+SERVICE androidx.work.impl.background.systemjob.SystemJobService permission=android.permission.BIND_JOB_SERVICE
+SERVICE com.shopee.app.biz.noti.impl.pushnotification.fcm.ShopeeFcmMessageService
+SERVICE com.google.android.play.core.assetpacks.AssetPackExtractionService
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+SERVICE com.shopee.inappcall.connectionservice.ShopeeConnectionService permission=android.permission.BIND_TELECOM_CONNECTION_SERVICE
+RECEIVER androidx.profileinstaller.ProfileInstallReceiver permission=android.permission.DUMP
+RECEIVER androidx.work.impl.diagnostics.DiagnosticsReceiver permission=android.permission.DUMP
+RECEIVER com.shopee.app.apm.autotest.rn.filesystem.control.FileSystemReceiver permission=android.permission.DUMP
+RECEIVER com.shopee.app.container.dre.instantmodule.drenotification.DREPushNotificationBootEventReceiver
+RECEIVER com.dieam.reactnativepushnotification.modules.RNPushNotificationBootEventReceiver
+RECEIVER com.shopee.app.infra.tracker.util.ShopeeInstallReceiver
+RECEIVER com.appsflyer.MultipleInstallBroadcastReceiver
+RECEIVER com.google.firebase.iid.FirebaseInstanceIdReceiver permission=com.google.android.c2dm.permission.SEND
+RECEIVER com.shopee.addon.widgetcheckin.receiver.UpdateWidgetReceiver
+RECEIVER com.shopee.addon.wacodelistener.impl.WhatsAppOtpReceiver
+RECEIVER com.shopee.app.application.tracking.TrackerDebugControlReceiver permission=android.permission.DUMP
+RECEIVER com.shopee.app.biz.user.ui.auth.phone.SmsOtpReceiver
+PROVIDER com.shopee.app.commonbiz.multiapps.api.InfoContentProvider
+PROVIDER com.facebook.FacebookContentProvider
+
+## Activity-alias entries
+ALIAS com.shopee.app.ui.home.HomeActivity_ target=com.shopee.app.biz.home.ui.home.HomeActivity exported=true
+ALIAS com.shopee.app.ui.proxy.GooglePaymentProxyActivity target=com.shopee.app.biz.deeplink.impl.proxy.google.GooglePaymentProxyActivity exported=true
+ALIAS com.shopee.app.ui.proxy.ProxyActivity target=com.shopee.app.biz.deeplink.impl.proxy.ProxyActivity exported=true
+ALIAS com.shopee.app.ui.proxy.CustomTabProxyActivity target=com.shopee.app.biz.deeplink.impl.proxy.CustomTabProxyActivity exported=false
+ALIAS com.shopee.app.ui.proxy.WebAuthnProxyActivity target=com.shopee.app.biz.deeplink.impl.proxy.WebAuthnProxyActivity exported=true
+ALIAS com.shopee.app.ui.drawer.DrawerActivity target=com.shopee.app.commonbiz.drawer.impl.DrawerActivity exported=unspecified
+ALIAS com.shopee.app.ui.tutorial.TutorialActivity_ target=com.shopee.app.biz.home.ui.tutorial.TutorialActivity exported=false
+ALIAS com.shopee.app.ui.setting.about.sharelog.ShareLogActivity target=com.shopee.app.biz.launch.impl.ui.setting.about.sharelog.ShareLogActivity exported=unspecified
+ALIAS com.shopee.app.ui.notification.activity.ActivityActivity_ target=com.shopee.app.biz.noti.impl.ui.notification.activity.ActivityActivity exported=unspecified
+ALIAS com.shopee.app.ui.notification.actionbox.ActionBoxActivity_ target=com.shopee.app.biz.noti.impl.ui.notification.actionbox.ActionBoxActivity exported=unspecified
+ALIAS com.shopee.app.ui.notification.setting.NotificationBatchActivity_ target=com.shopee.app.biz.noti.impl.ui.notification.setting.NotificationBatchActivity exported=unspecified
+ALIAS com.shopee.app.ui.notification.setting.notificationsound.NotificationSoundsActivity_ target=com.shopee.app.biz.noti.impl.ui.notification.setting.notificationsound.NotificationSoundsActivity exported=unspecified
+ALIAS com.shopee.app.ui.setting.emailnotification.EmailNotificationActivity_ target=com.shopee.app.biz.noti.impl.ui.setting.emailnotification.EmailNotificationActivity exported=unspecified
+ALIAS com.shopee.app.ui.maps.BBMapLocationActivity target=com.shopee.app.biz.shopeecommonbiz.ui.maps.BBMapLocationActivity exported=unspecified
+ALIAS com.shopee.app.ui.maps.BBMapLocationActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.maps.BBMapLocationActivity exported=unspecified
+ALIAS com.shopee.app.camera.MakePhotoActivity target=com.shopee.app.biz.shopeecommonbiz.camera.MakePhotoActivity exported=unspecified
+ALIAS com.shopee.app.camera.MakePhotoActivity_ target=com.shopee.app.biz.shopeecommonbiz.camera.MakePhotoActivity exported=unspecified
+ALIAS com.shopee.app.ui.scanner.ScannerActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.scanner.ScannerActivity exported=unspecified
+ALIAS com.shopee.app.ui.photo.PhotoProxyActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.photo.PhotoProxyActivity exported=unspecified
+ALIAS com.shopee.app.react.util.image.ReactPhotoProxyActivity_ target=com.shopee.app.biz.shopeecommonbiz.react.util.image.ReactPhotoProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.image.ImageBrowserActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.image.ImageBrowserActivity exported=unspecified
+ALIAS com.shopee.app.ui.video.VideoViewerActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.video.VideoViewerActivity exported=unspecified
+ALIAS com.shopee.app.ui.video.trim.VideoTrimActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.video.trim.VideoTrimActivity exported=unspecified
+ALIAS com.shopee.app.ui.gallery.GalleryBrowserActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.gallery.GalleryBrowserActivity exported=unspecified
+ALIAS com.shopee.app.ui.image.editor.ImageEditorActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.image.editor.ImageEditorActivity exported=unspecified
+ALIAS com.shopee.app.ui.gallery.GalleryActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.gallery.GalleryActivity exported=unspecified
+ALIAS com.shopee.app.ui.gallery.instagram.InstagramGalleryActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.gallery.instagram.InstagramGalleryActivity exported=unspecified
+ALIAS com.shopee.app.ui.image.crop.CropActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.image.crop.CropActivity exported=unspecified
+ALIAS com.shopee.app.ui.image.icimage.IcImagePreviewActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.image.icimage.IcImagePreviewActivity exported=unspecified
+ALIAS com.shopee.app.ui.filepreview.FilePreviewActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.filepreview.FilePreviewActivity exported=unspecified
+ALIAS com.shopee.app.ui.inspect.TranslationInspectActivity target=com.shopee.app.biz.shopeecommonbiz.ui.inspect.TranslationInspectActivity exported=unspecified
+ALIAS com.shopee.app.ui.setting.about.AboutActivity target=com.shopee.app.biz.shopeecommonbiz.biz.commonbiz.ui.about.AboutActivity exported=unspecified
+ALIAS com.shopee.app.ui.setting.about.dynamictranslation.DynamicTranslationResourceVersionsActivity_ target=com.shopee.app.biz.shopeecommonbiz.ui.setting.about.dynamictranslation.DynamicTranslationResourceVersionsActivity exported=unspecified
+ALIAS com.shopee.app.ui.setting.deviceinfo.DeviceInfoActivity target=com.shopee.app.biz.shopeecommonbiz.ui.setting.deviceinfo.DeviceInfoActivity exported=unspecified
+ALIAS com.shopee.app.ui.search.RnImageSearchProxyActivity target=com.shopee.app.biz.sra.impl.imagesearch.RnImageSearchProxyActivity exported=true
+ALIAS com.shopee.app.plugin.df.DynamicFeatureLoadingActivity_ target=com.shopee.app.plugin.df.DynamicFeatureLoadingActivity exported=unspecified
+ALIAS com.shopee.app.dre.codepush.task.SafeModeDREActivity target=com.shopee.app.container.dre.codepush.task.SafeModeDREActivity exported=unspecified
+ALIAS com.shopee.app.dre.DREDebugActivity target=com.shopee.app.container.dre.DREDebugActivity exported=unspecified
+ALIAS com.shopee.app.dre.codepush.debug.CodePushDebugActivity target=com.shopee.app.container.dre.codepush.debug.CodePushDebugActivity exported=unspecified
+ALIAS com.shopee.app.dre.codepush.debug.CodePushFileOperationActivity target=com.shopee.app.container.dre.codepush.debug.CodePushFileOperationActivity exported=unspecified
+ALIAS com.shopee.app.dre.codepush.debug.CodePushPreferenceOperationActivity target=com.shopee.app.container.dre.codepush.debug.CodePushPreferenceOperationActivity exported=unspecified
+ALIAS com.shopee.app.dre.codepush.debug.CodePushMMKVOperationActivity target=com.shopee.app.container.dre.codepush.debug.CodePushMMKVOperationActivity exported=unspecified
+ALIAS com.shopee.app.dre.DRESinglePageActivity target=com.shopee.app.container.dre.DRESinglePageActivity exported=unspecified
+ALIAS com.shopee.app.react.ReactActivity_ target=com.shopee.app.container.rn.react.ReactActivity exported=unspecified
+ALIAS com.shopee.app.react.ReactTransparentActivity_ target=com.shopee.app.container.rn.react.ReactTransparentActivity exported=unspecified
+ALIAS com.shopee.app.react.ReactTabContainerActivity_ target=com.shopee.app.container.rn.react.ReactTabContainerActivity exported=unspecified
+ALIAS com.shopee.app.react.util.image.MediaControllerProxyActivity_ target=com.shopee.app.container.rn.react.util.image.MediaControllerProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.tabbed.ReactTabHostActivity target=com.shopee.app.container.rn.ui.tabbed.ReactTabHostActivity exported=unspecified
+ALIAS com.shopee.app.container.web.ui.webview.WebPageActivity_ target=com.shopee.app.container.web.ui.webview.WebPageActivity exported=unspecified
+ALIAS com.shopee.app.ui.webview.WebPageActivity_ target=com.shopee.app.container.web.ui.webview.WebPageActivity exported=unspecified
+ALIAS com.shopee.app.container.web.ui.webview.WebPageTransparentActivity_ target=com.shopee.app.container.web.ui.webview.WebPageTransparentActivity exported=unspecified
+ALIAS com.shopee.app.container.web.ui.webview.simpleweb.SimpleWebPageActivity_ target=com.shopee.app.container.web.ui.webview.simpleweb.SimpleWebPageActivity exported=unspecified
+ALIAS com.shopee.app.ui.webview.simpleweb.SimpleWebPageActivity_ target=com.shopee.app.container.web.ui.webview.simpleweb.SimpleWebPageActivity exported=unspecified
+ALIAS com.shopee.app.container.web.web2.WebPageActivity2_ target=com.shopee.app.container.web.web2.WebPageActivity2 exported=unspecified
+ALIAS com.shopee.app.web2.WebPageActivity2_ target=com.shopee.app.container.web.web2.WebPageActivity2 exported=unspecified
+ALIAS com.shopee.app.react.pagetrack.debug.RNTrackDebugActivity target=com.shopee.app.performance.pagetrack.debug.RNTrackDebugActivity exported=unspecified
+ALIAS com.shopee.app.ui.floatingbubble.StartNativeFloatingBubbleActivity target=com.shopee.internetcall.nativefloatingbubble.StartNativeFloatingBubbleActivity exported=false
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.chathistory.ChatHistoryActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.chathistory.ChatHistoryActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.chathistory.ChatHistoryActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.chathistory.ChatHistoryActivity exported=unspecified
+ALIAS com.shopee.app.ui.bizchat.NewBizChatActivity target=com.shopee.app.biz.chat.impl.ui.bizchat.NewBizChatActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlist.SAChatListActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlist.SAChatListActivity exported=unspecified
+ALIAS com.shopee.app.ui.subaccount.ui.chatlist.SAChatListActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlist.SAChatListActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity exported=unspecified
+ALIAS com.shopee.app.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.mediabrowser.ChatMediaBrowserActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.mediabrowser.ChatMediaBrowserActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.mediabrowser.ChatMediaBrowserActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.mediabrowser.ChatMediaBrowserActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity exported=unspecified
+ALIAS com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity exported=unspecified
+ALIAS com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity exported=unspecified
+ALIAS com.shopee.app.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat.minichat.MiniChatActivity_ target=com.shopee.app.biz.chat.impl.ui.chat.minichat.MiniChatActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat.minichat.MiniChatActivity_ target=com.shopee.app.biz.chat.impl.ui.chat.minichat.MiniChatActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat.ChatActivity_ target=com.shopee.app.biz.chat.impl.ui.chat.ChatActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat.ChatActivity_ target=com.shopee.app.biz.chat.impl.ui.chat.ChatActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.search2.ChatGenericSearchActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.search2.ChatGenericSearchActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.search2.ChatGenericSearchActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.search2.ChatGenericSearchActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.ChatListActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.ChatListActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.ChatListActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.ChatListActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.block.BlockedUserActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.block.BlockedUserActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.block.BlockedUserActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.block.BlockedUserActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.buy.BuyProductSelectActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.buy.BuyProductSelectActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.buy.BuyProductSelectActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.buy.BuyProductSelectActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.order.OrderSelectActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.order.OrderSelectActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.order.OrderSelectActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.order.OrderSelectActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.order.singletab.OrderSingleTabActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.order.singletab.OrderSingleTabActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.order.singletab.OrderSingleTabActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.order.singletab.OrderSingleTabActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.order.SAOrderListActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.order.SAOrderListActivity exported=unspecified
+ALIAS com.shopee.app.ui.subaccount.ui.chatroom.order.SAOrderListActivity_ target=com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.order.SAOrderListActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.livestream.ChatLivestreamSessionActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.livestream.ChatLivestreamSessionActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.livestream.ChatLivestreamSessionActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.livestream.ChatLivestreamSessionActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.chat2.rrorder.RREligibleOrdersActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.rrorder.RREligibleOrdersActivity exported=unspecified
+ALIAS com.shopee.app.ui.chat2.rrorder.RREligibleOrdersActivity_ target=com.shopee.app.biz.chat.impl.ui.chat2.rrorder.RREligibleOrdersActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.income.MyIncomeActivity_ target=com.shopee.app.biz.chat.impl.ui.income.MyIncomeActivity exported=unspecified
+ALIAS com.shopee.app.ui.income.MyIncomeActivity_ target=com.shopee.app.biz.chat.impl.ui.income.MyIncomeActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.income.TransactionActivity_ target=com.shopee.app.biz.chat.impl.ui.income.TransactionActivity exported=unspecified
+ALIAS com.shopee.app.ui.income.TransactionActivity_ target=com.shopee.app.biz.chat.impl.ui.income.TransactionActivity exported=unspecified
+ALIAS com.shopee.app.biz.chat.impl.ui.customer.order.CustomerOrdersActivity_ target=com.shopee.app.biz.chat.impl.ui.customer.order.CustomerOrdersActivity exported=unspecified
+ALIAS com.shopee.app.ui.customer.order.CustomerOrdersActivity_ target=com.shopee.app.biz.chat.impl.ui.customer.order.CustomerOrdersActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.login.origin.LoginActivity_ target=com.shopee.app.biz.user.ui.auth2.login.origin.LoginActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.login.loginaccount.LoginAccountActivity_ target=com.shopee.app.biz.user.ui.auth2.login.loginaccount.LoginAccountActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.login.relogin.ReloginActivity_ target=com.shopee.app.biz.user.ui.auth2.login.relogin.ReloginActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.login.dynamic.DynamicReloginActivity_ target=com.shopee.app.biz.user.ui.auth2.login.dynamic.DynamicReloginActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signup.SignUpActivity_ target=com.shopee.app.biz.user.ui.auth2.signup.SignUpActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signup.BindThirdPartyAccountActivity_ target=com.shopee.app.biz.user.ui.auth2.signup.BindThirdPartyAccountActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signup.existeduser.ExistedUserActivity_ target=com.shopee.app.biz.user.ui.auth2.signup.existeduser.ExistedUserActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signup.existeduser.signup3p.ExistingAccountActivity_ target=com.shopee.app.biz.user.ui.auth2.signup.existeduser.signup3p.ExistingAccountActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signup.existeduser.accountrecovery.AccountRecoveryExistedUserActivity_ target=com.shopee.app.biz.user.ui.auth2.signup.existeduser.accountrecovery.AccountRecoveryExistedUserActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signup.existeduser.reclaimfailed.ReclaimPhoneFailureActivity_ target=com.shopee.app.biz.user.ui.auth2.signup.existeduser.reclaimfailed.ReclaimPhoneFailureActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signup2.drawer.DrawerSignupProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.signup2.drawer.DrawerSignupProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signuplogin.SignUpLoginActivity_ target=com.shopee.app.biz.user.ui.auth2.signuplogin.SignUpLoginActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signuplogin.phone.LoginWithPhoneActivity_ target=com.shopee.app.biz.user.ui.auth2.signuplogin.phone.LoginWithPhoneActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signuplogin.username.SignUpWithUsernameActivity_ target=com.shopee.app.biz.user.ui.auth2.signuplogin.username.SignUpWithUsernameActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signuplogin.firstlogin.LoginWithEmailUsernameActivity_ target=com.shopee.app.biz.user.ui.auth2.signuplogin.firstlogin.LoginWithEmailUsernameActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signuplogin.email.SignupWithEmailActivity_ target=com.shopee.app.biz.user.ui.auth2.signuplogin.email.SignupWithEmailActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signuplogin.removephone.SignupWithoutPhoneActivity_ target=com.shopee.app.biz.user.ui.auth2.signuplogin.removephone.SignupWithoutPhoneActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signuplogin.loginchain.proxy.ChainProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.signuplogin.loginchain.proxy.ChainProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.signuplogin.shared.cancel.CancelSignUpInitActivity_ target=com.shopee.app.biz.user.ui.auth2.signuplogin.shared.cancel.CancelSignUpInitActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.otp.VerifyOtpActivity_ target=com.shopee.app.biz.user.ui.auth2.otp.VerifyOtpActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.otp.newui.VerifyOtp2Activity_ target=com.shopee.app.biz.user.ui.auth2.otp.newui.VerifyOtp2Activity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.password.set.proxy.SetPasswordProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.password.set.proxy.SetPasswordProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.password.set.v0.SetPasswordV0Activity_ target=com.shopee.app.biz.user.ui.auth2.password.set.v0.SetPasswordV0Activity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.password.set.v1.SetPasswordV1Activity_ target=com.shopee.app.biz.user.ui.auth2.password.set.v1.SetPasswordV1Activity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.password.reset.ResetPasswordActivity_ target=com.shopee.app.biz.user.ui.auth2.password.reset.ResetPasswordActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.password.reset.ResetPasswordProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.password.reset.ResetPasswordProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.password.reset.email.EmailPasswordSentActivity_ target=com.shopee.app.biz.user.ui.auth2.password.reset.email.EmailPasswordSentActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.captcha.WebCaptchaPopupActivity target=com.shopee.app.biz.user.ui.auth2.captcha.WebCaptchaPopupActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.captcha.WebCaptchaPopupActivity_ target=com.shopee.app.biz.user.ui.auth2.captcha.WebCaptchaPopupActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.captcha.TrafficCaptchaPopupActivity target=com.shopee.app.biz.user.ui.auth2.captcha.TrafficCaptchaPopupActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.biometric.BiometricPromptActivity target=com.shopee.app.biz.user.ui.auth2.biometric.BiometricPromptActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.biometric.BiometricPromptActivity_ target=com.shopee.app.biz.user.ui.auth2.biometric.BiometricPromptActivity exported=unspecified
+ALIAS com.shopee.app.dre.instantmodule.biometrics.DREBiometricPromptActivity target=com.shopee.app.biz.user.dre.instantmodule.biometrics.DREBiometricPromptActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.biometric.EnableBiometricActivity_ target=com.shopee.app.biz.user.ui.auth2.biometric.EnableBiometricActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.biometric.enabledefault.EnableDefaultBioProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.biometric.enabledefault.EnableDefaultBioProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.biometric.enablepopup.EnableBiometricPopupProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.biometric.enablepopup.EnableBiometricPopupProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.apple.AppleAuthActivity_ target=com.shopee.app.biz.user.ui.auth2.apple.AppleAuthActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.thirdparty.page.VerifyThirdPartyProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.thirdparty.page.VerifyThirdPartyProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.alternativeauth.entry.AlternativeAuthProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.alternativeauth.entry.AlternativeAuthProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.alternativeauth.bind3rd.Bind3rdAccountProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.alternativeauth.bind3rd.Bind3rdAccountProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.guest.signup.GuestCartSignUpActivity_ target=com.shopee.app.biz.user.ui.auth2.guest.signup.GuestCartSignUpActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.guest.redirect.SignUpAddressFlowProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.guest.redirect.SignUpAddressFlowProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.ivs.IvsLoginProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.ivs.IvsLoginProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.whatsapp.view.WhatsappLoginProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.whatsapp.view.WhatsappLoginProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.delink.PhoneDelinkLoginProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.delink.PhoneDelinkLoginProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.updatephone.UpdatePhoneProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.updatephone.UpdatePhoneProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.landing.AccountAuthLandingActivity_ target=com.shopee.app.biz.user.ui.auth2.landing.AccountAuthLandingActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.continueauth.view.ContinueAuthActivity_ target=com.shopee.app.biz.user.ui.auth2.continueauth.view.ContinueAuthActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.deeplink.view.PreFetchDiffUserActivity_ target=com.shopee.app.biz.user.ui.auth2.deeplink.view.PreFetchDiffUserActivity exported=unspecified
+ALIAS com.shopee.app.ui.auth2.addreplace.view.AddOrReplaceAccountProxyActivity_ target=com.shopee.app.biz.user.ui.auth2.addreplace.view.AddOrReplaceAccountProxyActivity exported=unspecified
+ALIAS com.shopee.app.line.LineAuthProxyActivity target=com.shopee.app.biz.user.line.LineAuthProxyActivity exported=unspecified
+ALIAS com.shopee.app.line.LineAuthProxyActivity_ target=com.shopee.app.biz.user.line.LineAuthProxyActivity exported=unspecified
+ALIAS com.shopee.app.ui.myaccount.MyAccountActivity_ target=com.shopee.app.biz.user.ui.myaccount.MyAccountActivity exported=unspecified
+ALIAS com.shopee.app.ui.myaccount.EmailSetActivity_ target=com.shopee.app.biz.user.ui.myaccount.EmailSetActivity exported=unspecified
+ALIAS com.shopee.app.ui.myaccount.PhoneSettings.PhoneSettingsActivity_ target=com.shopee.app.biz.user.ui.myaccount.PhoneSettings.PhoneSettingsActivity exported=unspecified
+ALIAS com.shopee.app.ui.myaccount.SocialAccounts.SocialAccountsActivity_ target=com.shopee.app.biz.user.ui.myaccount.SocialAccounts.SocialAccountsActivity exported=unspecified
+ALIAS com.shopee.app.ui.setting.privacy.PrivacyActivity_ target=com.shopee.app.biz.user.ui.setting.PrivacyActivity exported=unspecified
+ALIAS com.shopee.app.ui.setting.privacy.PrivacyActivity target=com.shopee.app.biz.user.ui.setting.PrivacyActivity exported=unspecified
+ALIAS com.shopee.app.ui.setting.PrivacyActivity_ target=com.shopee.app.biz.user.ui.setting.PrivacyActivity exported=unspecified
+ALIAS com.shopee.app.ui.tutorial.LanguageInitActivity_ target=com.shopee.app.biz.user.ui.tutorial.LanguageInitActivity exported=unspecified
+ALIAS com.shopee.app.ui.switchaccount.SwitchAccountActivity_ target=com.shopee.app.biz.user.ui.switchaccount.SwitchAccountActivity exported=unspecified
+ALIAS com.shopee.app.ui.cookie.view.v2.CookiePrefsPopupV2Activity_ target=com.shopee.app.biz.user.ui.cookie.view.v2.CookiePrefsPopupV2Activity exported=unspecified
+ALIAS com.shopee.app.instagram.InstagramAuthPage_ target=com.shopee.app.biz.user.instagram.InstagramAuthPage exported=unspecified
+ALIAS com.shopee.app.ui.product.twitter.TwitterAuthPage_ target=com.shopee.app.biz.user.ui.product.twitter.TwitterAuthPage exported=unspecified
+ALIAS com.shopee.app.ui.follow.following.recommend.RecommendFriendsActivity_ target=com.shopee.app.biz.user.ui.follow.following.recommend.RecommendFriendsActivity exported=unspecified
+
+## All components
+ACTIVITY com.shopee.app.biz.home.ui.home.HomeActivity exported=true
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.google.GooglePaymentProxyActivity exported=true
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.ProxyActivity exported=true
+ACTIVITY androidx.credentials.playservices.HiddenActivity exported=false
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.CustomTabProxyActivity exported=false
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.WebAuthnProxyActivity exported=true
+ACTIVITY com.shopee.app.commonbiz.drawer.impl.DrawerActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.home.ui.home.HomeActivity2 exported=false
+ACTIVITY com.shopee.app.biz.home.ui.tutorial.TutorialActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.launch.impl.ui.setting.about.sharelog.ShareLogActivity exported=unspecified
+ACTIVITY com.shopee.app.maintenance.ui.MaintenanceModeActivity exported=false
+ACTIVITY com.shopee.app.biz.noti.impl.ui.notification.activity.ActivityActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.noti.impl.ui.notification.actionbox.ActionBoxActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.noti.impl.ui.notification.setting.NotificationBatchActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.noti.impl.ui.notification.setting.notificationsound.NotificationSoundsActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.noti.impl.ui.setting.emailnotification.EmailNotificationActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.noti.impl.ui.fz.NotiForbiddenZoneActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.noti.impl.ui.fz.NotiFzConfigActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.maps.BBMapLocationActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.camera.MakePhotoActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.scanner.ScannerActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.photo.PhotoProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.react.util.image.ReactPhotoProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.image.ImageBrowserActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.video.VideoViewerActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.video.trim.VideoTrimActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.gallery.GalleryBrowserActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.image.editor.ImageEditorActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.gallery.GalleryActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.gallery.instagram.InstagramGalleryActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.image.crop.CropActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.image.icimage.IcImagePreviewActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.filepreview.FilePreviewActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.inspect.TranslationInspectActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.biz.commonbiz.ui.about.AboutActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.setting.about.dynamictranslation.DynamicTranslationResourceVersionsActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.shopeecommonbiz.ui.setting.deviceinfo.DeviceInfoActivity exported=unspecified
+ACTIVITY com.shopee.sra.fbz.SraFbzMockActivity exported=false
+ACTIVITY com.shopee.sra.fbz.SraFbzScannerActivity exported=false
+ACTIVITY com.shopee.app.biz.sra.impl.imagesearch.RnImageSearchProxyActivity exported=true
+ACTIVITY com.shopee.app.plugin.df.DynamicFeatureLoadingActivity exported=unspecified
+ACTIVITY com.shopee.app.safemode.presentation.ui.SafeModeActivity exported=unspecified
+ACTIVITY com.shopee.app.safemode.presentation.ui.SafeModeResetActivity exported=unspecified
+ACTIVITY com.shopee.app.safemode.presentation.ui.SafeModeRecoverActivity exported=unspecified
+ACTIVITY com.shopee.app.container.dre.codepush.task.SafeModeDREActivity exported=unspecified
+ACTIVITY com.shopee.app.container.dre.DREDebugActivity exported=unspecified
+ACTIVITY com.shopee.app.container.dre.codepush.debug.CodePushDebugActivity exported=unspecified
+ACTIVITY com.shopee.app.container.dre.codepush.debug.CodePushFileOperationActivity exported=unspecified
+ACTIVITY com.shopee.app.container.dre.codepush.debug.CodePushPreferenceOperationActivity exported=unspecified
+ACTIVITY com.shopee.app.container.dre.codepush.debug.CodePushMMKVOperationActivity exported=unspecified
+ACTIVITY com.shopee.app.container.dre.DRESinglePageActivity exported=unspecified
+ACTIVITY com.shopee.app.ui.setting.about.pfb.DREPFBInfoActivity exported=unspecified
+ACTIVITY com.shopee.app.ui.setting.about.pfb.DREAssetsInfoActivity exported=unspecified
+ACTIVITY com.shopee.app.container.rn.react.ReactActivity exported=unspecified
+ACTIVITY com.shopee.app.container.rn.react.ReactTransparentActivity exported=false
+ACTIVITY com.shopee.app.container.rn.react.ReactTabContainerActivity exported=unspecified
+ACTIVITY com.shopee.app.container.rn.react.util.image.MediaControllerProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.container.rn.ui.tabbed.ReactTabHostActivity exported=unspecified
+ACTIVITY com.facebook.FacebookActivity exported=unspecified
+ACTIVITY com.shopee.app.container.web.ui.webview.WebPageActivity exported=unspecified
+ACTIVITY com.shopee.app.container.web.ui.webview.WebPageTransparentActivity exported=unspecified
+ACTIVITY com.shopee.app.container.web.ui.webview.simpleweb.SimpleWebPageActivity exported=unspecified
+ACTIVITY com.shopee.app.container.web.web2.WebPageActivity2 exported=unspecified
+ACTIVITY com.shopee.app.performance.pagetrack.debug.RNTrackDebugActivity exported=unspecified
+ACTIVITY com.shopee.chat.sdk.ui.image.ImageBrowserActivity exported=unspecified
+ACTIVITY com.shopee.chat.sdk.ui.chatroom.minichat.MiniBizChatActivity exported=unspecified
+ACTIVITY com.facebook.CustomTabMainActivity exported=unspecified
+ACTIVITY com.facebook.CustomTabActivity exported=true
+ACTIVITY com.google.android.gms.tagmanager.TagManagerPreviewActivity exported=true
+ACTIVITY com.google.android.gms.common.api.GoogleApiActivity exported=false
+ACTIVITY com.google.android.gms.auth.api.signin.internal.SignInHubActivity exported=false
+ACTIVITY com.google.android.play.core.common.PlayCoreDialogWrapperActivity exported=false
+ACTIVITY com.google.mlkit.vision.codescanner.internal.GmsBarcodeScanningDelegateActivity exported=false
+ACTIVITY com.shopee.internetcall.nativefloatingbubble.StartNativeFloatingBubbleActivity exported=false
+ACTIVITY com.shopee.demoluban.portal.oom.leakmaker.ActivityLeakMaker$LeakedActivity exported=unspecified
+ACTIVITY com.shopee.demoluban.portal.block.BlockTestActivity exported=true
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivity exported=true
+ACTIVITY com.shopee.luban.module.focuswindow.server.MoveTaskToBackActivity exported=true
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivity12 exported=true
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivityNew exported=true
+ACTIVITY com.shopee.addon.printer.impl.PrinterProxyActivity exported=unspecified
+ACTIVITY com.shopee.addon.commonerrorhandler.impl.ui.IssueReportActivity exported=unspecified
+ACTIVITY com.shopee.addon.commonerrorhandler.impl.ui.IssueReportSafeModeActivity exported=unspecified
+ACTIVITY com.shopee.addon.commonerrorhandler.impl.ui.network.NetworkTroubleShootingActivity exported=unspecified
+ACTIVITY com.shopee.webpopup.WebPopupActivity exported=unspecified
+ACTIVITY com.shopee.react.sdk.activity.ReactActivity exported=unspecified
+ACTIVITY com.shopee.react.sdk.activity.ReactTransparentActivity exported=unspecified
+ACTIVITY com.shopee.react.sdkv2.activity.ReactActivity exported=unspecified
+ACTIVITY com.shopee.react.sdkv2.activity.ReactTransparentActivity exported=unspecified
+ACTIVITY com.facebook.shopee.react.devsupport.DevSettingsActivity exported=unspecified
+ACTIVITY com.shopee.network.monitor.chat.ui.activity.ChatTcpMonitorActivity exported=unspecified
+ACTIVITY com.shopee.sz.log.ErrorInfoActivity exported=false
+ACTIVITY com.jakewharton.processphoenix.PhoenixActivity exported=false
+ACTIVITY com.linecorp.linesdk.openchat.ui.CreateOpenChatActivity exported=unspecified
+ACTIVITY com.linecorp.linesdk.auth.internal.LineAuthenticationActivity exported=false
+ACTIVITY com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity exported=true
+ACTIVITY com.shopee.halfpdp.HalfPdpActivity exported=unspecified
+ACTIVITY com.shopee.validator.validationView.ValidationFilterActivity exported=unspecified
+ACTIVITY com.shopee.validator.floatwindow.permission.PermissionActivity exported=unspecified
+ACTIVITY com.shopee.shopeetrackervisualtool.floatwindow.permission.PermissionActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZMediaActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumChoiceActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.livecover.SSZMediaLiveCoverChoiceActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.editpage.SSZMultipleEditActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZMediaEditActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.draftbox.ui.SSZMediaDraftBoxActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZMediaTrimmerActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateAlbumActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumSingleChoiceActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumLiveCoverChoiceActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.preview.SSZMediaTemplateFullscreenPreviewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.preview.SSZNewMediaPreviewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZSspTemplatePreviewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateOneClipAlbumActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateSwitchActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.magic.SSZMagicEffectEditActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.magicedit.activity.SSZMagicEffectEditNewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.music.SSZMusicChooseActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZMediaStickerDurationActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.effects.SSZTransitionEffectsActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.effects.multiple.SSZMultipleEffectActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.voiceover.SSZMediaVoiceOverActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.music.SSZMusicCategoryListActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.music.SSZMusicListActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.SSZMediaChooseCoverActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaChooseCoverActivity2 exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaCoverEditActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerNewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.draftbox.ui.SSZDraftMultipleEditActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.editpage.stickerduration.SSZMultipleStickerDurationActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.productclip.SSZMediaChooseProductActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.productclip.activity.SSZMediaProductClipAlbumActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.productclip.activity.SSZRemotePreviewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumAddClipActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.tryon.SSZTryOnActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.tryon.SSZMediaTryOnAlbumActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.aiposter.SSZMediaAiProductImageBackgroundActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.watchdog.MediaSdkWatchDogActivity exported=false
+ACTIVITY com.shopee.sz.mediasdk.sticker.product.SSZMediaProductStickerAlbumActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.ui.activity.livecover.SSZMeidaLiveCoverCropActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.fittingroom.crop.SSZMediaFittingRoomCropActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.fittingroom.view.SSZEditBodySizeActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.sticker.crop.SSZMediaStickerCropActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.editpage.captions.SSZCaptionsEditActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.album.preview.activity.SSZBasePreviewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.album.preview.chat.SSZChatPreviewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.album.preview.template.SSZTemplatePreviewActivity exported=unspecified
+ACTIVITY com.shopee.sz.mediasdk.album.preview.template.oneclip.SSZTemplateOneClipPreviewActivity exported=unspecified
+ACTIVITY com.shopeepay.sppalipay.noti.AliPayNotificationProxyActivity exported=false
+ACTIVITY com.iap.android.mppclient.container.activity.ACContainerActivity exported=unspecified
+ACTIVITY com.iap.android.mppclient.container.activity.H5NetworkCheckActivity exported=unspecified
+ACTIVITY com.shopee.datacollection.ui.settings.UserConsentSettingActivity exported=true
+ACTIVITY com.shopee.datacollection.ui.settings.RecommendationSettingsActivity exported=true
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.chathistory.ChatHistoryActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.bizchat.NewBizChatActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlist.SAChatListActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.mediabrowser.ChatMediaBrowserActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat.minichat.MiniChatActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat.ChatActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.search2.ChatGenericSearchActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.ChatListActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.block.BlockedUserActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.buy.BuyProductSelectActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.order.OrderSelectActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.order.singletab.OrderSingleTabActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.order.SAOrderListActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.livestream.ChatLivestreamSessionActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.chat2.rrorder.RREligibleOrdersActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.income.MyIncomeActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.income.TransactionActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.chat.impl.ui.customer.order.CustomerOrdersActivity exported=unspecified
+ACTIVITY com.shopee.android.pluginchat.ui.setting.chatsetting.ChatSettingActivity exported=unspecified
+ACTIVITY com.shopee.android.pluginchat.ui.setting.chatpermission.ChatPermissionActivity exported=unspecified
+ACTIVITY com.shopee.android.pluginchat.ui.setting.shopsetting.SetAutoReplyActivity exported=unspecified
+ACTIVITY com.huawei.hms.hmsscankit.ScanKitActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.login.origin.LoginActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.login.loginaccount.LoginAccountActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.login.relogin.ReloginActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.login.dynamic.DynamicReloginActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signup.SignUpActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signup.BindThirdPartyAccountActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signup.existeduser.ExistedUserActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signup.existeduser.signup3p.ExistingAccountActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signup.existeduser.accountrecovery.AccountRecoveryExistedUserActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signup.existeduser.reclaimfailed.ReclaimPhoneFailureActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signup2.drawer.DrawerSignupProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signuplogin.SignUpLoginActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signuplogin.phone.LoginWithPhoneActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signuplogin.username.SignUpWithUsernameActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signuplogin.firstlogin.LoginWithEmailUsernameActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signuplogin.email.SignupWithEmailActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signuplogin.removephone.SignupWithoutPhoneActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signuplogin.loginchain.proxy.ChainProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.signuplogin.shared.cancel.CancelSignUpInitActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.otp.VerifyOtpActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.otp.newui.VerifyOtp2Activity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.password.set.proxy.SetPasswordProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.password.set.v0.SetPasswordV0Activity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.password.set.v1.SetPasswordV1Activity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.password.reset.ResetPasswordActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.password.reset.ResetPasswordProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.password.reset.email.EmailPasswordSentActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.captcha.WebCaptchaPopupActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.captcha.TrafficCaptchaPopupActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.biometric.BiometricPromptActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.dre.instantmodule.biometrics.DREBiometricPromptActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.biometric.EnableBiometricActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.biometric.enabledefault.EnableDefaultBioProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.biometric.enablepopup.EnableBiometricPopupProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.apple.AppleAuthActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.thirdparty.page.VerifyThirdPartyProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.alternativeauth.entry.AlternativeAuthProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.alternativeauth.bind3rd.Bind3rdAccountProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.guest.signup.GuestCartSignUpActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.guest.redirect.SignUpAddressFlowProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.ivs.IvsLoginProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.whatsapp.view.WhatsappLoginProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.delink.PhoneDelinkLoginProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.updatephone.UpdatePhoneProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.landing.AccountAuthLandingActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.continueauth.view.ContinueAuthActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.deeplink.view.PreFetchDiffUserActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.auth2.addreplace.view.AddOrReplaceAccountProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.line.LineAuthProxyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.myaccount.MyAccountActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.myaccount.EmailSetActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.myaccount.PhoneSettings.PhoneSettingsActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.myaccount.SocialAccounts.SocialAccountsActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.setting.PrivacyActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.tutorial.LanguageInitActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.switchaccount.SwitchAccountActivity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.cookie.view.v2.CookiePrefsPopupV2Activity exported=unspecified
+ACTIVITY com.shopee.app.biz.user.instagram.InstagramAuthPage exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.product.twitter.TwitterAuthPage exported=unspecified
+ACTIVITY com.shopee.app.biz.user.ui.follow.following.recommend.RecommendFriendsActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.editprofile.EditProfileActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.editprofile.bio.EditProfileBioActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.editprofile.nickname.EditNicknameActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.editprofile.username.EditUsernameActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.editprofile.username.v2.EditUsernameActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.editprofile.username.EditUsernameProxyActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.setting.language.LanguageSettingActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.changepassword.checkpassword.CheckPasswordActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.changepassword.mailsetting.MailSettingActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.changepassword.phoneask.PhoneAskActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.changepassword.setnewpassword.SetNewPasswordActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.changepassword.IsAuthProxyActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.changepassword.phoneverify.PhoneVerifyActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.socialaccounts.SocialAccountsActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.socialmedia.line.LineAuthProxyActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.ui.editprofile.identity.IdentityInformationActivity exported=unspecified
+ACTIVITY com.shopee.pluginaccount.socialmedia.line.LineReAuthActivity exported=unspecified
+ACTIVITY ai.migoo.embed.MigooStackActivity exported=false
+ACTIVITY ai.migoo.embed.MigooTranslucentStackActivity exported=false
+ACTIVITY ai.migoo.embed.MigooDeepLinkActivity exported=true
+ACTIVITY com.aether.chatCore.ui.markdown.compose.preview.MigooMarkdownCodePreviewActivity exported=false
+ACTIVITY com.aether.chatCore.ui.compose.navigation.MigooModalStackActivity exported=false
+ACTIVITY com.aether.chatCore.ui.activity.DebugConsoleActivity exported=false
+ACTIVITY com.aether.chatCore.ui.activity.HttpRequestListActivity exported=false
+ACTIVITY com.aether.chatCore.ui.activity.FeatureFlagDebugActivity exported=false
+ACTIVITY com.aether.chatCore.ui.activity.FeatureFlagApiTestActivity exported=false
+ACTIVITY com.fluid.afm.ui.MarkDownPreviewActivity exported=false
+ACTIVITY com.android.billingclient.api.ProxyBillingActivity exported=false
+ACTIVITY com.android.billingclient.api.ProxyBillingActivityV2 exported=false
+ACTIVITY com.shopee.bke.base.sdk.router.ProxyActivity exported=unspecified
+ACTIVITY com.shopee.bke.base.sdk.PreLoginActivity exported=unspecified
+ACTIVITY com.shopee.bke.base.sdk.webview.SeabankWebActivity exported=unspecified
+ACTIVITY com.shopee.bke.base.sdk.imagepicker.DBCompactImageCropActivity exported=false
+ACTIVITY com.shopee.bke.lib.media.activity.ImageGridActivity exported=unspecified
+ACTIVITY com.shopee.bke.lib.media.activity.ImageCropActivity exported=unspecified
+ACTIVITY com.shopee.bke.lib.media.activity.CameraActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.auth.videoauth.ekyc.KtpCameraActivity exported=false
+ACTIVITY com.shopee.bke.biz.auth.videoauth.ekyc.AddressProofActivity exported=false
+ACTIVITY com.shopee.bke.biz.user.ui.VerifyCodeActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.VerifyPinCodeActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.PhoneNumActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.PasswordActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.VerifyNikDobActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.CustomerServiceBeginActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.CustomerServiceCallActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.FacialUserInfoActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.FacialVerificationActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.RegisterActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.SetPwdActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.LoginActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.PdfActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.rn.module.imagepicker.DBCompactImageCropActivity exported=false
+ACTIVITY com.shopee.bke.biz.user.rn.module.qrcode.QRImageGridActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.rn.module.qrcode.QRImageCropActivity exported=unspecified
+ACTIVITY com.shopee.bke.biz.user.ui.RiskDetectedActivity exported=unspecified
+ACTIVITY com.shopee.shopeepaysdk.auth.password.ui.updatepp.UpdatePasswordActivity exported=unspecified
+ACTIVITY com.shopee.shopeepaysdk.auth.password.ui.forgetpp.ForgetPasswordActivity exported=unspecified
+ACTIVITY com.shopee.shopeepaysdk.auth.password.ui.ExceptionActivity exported=unspecified
+ACTIVITY com.shopee.shopeepaysdk.auth.shpssdk.ui.AntiScamActivity exported=unspecified
+ACTIVITY com.shopee.shopeepaysdk.auth.biometric.core.system.biometric.BiometricEmptyActivity exported=unspecified
+ACTIVITY com.shopee.shopeepaysdk.auth.ui.BiometricGuideActivity exported=unspecified
+ACTIVITY com.shopee.live.livestreaming.feature.voucher.voucher.vouchermanager.AddVoucherActivity exported=false
+ACTIVITY com.shopee.live.livestreaming.anchor.LiveStreamingAnchorActivityV2 exported=false
+ACTIVITY com.shopee.live.livestreaming.audience.live.activity.LiveStreamingAudienceActivity exported=false
+ACTIVITY com.shopee.live.livestreaming.audience.live.activity.LiveStreamingAudienceActivityV2 exported=false
+ACTIVITY com.shopee.live.livestreaming.audience.replay.activity.LiveStreamingReplayActivity exported=false
+ACTIVITY com.shopee.live.livestreaming.audience.replay.product.clip.ClipErrorPageActivity exported=false
+ACTIVITY com.shopee.livechat.chatcore.view.ProxyActivity exported=unspecified
+ACTIVITY com.shopee.sz.luckyvideo.publishvideo.PublishVideoActivity exported=unspecified
+ACTIVITY com.shopee.sz.luckyvideo.importer.SyncInsActivity exported=unspecified
+ACTIVITY com.shopee.sz.luckyvideo.publishvideo.preview.PreviewVideoActivity exported=unspecified
+ACTIVITY com.shopee.sz.luckyvideo.interactivetext.mention.MentionActivity exported=unspecified
+ACTIVITY com.shopee.sz.luckyvideo.nativeplayer.activity.NativePlayerActivity exported=unspecified
+ACTIVITY com.shopee.sz.luckyvideo.mergepage.MergePageActivity exported=unspecified
+ACTIVITY com.shopee.inappcall.ui.callpage.CallFullScreenActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.home.HomeActivity_ exported=true
+ACTIVITY-ALIAS com.shopee.app.ui.proxy.GooglePaymentProxyActivity exported=true
+ACTIVITY-ALIAS com.shopee.app.ui.proxy.ProxyActivity exported=true
+ACTIVITY-ALIAS com.shopee.app.ui.proxy.CustomTabProxyActivity exported=false
+ACTIVITY-ALIAS com.shopee.app.ui.proxy.WebAuthnProxyActivity exported=true
+ACTIVITY-ALIAS com.shopee.app.ui.drawer.DrawerActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.tutorial.TutorialActivity_ exported=false
+ACTIVITY-ALIAS com.shopee.app.ui.setting.about.sharelog.ShareLogActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.notification.activity.ActivityActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.notification.actionbox.ActionBoxActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.notification.setting.NotificationBatchActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.notification.setting.notificationsound.NotificationSoundsActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.setting.emailnotification.EmailNotificationActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.maps.BBMapLocationActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.maps.BBMapLocationActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.camera.MakePhotoActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.camera.MakePhotoActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.scanner.ScannerActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.photo.PhotoProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.react.util.image.ReactPhotoProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.image.ImageBrowserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.video.VideoViewerActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.video.trim.VideoTrimActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.gallery.GalleryBrowserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.image.editor.ImageEditorActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.gallery.GalleryActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.gallery.instagram.InstagramGalleryActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.image.crop.CropActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.image.icimage.IcImagePreviewActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.filepreview.FilePreviewActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.inspect.TranslationInspectActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.setting.about.AboutActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.setting.about.dynamictranslation.DynamicTranslationResourceVersionsActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.setting.deviceinfo.DeviceInfoActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.search.RnImageSearchProxyActivity exported=true
+ACTIVITY-ALIAS com.shopee.app.plugin.df.DynamicFeatureLoadingActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.dre.codepush.task.SafeModeDREActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.dre.DREDebugActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.dre.codepush.debug.CodePushDebugActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.dre.codepush.debug.CodePushFileOperationActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.dre.codepush.debug.CodePushPreferenceOperationActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.dre.codepush.debug.CodePushMMKVOperationActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.dre.DRESinglePageActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.react.ReactActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.react.ReactTransparentActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.react.ReactTabContainerActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.react.util.image.MediaControllerProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.tabbed.ReactTabHostActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.container.web.ui.webview.WebPageActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.webview.WebPageActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.container.web.ui.webview.WebPageTransparentActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.container.web.ui.webview.simpleweb.SimpleWebPageActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.webview.simpleweb.SimpleWebPageActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.container.web.web2.WebPageActivity2_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.web2.WebPageActivity2_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.react.pagetrack.debug.RNTrackDebugActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.floatingbubble.StartNativeFloatingBubbleActivity exported=false
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.chathistory.ChatHistoryActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.chathistory.ChatHistoryActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.bizchat.NewBizChatActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlist.SAChatListActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.subaccount.ui.chatlist.SAChatListActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.mediabrowser.ChatMediaBrowserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.mediabrowser.ChatMediaBrowserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat.minichat.MiniChatActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat.minichat.MiniChatActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat.ChatActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat.ChatActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.search2.ChatGenericSearchActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.search2.ChatGenericSearchActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.ChatListActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.ChatListActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.block.BlockedUserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.block.BlockedUserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.buy.BuyProductSelectActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.buy.BuyProductSelectActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.order.OrderSelectActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.order.OrderSelectActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.order.singletab.OrderSingleTabActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.order.singletab.OrderSingleTabActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.subaccount.ui.chatroom.order.SAOrderListActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.subaccount.ui.chatroom.order.SAOrderListActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.livestream.ChatLivestreamSessionActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.livestream.ChatLivestreamSessionActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.chat2.rrorder.RREligibleOrdersActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.chat2.rrorder.RREligibleOrdersActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.income.MyIncomeActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.income.MyIncomeActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.income.TransactionActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.income.TransactionActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.biz.chat.impl.ui.customer.order.CustomerOrdersActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.customer.order.CustomerOrdersActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.login.origin.LoginActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.login.loginaccount.LoginAccountActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.login.relogin.ReloginActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.login.dynamic.DynamicReloginActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signup.SignUpActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signup.BindThirdPartyAccountActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signup.existeduser.ExistedUserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signup.existeduser.signup3p.ExistingAccountActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signup.existeduser.accountrecovery.AccountRecoveryExistedUserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signup.existeduser.reclaimfailed.ReclaimPhoneFailureActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signup2.drawer.DrawerSignupProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signuplogin.SignUpLoginActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signuplogin.phone.LoginWithPhoneActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signuplogin.username.SignUpWithUsernameActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signuplogin.firstlogin.LoginWithEmailUsernameActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signuplogin.email.SignupWithEmailActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signuplogin.removephone.SignupWithoutPhoneActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signuplogin.loginchain.proxy.ChainProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.signuplogin.shared.cancel.CancelSignUpInitActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.otp.VerifyOtpActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.otp.newui.VerifyOtp2Activity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.password.set.proxy.SetPasswordProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.password.set.v0.SetPasswordV0Activity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.password.set.v1.SetPasswordV1Activity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.password.reset.ResetPasswordActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.password.reset.ResetPasswordProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.password.reset.email.EmailPasswordSentActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.captcha.WebCaptchaPopupActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.captcha.WebCaptchaPopupActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.captcha.TrafficCaptchaPopupActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.biometric.BiometricPromptActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.biometric.BiometricPromptActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.dre.instantmodule.biometrics.DREBiometricPromptActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.biometric.EnableBiometricActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.biometric.enabledefault.EnableDefaultBioProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.biometric.enablepopup.EnableBiometricPopupProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.apple.AppleAuthActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.thirdparty.page.VerifyThirdPartyProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.alternativeauth.entry.AlternativeAuthProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.alternativeauth.bind3rd.Bind3rdAccountProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.guest.signup.GuestCartSignUpActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.guest.redirect.SignUpAddressFlowProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.ivs.IvsLoginProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.whatsapp.view.WhatsappLoginProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.delink.PhoneDelinkLoginProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.updatephone.UpdatePhoneProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.landing.AccountAuthLandingActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.continueauth.view.ContinueAuthActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.deeplink.view.PreFetchDiffUserActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.auth2.addreplace.view.AddOrReplaceAccountProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.line.LineAuthProxyActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.line.LineAuthProxyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.myaccount.MyAccountActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.myaccount.EmailSetActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.myaccount.PhoneSettings.PhoneSettingsActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.myaccount.SocialAccounts.SocialAccountsActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.setting.privacy.PrivacyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.setting.privacy.PrivacyActivity exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.setting.PrivacyActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.tutorial.LanguageInitActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.switchaccount.SwitchAccountActivity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.cookie.view.v2.CookiePrefsPopupV2Activity_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.instagram.InstagramAuthPage_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.product.twitter.TwitterAuthPage_ exported=unspecified
+ACTIVITY-ALIAS com.shopee.app.ui.follow.following.recommend.RecommendFriendsActivity_ exported=unspecified
+SERVICE androidx.credentials.playservices.CredentialProviderMetadataHolder exported=false
+SERVICE androidx.room.MultiInstanceInvalidationService exported=false
+SERVICE androidx.work.impl.background.gcm.WorkManagerGcmService exported=@bool/enable_gcm_scheduler_default
+SERVICE androidx.work.impl.background.systemalarm.SystemAlarmService exported=false
+SERVICE androidx.work.impl.background.systemjob.SystemJobService exported=true
+SERVICE androidx.work.impl.foreground.SystemForegroundService exported=false
+SERVICE com.shopee.app.biz.noti.impl.pushnotification.fcm.ShopeeFcmMessageService exported=true
+SERVICE com.shopee.app.safemode.presentation.service.SafeModeService exported=false
+SERVICE com.shopee.feniks.module.feniks.service.Syntax exported=unspecified
+SERVICE com.shopee.feniks.module.feniks.service.Symbol exported=unspecified
+SERVICE com.shopee.feniks.module.feniks.service.Switch exported=unspecified
+SERVICE com.shopee.feniks.module.feniks.service.Survey exported=unspecified
+SERVICE com.shopee.feniks.module.feniks.service.Supply exported=unspecified
+SERVICE com.google.android.play.core.assetpacks.AssetPackExtractionService exported=true
+SERVICE com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService exported=false
+SERVICE com.google.android.datatransport.runtime.backends.TransportBackendDiscovery exported=false
+SERVICE com.google.android.gms.tagmanager.TagManagerService exported=false
+SERVICE com.google.mlkit.common.internal.MlKitComponentDiscoveryService exported=false
+SERVICE com.google.android.gms.measurement.AppMeasurementService exported=false
+SERVICE com.google.android.gms.measurement.AppMeasurementJobService exported=false
+SERVICE com.google.firebase.components.ComponentDiscoveryService exported=false
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService exported=true
+SERVICE com.google.android.play.core.assetpacks.ExtractionForegroundService exported=false
+SERVICE com.google.firebase.messaging.FirebaseMessagingService exported=false
+SERVICE com.shopee.internetcall.nativefloatingbubble.ActivityFloatBubbleService exported=false
+SERVICE com.shopee.internetcall.nativefloatingbubble.SystemFloatBubbleService exported=false
+SERVICE com.shopee.luban.module.focuswindow.server.CoreService exported=unspecified
+SERVICE com.huawei.agconnect.core.ServiceDiscovery exported=false
+SERVICE com.shopee.shpssdk.utils.tokenbridge.TokenBridgeService exported=false
+SERVICE com.shopee.shpssdk.wvvvuvww exported=false
+SERVICE com.jakewharton.processphoenix.PhoenixService exported=false
+SERVICE com.shopee.shpssdkbank.wvvvuvww exported=false
+SERVICE androidx.camera.core.impl.MetadataHolderService exported=false
+SERVICE com.shopee.liveimsdk.custom.CustomIMSingleService exported=false
+SERVICE com.shopee.live.livestreaming.audience.floatwindow.base.service.FloatVideoService exported=false
+SERVICE com.shopee.internetcall.webrtc.service.RTCService exported=unspecified
+SERVICE com.shopee.sz.luckyvideo.common.utils.download.VideoDownloadService exported=false
+SERVICE com.shopee.inappcall.connectionservice.ShopeeConnectionService exported=true
+SERVICE com.shopee.inappcall.service.InAppIncomingCallService exported=unspecified
+SERVICE com.shopee.inappcall.service.InAppOutgoingCallService exported=unspecified
+SERVICE com.shopee.inappcall.floatingbubble.ActivityFloatBubbleService exported=false
+RECEIVER androidx.profileinstaller.ProfileInstallReceiver exported=true
+RECEIVER androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy exported=false
+RECEIVER androidx.work.impl.background.systemalarm.RescheduleReceiver exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver exported=false
+RECEIVER androidx.work.impl.diagnostics.DiagnosticsReceiver exported=true
+RECEIVER com.shopee.app.apm.autotest.rn.filesystem.control.FileSystemReceiver exported=true
+RECEIVER com.shopee.app.biz.noti.impl.pushnotification.LiveActivityDeleteReceiver exported=false
+RECEIVER com.shopee.app.biz.noti.impl.pushnotification.LiveActivityCountdownReceiver exported=false
+RECEIVER com.shopee.app.biz.noti.impl.pushnotification.LegacyCountdownReceiver exported=false
+RECEIVER com.shopee.app.container.dre.instantmodule.drenotification.DREPushNotificationPublisher exported=unspecified
+RECEIVER com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationPublisher exported=unspecified
+RECEIVER com.shopee.app.container.dre.instantmodule.drenotification.DREPushNotificationBootEventReceiver exported=true
+RECEIVER com.dieam.reactnativepushnotification.modules.RNPushNotificationPublisher exported=unspecified
+RECEIVER com.dieam.reactnativepushnotification.modules.RNPushNotificationBootEventReceiver exported=true
+RECEIVER com.shopee.app.infra.tracker.util.ShopeeInstallReceiver exported=true
+RECEIVER com.appsflyer.MultipleInstallBroadcastReceiver exported=true
+RECEIVER com.shopee.chat.sdk.data.job.FailedBizChatMessageBroadcastReceiver exported=unspecified
+RECEIVER com.facebook.CurrentAccessTokenExpirationBroadcastReceiver exported=false
+RECEIVER com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver exported=false
+RECEIVER com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver exported=false
+RECEIVER com.google.android.gms.measurement.AppMeasurementReceiver exported=false
+RECEIVER com.google.firebase.iid.FirebaseInstanceIdReceiver exported=true
+RECEIVER com.shopee.addon.widgetcheckin.CheckInAppWidget exported=false
+RECEIVER com.shopee.addon.widgetcheckin.receiver.UpdateWidgetReceiver exported=true
+RECEIVER com.shopee.addon.wacodelistener.impl.WhatsAppOtpReceiver exported=true
+RECEIVER com.shopee.app.application.tracking.TrackerDebugControlReceiver exported=true
+RECEIVER com.shopee.app.biz.chat.impl.ui.subaccount.receivers.SAToAgentFailedChatMessageBroadcastReceiver exported=unspecified
+RECEIVER com.shopee.app.biz.chat.impl.ui.subaccount.receivers.SAToBuyerFailedChatMessageBroadcastReceiver exported=unspecified
+RECEIVER com.shopee.app.biz.chat.impl.util.FailedMessageBroadcastReceiver exported=unspecified
+RECEIVER com.shopee.app.biz.user.ui.auth.phone.SmsOtpReceiver exported=true
+RECEIVER com.shopee.app.biz.user.ui.receiver.LogoutForSafeModeReceiver exported=false
+RECEIVER com.shopee.live.livestreaming.util.NetworkStateReceiver exported=unspecified
+RECEIVER com.shopee.inappcall.ui.notification.inappnotification.incomingcall.DeclineCallBroadcastReceiver exported=unspecified
+PROVIDER androidx.core.content.FileProvider exported=false
+PROVIDER androidx.startup.InitializationProvider exported=false
+PROVIDER com.shopee.app.startup.InitialProvider exported=unspecified
+PROVIDER com.shopee.app.commonbiz.multiapps.api.InfoContentProvider exported=true
+PROVIDER com.facebook.FacebookContentProvider exported=true
+PROVIDER ru.noties.jlatexmath.JLatexMathInitProvider exported=false
+PROVIDER com.reactnativecommunity.webview.RNCWebViewFileProvider exported=false
+PROVIDER com.reactnativecommunity.webviewv2.RNCWebViewFileProvider exported=false
+PROVIDER com.shopee.shopeetracker.data.ShopeeTrackerContentProvider exported=false
+PROVIDER com.huawei.hms.mlsdk.common.provider.MLInitializerProvider exported=false
+
+## Intent filter schemes
+SCHEME @string/deep_link_schema
+SCHEME fbconnect
+SCHEME http
+SCHEME https
+SCHEME lineauth
+SCHEME shopeeauth
+SCHEME shopeebeeai
+SCHEME shopeemigooai
+SCHEME shopeesdk
+SCHEME tagmanager.c.com.shopee.id
+
+## Intent filter hosts
+HOST app.u.shopeepay.co.id
+HOST authenticate
+HOST cct.com.shopee.id
+HOST id.shp.ee
+HOST lite.shopee.co.id
+HOST s.shopee.co.id
+HOST shopee.co.id
+HOST shopeepay.co.id
+HOST spf.shopee.co.id
+HOST sv.shopee.co.id
+HOST u.shopee.co.id
+HOST www.shopee.co.id
+
+## Intent filter path prefixes
+PATH /u/
+PATH /universal-link/
+
+## Intent filter exact paths
+PATH_EXACT /oauth/callback
+
+## Intent filter actions
+ACTION android.intent.action.ACTION_POWER_CONNECTED
+ACTION android.intent.action.ACTION_POWER_DISCONNECTED
+ACTION android.intent.action.BATTERY_LOW
+ACTION android.intent.action.BATTERY_OKAY
+ACTION android.intent.action.BOOT_COMPLETED
+ACTION android.intent.action.DEVICE_STORAGE_LOW
+ACTION android.intent.action.DEVICE_STORAGE_OK
+ACTION android.intent.action.MAIN
+ACTION android.intent.action.SEND
+ACTION android.intent.action.TIMEZONE_CHANGED
+ACTION android.intent.action.TIME_SET
+ACTION android.intent.action.VIEW
+
+## Permissions
+USES_PERMISSION android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+USES_PERMISSION android.permission.ACCESS_COARSE_LOCATION
+USES_PERMISSION android.permission.ACCESS_FINE_LOCATION
+USES_PERMISSION android.permission.ACCESS_MEDIA_LOCATION
+USES_PERMISSION android.permission.ACCESS_NETWORK_STATE
+USES_PERMISSION android.permission.ACCESS_WIFI_STATE
+USES_PERMISSION android.permission.BLUETOOTH
+USES_PERMISSION android.permission.BLUETOOTH_CONNECT
+USES_PERMISSION android.permission.CAMERA
+USES_PERMISSION android.permission.CHANGE_NETWORK_STATE
+USES_PERMISSION android.permission.CHANGE_WIFI_STATE
+USES_PERMISSION android.permission.DETECT_SCREEN_CAPTURE
+USES_PERMISSION android.permission.DETECT_SCREEN_RECORDING
+USES_PERMISSION android.permission.FOREGROUND_SERVICE
+USES_PERMISSION android.permission.FOREGROUND_SERVICE_DATA_SYNC
+USES_PERMISSION android.permission.FOREGROUND_SERVICE_MICROPHONE
+USES_PERMISSION android.permission.FOREGROUND_SERVICE_PHONE_CALL
+USES_PERMISSION android.permission.GET_PACKAGE_SIZE
+USES_PERMISSION android.permission.HIDE_OVERLAY_WINDOWS
+USES_PERMISSION android.permission.INSTALL_SHORTCUT
+USES_PERMISSION android.permission.INTERNET
+USES_PERMISSION android.permission.MANAGE_OWN_CALLS
+USES_PERMISSION android.permission.MODIFY_AUDIO_SETTINGS
+USES_PERMISSION android.permission.NFC
+USES_PERMISSION android.permission.POST_NOTIFICATIONS
+USES_PERMISSION android.permission.QUERY_ALL_PACKAGES
+USES_PERMISSION android.permission.READ_BASIC_PHONE_STATE
+USES_PERMISSION android.permission.READ_CALENDAR
+USES_PERMISSION android.permission.READ_CONTACTS
+USES_PERMISSION android.permission.READ_EXTERNAL_STORAGE
+USES_PERMISSION android.permission.READ_MEDIA_AUDIO
+USES_PERMISSION android.permission.READ_MEDIA_IMAGES
+USES_PERMISSION android.permission.READ_MEDIA_VIDEO
+USES_PERMISSION android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+USES_PERMISSION android.permission.READ_PHONE_STATE
+USES_PERMISSION android.permission.RECEIVE_BOOT_COMPLETED
+USES_PERMISSION android.permission.RECORD_AUDIO
+USES_PERMISSION android.permission.SCHEDULE_EXACT_ALARM
+USES_PERMISSION android.permission.SYSTEM_ALERT_WINDOW
+USES_PERMISSION android.permission.SYSTEM_OVERLAY_WINDOW
+USES_PERMISSION android.permission.USE_BIOMETRIC
+USES_PERMISSION android.permission.USE_FINGERPRINT
+USES_PERMISSION android.permission.USE_FULL_SCREEN_INTENT
+USES_PERMISSION android.permission.VIBRATE
+USES_PERMISSION android.permission.WAKE_LOCK
+USES_PERMISSION android.permission.WRITE_CALENDAR
+USES_PERMISSION android.permission.WRITE_EXTERNAL_STORAGE
+USES_PERMISSION com.anddoes.launcher.permission.UPDATE_COUNT
+USES_PERMISSION com.android.launcher.permission.INSTALL_SHORTCUT
+USES_PERMISSION com.android.vending.BILLING
+USES_PERMISSION com.google.android.c2dm.permission.RECEIVE
+USES_PERMISSION com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+USES_PERMISSION com.google.android.gms.permission.AD_ID
+USES_PERMISSION com.google.android.providers.gsf.permission.READ_GSERVICES
+USES_PERMISSION com.htc.launcher.permission.READ_SETTINGS
+USES_PERMISSION com.htc.launcher.permission.UPDATE_SHORTCUT
+USES_PERMISSION com.huawei.android.launcher.permission.CHANGE_BADGE
+USES_PERMISSION com.huawei.android.launcher.permission.READ_SETTINGS
+USES_PERMISSION com.huawei.android.launcher.permission.WRITE_SETTINGS
+USES_PERMISSION com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA
+USES_PERMISSION com.majeur.launcher.permission.UPDATE_BADGE
+USES_PERMISSION com.sec.android.provider.badge.permission.READ
+USES_PERMISSION com.sec.android.provider.badge.permission.WRITE
+USES_PERMISSION com.shopee.id.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+USES_PERMISSION com.sonyericsson.home.permission.BROADCAST_BADGE
+USES_PERMISSION com.sonymobile.home.permission.PROVIDER_INSERT_BADGE
+
+## Declared permissions
+DECLARED_PERMISSION com.shopee.id.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+
+## Required hardware features
+USES_FEATURE android.hardware.camera
+USES_FEATURE android.hardware.camera.any
+USES_FEATURE android.hardware.camera.autofocus
+USES_FEATURE android.hardware.camera.flash
+USES_FEATURE android.hardware.camera.front
+USES_FEATURE android.hardware.camera2
+USES_FEATURE android.hardware.location.network
+USES_FEATURE android.hardware.microphone
+USES_FEATURE android.hardware.nfc
+USES_FEATURE android.hardware.sensor.proximity
+USES_FEATURE android.hardware.telephony
+
+## Queried packages (<queries><package>)
+QUERIED_PACKAGE asia.coolapp.chat
+QUERIED_PACKAGE com.amphoras.hidemyroot
+QUERIED_PACKAGE com.amphoras.hidemyrootadfree
+QUERIED_PACKAGE com.android.vending
+QUERIED_PACKAGE com.android.vending.billing.InAppBillingService.COIN
+QUERIED_PACKAGE com.bbk.launcher2
+QUERIED_PACKAGE com.chelpus.lackypatch
+QUERIED_PACKAGE com.chelpus.luckypatcher
+QUERIED_PACKAGE com.dbs.dbspaylah
+QUERIED_PACKAGE com.devadvance.rootcloak
+QUERIED_PACKAGE com.devadvance.rootcloakplus
+QUERIED_PACKAGE com.dimonvideo.luckypatcher
+QUERIED_PACKAGE com.facebook.katana
+QUERIED_PACKAGE com.facebook.lite
+QUERIED_PACKAGE com.facebook.orca
+QUERIED_PACKAGE com.formyhm.hideroot
+QUERIED_PACKAGE com.formyhm.hiderootPremium
+QUERIED_PACKAGE com.google.android.apps.maps
+QUERIED_PACKAGE com.instagram.android
+QUERIED_PACKAGE com.jkos.app
+QUERIED_PACKAGE com.koushikdutta.rommanager
+QUERIED_PACKAGE com.koushikdutta.rommanager.license
+QUERIED_PACKAGE com.koushikdutta.superuser
+QUERIED_PACKAGE com.miui.securitycenter
+QUERIED_PACKAGE com.noshufou.android.su
+QUERIED_PACKAGE com.noshufou.android.su.elite
+QUERIED_PACKAGE com.oppo.launcher
+QUERIED_PACKAGE com.pinterest
+QUERIED_PACKAGE com.ramdroid.appquarantine
+QUERIED_PACKAGE com.ramdroid.appquarantinepro
+QUERIED_PACKAGE com.samsung.android.samsungpay.gear
+QUERIED_PACKAGE com.samsung.android.spay
+QUERIED_PACKAGE com.saurik.substrate
+QUERIED_PACKAGE com.shopee.bke.digitalbank.enterprise
+QUERIED_PACKAGE com.shopee.bke.digitalbank.sg
+QUERIED_PACKAGE com.ss.android.ugc.trill
+QUERIED_PACKAGE com.thirdparty.superuser
+QUERIED_PACKAGE com.topjohnwu.magisk
+QUERIED_PACKAGE com.twitter.android
+QUERIED_PACKAGE com.viber.voip
+QUERIED_PACKAGE com.whatsapp
+QUERIED_PACKAGE com.yellowes.su
+QUERIED_PACKAGE com.zachspong.temprootremovejb
+QUERIED_PACKAGE com.zhiliaoapp.musically
+QUERIED_PACKAGE com.zing.zalo
+QUERIED_PACKAGE de.robv.android.xposed.installer
+QUERIED_PACKAGE eu.chainfire.supersu
+QUERIED_PACKAGE id.co.bankbkemobile.digitalbank
+QUERIED_PACKAGE jp.naver.line.android
+QUERIED_PACKAGE org.telegram.messenger
+QUERIED_PACKAGE org.telegram.messenger.web
+QUERIED_PACKAGE sg.com.maribankmobile.digitalbank
+QUERIED_PACKAGE sg.ndi.sp

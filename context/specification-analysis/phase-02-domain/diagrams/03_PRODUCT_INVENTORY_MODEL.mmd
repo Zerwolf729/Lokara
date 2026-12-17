@@ -1,0 +1,53 @@
+erDiagram
+    STORES ||--o{ PRODUCTS : "owns"
+    CATEGORIES ||--o{ PRODUCTS : "classifies"
+    PRODUCTS ||--o{ PRODUCT_VARIANTS : "has"
+    PRODUCTS ||--o{ PRODUCT_OPTIONS : "defines"
+    PRODUCT_OPTIONS ||--o{ PRODUCT_OPTION_VALUES : "values"
+    PRODUCT_VARIANTS ||--o{ PRODUCT_OPTION_VALUES : "selects"
+    PRODUCTS ||--o{ PRODUCT_IMAGES : "media"
+    PRODUCTS ||--o{ PRODUCT_MODERATIONS : "moderated_by"
+    PRODUCT_VARIANTS ||--|| INVENTORY_BALANCES : "1:1"
+    PRODUCT_VARIANTS ||--o{ INVENTORY_RESERVATIONS : "0..many"
+    PRODUCT_VARIANTS ||--o{ STOCK_MOVEMENTS : "0..many"
+
+    STORES {
+        uuid id
+        string store_status
+        string verification_status
+    }
+    PRODUCTS {
+        uuid id
+        uuid store_id
+        uuid category_id
+        string name
+        string product_status
+        string moderation_status
+    }
+    PRODUCT_VARIANTS {
+        uuid id
+        uuid product_id
+        string sku
+        int price_amount
+        string currency
+        json attributes
+    }
+    INVENTORY_BALANCES {
+        uuid variant_id
+        int on_hand_quantity
+        int reserved_quantity
+    }
+    INVENTORY_RESERVATIONS {
+        uuid id
+        uuid variant_id
+        int quantity
+        string reservation_status
+        datetime expires_at
+    }
+    STOCK_MOVEMENTS {
+        uuid id
+        uuid variant_id
+        string movement_type
+        int quantity_delta
+        uuid reference_id
+    }

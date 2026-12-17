@@ -1,0 +1,1939 @@
+# AndroidManifest component reconciliation — tokopedia-buyer
+
+Generated: 2026-12-16T11:44:20.949Z
+Package: com.tokopedia.tkpd
+Generator: 09-evidence/tools/reconcile-manifest-components.mjs
+
+Scope: every decoded split manifest under `00-reference-apks/tokopedia-buyer/decoded/*/AndroidManifest.xml`.
+This fuses base and configuration/dynamic-feature manifests, which the earlier
+base-only extraction did not do. Split provenance is retained for every component.
+
+## Per-split counts
+
+| Split | activity | activity-alias | service | receiver | provider | manifest bytes |
+|---|---:|---:|---:|---:|---:|---:|
+| base | 464 | 1 | 74 | 36 | 16 | 234802 |
+| com.tokopedia.tkpd | 464 | 1 | 74 | 36 | 16 | 234802 |
+| config.ar | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.arm64_v8a | 0 | 0 | 0 | 0 | 0 | 362 |
+| config.de | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.en | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.es | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.fr | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.hi | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.id | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.in | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.it | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.ja | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.ko | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.my | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.pt | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.ru | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.th | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.tr | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.vi | 0 | 0 | 0 | 0 | 0 | 346 |
+| config.xxhdpi | 0 | 0 | 0 | 0 | 0 | 363 |
+| config.zh | 0 | 0 | 0 | 0 | 0 | 346 |
+| df_a_dex | 0 | 0 | 0 | 0 | 0 | 977 |
+| df_kakao | 0 | 0 | 0 | 0 | 0 | 7708 |
+| df_kakao.config.arm64_v8a | 0 | 0 | 0 | 0 | 0 | 401 |
+| df_line | 2 | 0 | 0 | 0 | 0 | 3906 |
+| df_line.config.arm64_v8a | 0 | 0 | 0 | 0 | 0 | 398 |
+| df_line_nonus | 0 | 0 | 0 | 0 | 0 | 2937 |
+| df_location | 0 | 0 | 0 | 0 | 0 | 1286 |
+| df_location.config.arm64_v8a | 0 | 0 | 0 | 0 | 0 | 410 |
+| df_oppo_hyperboost | 0 | 0 | 0 | 0 | 0 | 3833 |
+| df_oppo_hyperboost.config.arm64_v8a | 0 | 0 | 0 | 0 | 0 | 431 |
+| df_pns_biz | 0 | 0 | 0 | 0 | 0 | 959 |
+
+## Fused union counts
+
+| Kind | Union (unique names) | Names declared in more than one split |
+|---|---:|---:|
+| activity | 466 | 464 |
+| activity-alias | 1 | 1 |
+| service | 74 | 74 |
+| receiver | 36 | 36 |
+| provider | 16 | 16 |
+
+Total fused component declarations (unique): 593
+
+## Cross-split duplicates
+
+- activity `androidx.activity.ComponentActivity` — declared in: base, com.tokopedia.tkpd
+- activity `androidx.compose.ui.tooling.PreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `androidx.credentials.playservices.HiddenActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.airbnb.android.showkase.ui.ShowkaseBrowserActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.apple.android.sdk.authentication.SDKUriHandlerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.apple.android.sdk.authentication.StartAuthenticationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.aweme.account.login.OTLIntentHandlerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.braintreepayments.api.BraintreeDeepLinkActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.android.ecommerce.ocr.view.OcrActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.bdinstall.migrate.MigrateDetectorActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.globalpayment.googlepayapi.PIPOPayActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.hybrid.spark.page.SparkActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.hybrid.spark.third.container.SparkThirdActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.foundation.saf.shell.SafTikTokShellActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.powerpermissions.FakeActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.safemode.SafeModeActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.safemode.SafeModeBlankActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.safemode.SmartProtected.fastboot.DownloadApkActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.safemode.SmartProtected.fastboot.FastBootBlankActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.safemode.SmartProtected.fastboot.FastBootRedirectActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.ugc.aweme.commercialize.compliance.advertiser.AdvertiserSettingsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.ugc.aweme.commercialize.compliance.personalization.AdPersonalizationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.ugc.aweme.commercialize.compliance.subscription.adfreeuk.ui.activity.AdFreeSubscriptionContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.ugc.aweme.commercialize.compliance.subscription.SubscriptionAdPageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.ugc.aweme.commercialize.compliance.thirdparty.DisconnectAdvertisersActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.ugc.aweme.commercialize.compliance.thirdparty.InteractedAdvertisersActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.ugc.aweme.commercialize.compliance.topics.AdTopicsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.ugc.aweme.commercialize.splash.show.NormalSplashAdActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.xbridge.base.activity.GetPermissionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.ies.xbridge.system.activity.GetPermissionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.lobby.internal.LobbyInvisibleActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.pipo.checkout.sdk.internal.CheckoutActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.pipo.checkout.sdk.internal.PIManagementActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.pipo.kyc.singpass.PipoMiddleActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.pipo.ocr.view.CardOcrActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.pipo.ttpay.onboarding.TTPayOnBoardingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.push.notification.PushActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.scene.ui.SceneContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.bytedance.sdk.account.OneTapLoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.cyberfend.cyfsecurity.CCADialogActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.facebook.CustomTabActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.facebook.CustomTabMainActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.facebook.FacebookActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.google.android.gms.auth.api.signin.internal.SignInHubActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.google.android.gms.common.api.GoogleApiActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.google.android.play.core.common.PlayCoreDialogWrapperActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.google.ar.core.InstallActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.kakao.sdk.auth.AuthCodeHandlerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.microblink.blinkcard.activity.BlinkCardActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.spotify.sdk.android.auth.LoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.account.share.data.read.ReadTempActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.account.share.data.write.activity.ShareDataActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.deviceregister.AActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.sdk.activity.BootstrapActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.sdk.activity.LiveDummyActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ShowDialogActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.airemix.impl.fragment.AIRemixContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.aabplugin.core.base.view.DFInstallBlankActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.agegate.activity.AccountDeletedActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.agegate.activity.FtcActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.agegate.activity.OperatorCompleteActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.leaked.password.LeakedPasswordInboxDialogActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.auth.I18nSignUpActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.auth.I18nSignUpActivityWithNoAnimation` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.auth.ui.login.QRCodeLoginVerifyHostActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.authorize.AuthorizeActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.authorize.AuthorizeNewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.passkey.management.PasskeyManagementActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.recover.RecoverAccountActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.twostep.TwoStep2046AuthActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.twostep.TwoStepAuthActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.twostep.TwoStepVerificationManagementActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.ui.MusCountryListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.v2.base.CommonFlowActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.login.v2.ui.SignUpOrLoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.loginapproval.ConfirmLoginPageHostActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.org.create.OrgAccountsListHostActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.org.permissions.ManageOrgPermissionsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.otl.BaseOTLIntentHandlerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.passwordless.GoPasswordlessActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.passwordless.leaked.LeakedGoPasswordlessActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.pin.CreateOrManagePINActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.reactive.ReactiveAccountActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.risk.notification.RiskNotificationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.security.SecurityCheckUpActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.ui.BindOrModifyPhoneActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.ui.EmailConsentPageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.ui.SmsConsentPageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.unbind.UnbindPhoneOrEmailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.account.verify.TransparentCodeVerificationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.activity.AnalyticsDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ailivephoto.AILivePhotoCreateActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ailivephoto.AILivePhotoMiddleActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.aime.hub.view.AIMEHubActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.aime.navigation.AimeActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.amazon.service.BwaRedirectUriReceiverActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.anchor.AnchorBaseActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.anchor.liveevent.LiveEventSelectionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.app.PushCameraBlurActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.app.PushLoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.audiomode.vopclone.instantclone.InstantCloneVoiceActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.autofill.settings.AdBrowserSettingsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.biz.bnpl.biz.entry.BNPLTransparentEntryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.bullet.BulletContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.bullet.SingleTaskBulletContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.challenge.ui.ChallengeDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.changeregion.ui.MusCountryListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.child.ChildEmptyFinishActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.choosemusic.activity.ChooseMusicActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.choosemusic.activity.MusicDetailListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.comment.image.CommentImageEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.comment.photocomment.PhotoDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.comment.photocomment.PhotoDetailActivityV2` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaAutoReplyEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaAutoReplyListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaMessageSettingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaWelcomeMessageEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.hybrid.impl.web.service.impl.AdWebSparkActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.im.ChatCheckLoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.checkout.CheckoutActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.onestep.OnestepCheckoutActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.ordersv2.OrdersV2Activity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.ordersv2.OrdersV2OrderDetailsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.pdp.PdpActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.shop.ShopActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.thankyou.ThankYouActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.compliance.business.kidsmode.KidsRelaunchPopup` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.compliance.business.phl.PhlActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.compliance.consent.termsconditions.existing.KRExistingUserTermsConsentDialog` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.compliance.protection.timelock.ui.activity.TimeUnlockActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.component.base.ui.PipoTransparentActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.coverpreview.activity.NewCoverPreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.CQRCodeFailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.creatoredit.CreatorCaptionEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.creatortools.CreatorToolsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.creatortools.videogift.VideoGiftEligibilityActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.creatortools.videogift.VideoGiftSettingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.crossplatform.activity.CrossPlatformActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.deeplink.AppLinkHandlerV2` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.deeplink.DeepLinkActivityV2` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.deeplink.DeeplinkNewHookActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.deeplink.RequireLoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.deeplink.UpdateTipActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.detail.ui.DetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.donation.webpage.DonationWebPageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.donation.webpage.DonationWebPageDialogActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.download.component_api.activity.DownloadDelegateActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.dsp.journey.MusicDspJourneyActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.dsp.main.MusicDspActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.dsp.main.MusicDspLibraryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.dsp.main.MusicDspPlayerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.anchor.fragment.EcCommentAnchorPanelActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.anchor.fragment.EcVideoAnchorPanelActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.address.edit.AddressEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.address.edit.detail.AddressEditDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.address.list.AddressListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.address.map.AddressMapDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.messagecenter.MessageCenterActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.osp.page.CombinedSkuOrderSubmitActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.osp.page.MiniOspActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.osp.page.OrderSubmitActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.osp.page.TransparentLoadingOSPActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.bnpl.BnplMiddleActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.polling.PaymentFinishPollingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.subpayment.SubPaymentListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.view.PaymentTransitionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.pdp.sea.blacklight.SeaPdpBlackLightActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.pdp.sea.ui.SeaPdpActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.pdp.ui.PdpActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.pdpv2.PdpV2Activity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.review.gallery.ReviewGalleryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.selector.EcChoosePhotoActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.base.widget.regionpicker.activity.DistrictActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.compliance.utils.ComplianceDialogActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.epharmacy.router.EpharmacyEntryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.search.page.ai.EcAISearchActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.search.page.EcSearchActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.search.vision.PhotoSearchActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.search.vision.record.EcTakePhotoActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.showcase.innerflow.InnerFlowActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.showcase.mix.view.StoreMixActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.showcase.showcase.ShowcaseActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.singpass.RedirectUriReceiverActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.singpass.TransparentSingPassHandleActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.tokopro.address.edit.TokoAddressEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.tokopro.address.list.TokoAddressListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.tokopro.address.map.TokoAddressMapActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.tokopro.blackpage.TokoBlackPageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.tokopro.pdp.TokoPdpActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.ug.popup.view.ShopTabOverlayActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.ug.trending.page.ECAuctionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommerce.ug.trending.page.ECTrendingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommercelive.audience.common.playback.ECLivePlaybackActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ecommercelive.audience.common.videoreplay.ECLiveVideoReplayActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.favorites.ui.UserFavoritesActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.fe.method.ImageChooseActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.fe.method.upload.ImageChooseUploadActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.fe.method.upload.PreviewUploadActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.feed.landscape.Landscape270FeedActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.feed.landscape.LandscapeFeedActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.feed.ui.VideoPlayActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.foundation.activity.CommonTransparentActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.general.AnchorGeneralHybridActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.history.AdWebHistoryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.homepage.msadapt.DoubleFragmentMainActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.host.TikTokHostActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.hybridkit.spark.TranslucentActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.im.chatlist.impl.feature.messagerequest.ui.MessageRequestActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.im.creative.common.impl.framework.IMCreativeContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.im.creative.common.impl.framework.IMCreativeTransparentBgContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.im.sdk.chat.ui.powerpage.SelectChatMsgHostActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.im.sdk.chat.ui.singleactivity.ChatShellActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.im.sharepanel.impl.relations.ui.activity.RelationSelectActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.interactive.task.minigames.GamesCenterViewAllActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.interest.UpdateInterestActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.journey.NewUserJourneyActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.choosemusic.activity.ChooseMusicActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.choosemusic.activity.MusicDetailListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.discovery.detail.DiscoveryFeedActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.discovery.gallery.GalleryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.homepage.ui.KidsMainActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.liked.detail.FavoriteFeedActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.profile.HeaderDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.setting.items.clearcache.KidsDiskClearActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.setting.items.language.KidsLanguageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.kids.setting.KidsSettingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.landpage.popup.AdLandingPageFullScreenActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.lemon.postmode.ui.activity.Lemon8PostDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.livewallpaper.ui.LiveWallPaperPreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.livewallpaper.ui.LocalLiveWallPaperActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.login.ui.LogoutDialogActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.main.MainActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.miniapp.appgroup.MicroAppGroupActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.miniapp.RecentlyUsedMicroAppActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.mix.createmix.CreatePlaylistActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.mix.editname.ChangePlaylistNameActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.mix.editplaylist.EditPlaylistActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.mix.manageplaylist.ManagePlaylistActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.mix.mixdetail.MixFeedManagerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.mix.videodetail.MixVideoDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.music.addtodsp.auth.RedirectUriReceiverActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.music.fanspotlight.FanSpotlightActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.music.mymusic.detail.MyMusicDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.music.mymusic.main.MyMusicActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.music.search.SearchMusicActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.music.ui.EditOriginMusicTitleActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.music.ui.MusicDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.newcreatoredit.NewCreatorCaptionEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.NewUserJourneyContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.nfc.KycNfcScanningActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.notification.MusNotificationDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.notification.UserListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.nows.feed.caption.NowCaptionEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.paidseries.broadcaster.before.activity.PaidSeriesAddActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.passkey.AdActTransitionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.pipo.auth.PipoAuthActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.pipo.ccdc.ocr.MicroblinkCCDCOcrActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.pipo.payments.braintree.PayPalTransitionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.pipo.payments.braintree.VenmoTransitionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.pns.agegate.view.PNSAgeGateContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.pns.universalpopup.core.ui.UniversalPopupActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.poi.detail.dishes.PoiRecommendDishesDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.poi.detail.gallery.PoiGalleryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.poi.uiwidget.gallery.dishes.PoiDishesGalleryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.poi.uiwidget.gallery.PoiGalleryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.poi.uiwidget.gallery.PoiGalleryActivityForReviews` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.poi.uiwidget.gallery.reviews.PoiReviewsGalleryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.qrcode.TextQRCodeActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.qrcode.view.QRCodePermissionActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.qrcode.view.ScanQRCodeActivityV2` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.question.QuestionDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.rich.reward.ui.RewardAdActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.search.pages.core.ui.activity.SearchResultActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.search.pages.result.effectlist.core.ui.SearchEffectListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.search.pages.result.livelist.core.ui.SearchLiveListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.search.pages.result.topsearch.minis.core.SearchMinisAllResultsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.search.pages.visualsearch.landingpage.VisualSearchDetailSingleActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.series.innerfeed.activity.SeriesInnerFeedActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.series.payment.activity.SeriesRefundConfirmationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.serviceplugin.AddServicePluginAnchorActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.setting.I18nSettingManageMyAccountActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.setting.page.accessibility.DynamicFontSizeActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.setting.ui.AdSettingsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.setting.ui.BusinessAccountActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.setting.ui.PushSettingNotificationChoiceActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.setting.ui.SettingContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.setting.ui.VideoAuthorizationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.setting.verification.BlueVerificationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.share.gif.ui.VideoShare2GifEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.share.gif.ui.VideoShare2GifPreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.shortcut.ShortcutProxyActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.shortvideo.photo2sticker.ui.IMCustomStickerCreationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.shortvideo.photo2sticker.ui.Photo2StickerEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.shortvideo.video2sticker.ui.Video2StickerEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.shoutouts.player.ShoutoutsPlayActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.social.creation.mediapicker.SocialMediaPickerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.specact.mesentra.LoadingWebPageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.aivideo.detail.page.TakoAiVideoDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.camera.base.TakoCameraRecordActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.multipletemplate.gallery.picker.TakoGalleryPickerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.multipletemplate.TakoTemplateActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.otherpage.image.backstop.TakoImageBackstopActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.otherpage.image.create.TakoImageCreateActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.otherpage.image.detail.TakoImageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.otherpage.image.edit.TakoImageEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.otherpage.languagestyle.ui.TakoLanguageStyleSettingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.otherpage.share.ui.TakoSharePageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.otherpage.video.TakoVideoDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.otherpage.waiting.TakoWaitingListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tako.ui.TakoChatActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.theater.asset.clouddraft.CameoCloudDraftListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.theater.asset.clouddraft.CameoPreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.theater.profile.AITheaterProfileActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.tkpd.arch.task.nfc.NFCHandlerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ug.shortcut.ShortcutInnerPageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.ui.RewardAdActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.utils.AppWidgetLinkProxyActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.verify.bio.BioVerifyTransparentActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.view.ProfileNaviActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.aweme.wiki.AddWikiActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.awemepushlib.ui.NotificationSettingPageAuthGuideActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.profile.background.ProfileBgImagePreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.profile.background.ProfileBgVideoListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.profile.background.ProfileBgVideoPreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.profile.info.identifier.page.ProfileIdentifierActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.aigc.ProfileAigcIntroHostActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.aigc.ProfileAigcMainActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.camera.LiveCoverCameraActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.cut.AvatarChooseActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.cut.AvatarCutActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.enlarge.EnlargeAvatarActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.enlarge.EnlargeAvatarOptActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.following.ui.FollowRelationTabActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.ui.CropActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.ui.HeaderDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.ui.I18nHeaderDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.ui.ProfileEditActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.ui.ProfileEditBioUrlActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.ur.utils.ProfileAvatarChoosePhotoActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.profile.business.user.creator.product.hybrid.activity.AuthTransitActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.pns.privacy.setting.paprompt.ui.PaPromptContainerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.pns.ui.ManageByParentIntermediateActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.pns.ui.ScheduleDowntimeServerDrivenActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.report.ReportWebContainer` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.tkpd.code.offline.creative.imagepicker.TKPDSysImagePickerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.tkpd.code.offline.creative.tools.TKPDDisabledCreativeActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.tkpdinbox.ui.debug.TkpdInboxNetworkDebugActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.tkpdinbox.ui.debug.TkpdInboxNetworkDebugDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.tkpdinbox.ui.inbox.InboxActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tiktok.tkpdinbox.ui.notifi.NotificationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.tools.chat.demo.AiChatDemoActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.trill.main.shortcut.ShortcutMessageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.trill.main.shortcut.ShortcutShootingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.trill.setting.PushSettingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.android.ugc.trill.setting.VideoLanguageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.n_project.opensdk_tt.ui.Lemon8AuthActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.ss.n_project.opensdk_tt.ui.WebAuthActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.stripe.android.pushProvisioning.PushProvisioningActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.additional_check.view.activity.BiometricOfferingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.additional_check.view.activity.LinkAccountReminderActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.additional_check.view.activity.TwoFactorActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.buyerorder.detail.revamp.activity.SeeInvoiceActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.buyerorder.recharge.presentation.activity.RechargeOrderDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.chooseaccount.view.fingerprint.ChooseAccountFingerprintActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.chooseaccount.view.general.ChooseAccountActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.chooseaccount.view.ocl.OclChooseAccountActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.common.topupbills.favoritepage.view.activity.TopupBillsPersoFavoriteNumberActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.common.topupbills.favoritepage.view.activity.TopupBillsPersoSavedNumberActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.common.topupbills.view.activity.TopupBillsSearchNumberActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.digital.home.presentation.activity.DigitalHomePageSearchActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.digital.home.presentation.activity.RechargeHomepageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.digitalcheckout.presentation.activity.DigitalCartActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.digitaldynamicproductdetail.DigitalDynamicProductDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.digitalproductdetail.presentation.activity.DigitalPDPDataPlanActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.digitalproductdetail.presentation.activity.DigitalPDPPulsaActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.emoney.view.activity.EmoneyCheckBalanceActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginfingerprint.view.activity.MainLoginFingerprintActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginfingerprint.view.activity.RegisterFingerprintActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginfingerprint.view.activity.SettingFingerprintActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginfingerprint.view.activity.VerifyFingerprintActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginkit.view.LoginLauncherActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.forbidden.ForbiddenActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.login.view.activity.LoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.login.view.activity.LoginEmailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.managename.view.activity.AddNameActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.redefineregisteremail.view.RedefineRegisterEmailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.registerinitial.view.activity.RegisterEmailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.registerinitial.view.activity.RegisterInitialActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.termprivacy.TermPrivacyActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.tt_account_binding.view.benefit.bottomsheet.TiktokBindingBottomSheetActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.tt_account_binding.view.registerphonenumber.BindingRegisterPhoneNumberActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.tt_account_binding.view.TiktokBindingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.tt_account_binding.view.TiktokLoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.loginregister.ug.diversion.view.TikTokRedirectLoginActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.logout.ForceLogoutDialogActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.logout.LogoutActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.logout.ocl.OclLogoutEmptyActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.managepassword.addpassword.view.activity.AddPasswordActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.managepassword.forgotpassword.view.activity.ForgotPasswordActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.managepassword.haspassword.view.activity.HasPasswordActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.managepassword.ManagePasswordWebViewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.payment.activity.TopPayActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.rechargecreditcard.RechargeCCActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.rechargegeneral.presentation.activity.RechargeGeneralActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.rechargepdpemoney.presentation.activity.EmoneyPdpActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.securitysetting.addphone.view.activity.AddPhoneActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.securitysetting.addphone.view.activity.NewAddPhoneActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.securitysetting.addpin.view.activity.AddPinActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.securitysetting.addpin.view.activity.AddPinFrom2FAActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.securitysetting.addpin.view.activity.PinCompleteActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.securitysetting.addpin.view.activity.PinOnboardingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.securitysetting.changepin.view.activity.ChangePinActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.accountsecurity.AccountSecurityActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.applanguage.TkpdAppLanguageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.darkmode.ui.DarkModeConfigActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.changebiousername.view.activity.EditProfileChangeBioUsernameActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.changebirthdate.view.activity.EditProfileChangeBirthDateActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.changegender.view.activity.EditProfileChangeGenderActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.changename.view.activity.EditProfileChangeNameActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.main.view.activity.EditProfileMainActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.mediauploader.camera.view.activity.MediaUploaderCameraActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.mediauploader.gallery.view.activity.MediaUploaderGalleryActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.mediauploader.photopreview.view.activity.MediaUploaderPhotoPreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.editprofile.mediauploader.photoviewer.view.activity.MediaUploaderPhotoViewerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.homesetting.UserSettingActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.kyd.addemail.KydAddEmailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.kyd.KydActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.kyd.KydRouterActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.kyd.onprogress.KydOnProgressActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.kyd.success.KydSuccessActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.notification.email.view.activity.NotificationEmailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.notification.main.view.activity.NotificationMainActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.notification.push.view.activity.NotificationPushActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.notification.sms.view.activity.NotificationSmsActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.privacycenter.ConsentWithdrawalActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.settings.privacycenter.PrivacyCenterActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.tokopro.openauthorize.AwemeAuthorizedActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.topupbills.postpaid.TelcoPostpaidActivityStub` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.topupbills.telco.postpaid.activity.TelcoPostpaidActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.updateinactivephone.features.accountlist.InactivePhoneAccountListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.updateinactivephone.features.imagepicker.InactivePhoneImagePickerActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.updateinactivephone.features.InactivePhoneActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.updateinactivephone.features.inputoldphonenumber.activity.InputOldPhoneNumberActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.updateinactivephone.features.onboarding.regular.InactivePhoneRegularActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.updateinactivephone.features.onboarding.withpin.InactivePhoneWithPinActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.updateinactivephone.features.submitnewphone.InactivePhoneSubmitDataActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.updateinactivephone.features.successpage.InactivePhoneSuccessPageActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.verification.otp.view.activity.VerificationActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.verification.qrcode.view.activity.LoginByQrActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.verification.qrcode.view.activity.LoginByQrResultActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.vouchergame.detail.view.activity.VoucherGameDetailActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.vouchergame.list.view.activity.VoucherGameListActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.webview.BaseSimpleWebViewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.webview.BrowserRedirectActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.webview.download.BaseDownloadAppLinkActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tokopedia.webview.download.BaseDownloadHtmlActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tt.appbrandimpl.bdp.View.BdpTransferActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.tts.oecverify.twiceverify.TwiceVerifyWebActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.zhihu.matisse.internal.ui.AlbumPreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.zhihu.matisse.internal.ui.SelectedPreviewActivity` — declared in: base, com.tokopedia.tkpd
+- activity `com.zhihu.matisse.ui.MatisseActivity` — declared in: base, com.tokopedia.tkpd
+- activity `net.openid.appauth.AuthorizationManagementActivity` — declared in: base, com.tokopedia.tkpd
+- activity `net.openid.appauth.RedirectUriReceiverActivity` — declared in: base, com.tokopedia.tkpd
+- activity-alias `com.ss.android.ugc.aweme.splash.SplashActivity` — declared in: base, com.tokopedia.tkpd
+- service `androidx.credentials.playservices.CredentialProviderMetadataHolder` — declared in: base, com.tokopedia.tkpd
+- service `androidx.room.MultiInstanceInvalidationService` — declared in: base, com.tokopedia.tkpd
+- service `androidx.work.impl.background.systemalarm.SystemAlarmService` — declared in: base, com.tokopedia.tkpd
+- service `androidx.work.impl.background.systemjob.SystemJobService` — declared in: base, com.tokopedia.tkpd
+- service `androidx.work.impl.foreground.SystemForegroundService` — declared in: base, com.tokopedia.tkpd
+- service `com.adm.push.ADMMessageHandler` — declared in: base, com.tokopedia.tkpd
+- service `com.adm.push.ADMMessageHandlerJob` — declared in: base, com.tokopedia.tkpd
+- service `com.aweme.storage.CompatJobService` — declared in: base, com.tokopedia.tkpd
+- service `com.aweme.storage.JobService` — declared in: base, com.tokopedia.tkpd
+- service `com.benchmark.BenchmarkService` — declared in: base, com.tokopedia.tkpd
+- service `com.benchmark.collection.service.ByteBenchService` — declared in: base, com.tokopedia.tkpd
+- service `com.bytedance.apm6.traffic.TrafficTransportService` — declared in: base, com.tokopedia.tkpd
+- service `com.bytedance.common.wschannel.client.WsClientService` — declared in: base, com.tokopedia.tkpd
+- service `com.bytedance.common.wschannel.server.WsChannelService` — declared in: base, com.tokopedia.tkpd
+- service `com.bytedance.ies.telecom.RequestMobileService` — declared in: base, com.tokopedia.tkpd
+- service `com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService` — declared in: base, com.tokopedia.tkpd
+- service `com.bytedance.memdump.upload.HprofUploadJobService` — declared in: base, com.tokopedia.tkpd
+- service `com.bytedance.ttnet.hostmonitor.HostMonitor` — declared in: base, com.tokopedia.tkpd
+- service `com.coloros.service.CompatibleOppoMessageHandleService` — declared in: base, com.tokopedia.tkpd
+- service `com.coloros.service.OppoMessageHandleService` — declared in: base, com.tokopedia.tkpd
+- service `com.fcm.service.FcmRegistrationJobIntentService` — declared in: base, com.tokopedia.tkpd
+- service `com.fcm.service.SSGcmListenerService` — declared in: base, com.tokopedia.tkpd
+- service `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery` — declared in: base, com.tokopedia.tkpd
+- service `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` — declared in: base, com.tokopedia.tkpd
+- service `com.google.android.gms.auth.api.signin.RevocationBoundService` — declared in: base, com.tokopedia.tkpd
+- service `com.google.android.gms.measurement.AppMeasurementJobService` — declared in: base, com.tokopedia.tkpd
+- service `com.google.android.gms.measurement.AppMeasurementService` — declared in: base, com.tokopedia.tkpd
+- service `com.google.firebase.components.ComponentDiscoveryService` — declared in: base, com.tokopedia.tkpd
+- service `com.google.firebase.messaging.FirebaseMessagingService` — declared in: base, com.tokopedia.tkpd
+- service `com.google.mlkit.common.internal.MlKitComponentDiscoveryService` — declared in: base, com.tokopedia.tkpd
+- service `com.heytap.msp.push.service.DataMessageReceivingService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.http.OpenUrlService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.message.log.LogService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.message.NotifyService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.newmedia.redbadge.RedbadgeHandler` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.newmedia.redbadge.RedBadgePushProcessService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.push.DefaultService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.socialbase.downloader.downloader.DownloadService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.socialbase.downloader.impls.DownloadHandleService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.socialbase.downloader.notification.DownloadNotificationService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.account.otl.LoginSyncService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.app.crash.LaunchProtectService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.dsp.playerservice.plugin.mediasession.common.MediaSessionService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.effect.EffectCompatJobService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.effect.EffectJobService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.feed.background.AudioMediaSessionService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.feed.background.BackgroundAudioBrowserService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.lancet.jobscheduler.SubJobInfoSchedulerService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.lifecycle.task.ForegroundShortService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.lifecycle.task.KeepWarmJobService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.lifecycle.task.TaskLifecycleProbeService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.live.livehostimpl.BgBroadcastService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.livewallpaper.AmeLiveWallpaper` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.memory.kill.RestartApplicationService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.push.downgrade.notice.MainProcessWsChannelService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.tile.HotVideoTileService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.tile.PublishTileService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.aweme.widget.AppWidgetSchedulerService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.awemepushlib.di.ies.MessageHandler` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.mediabox.bgplay.notification.BgPlayService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.tiktok.samsungfinder.SamsungSearchTikTokBrowserService` — declared in: base, com.tokopedia.tkpd
+- service `com.ss.android.ugc.trill.account.TiktokAuthService` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService0` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService1` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService2` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService3` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService4` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService5` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService6` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService7` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService8` — declared in: base, com.tokopedia.tkpd
+- service `org.chromium.content.app.SandboxedProcessService9` — declared in: base, com.tokopedia.tkpd
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy` — declared in: base, com.tokopedia.tkpd
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy` — declared in: base, com.tokopedia.tkpd
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy` — declared in: base, com.tokopedia.tkpd
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy` — declared in: base, com.tokopedia.tkpd
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `androidx.work.impl.background.systemalarm.RescheduleReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `androidx.work.impl.diagnostics.DiagnosticsReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.adm.push.ADMMessageHandler$Receiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.appsflyer.MultipleInstallBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.appsflyer.SingleInstallBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.bytedance.applog.collector.Collector` — declared in: base, com.tokopedia.tkpd
+- receiver `com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.google.android.gms.measurement.AppMeasurementReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.google.firebase.iid.FirebaseInstanceIdReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.common.applog.HotsoonReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.message.MessageReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.push.DefaultReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.push.window.oppo.ScreenReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.common.net.NetworkReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.common.net.NetWorkStateReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.cubes.engage.EngageBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.im.sdk.notification.PushQuickActionReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.lifecycle.LifecycleActiveReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.push.am.CrossProcReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.push.CustomActionPushReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.search.widget.core.ui.SearchMiddleWidget` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.aweme.share.systemshare.SystemShareTargetChosenReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.awemepushlib.os.receiver.NotificationBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.awemepushlib.PushDirectReplyReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.awemepushlib.PushDislikeActionReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.ss.android.ugc.trill.abtest.impl.NotificationBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- receiver `com.tokopedia.webview.verification.util.SmsBroadcastReceiver` — declared in: base, com.tokopedia.tkpd
+- provider `androidx.core.content.FileProvider` — declared in: base, com.tokopedia.tkpd
+- provider `androidx.startup.InitializationProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.bytedance.apm.battery.dao.MonitorContentProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.bytedance.preinstall.attribution.provider.PreinstallAttributionProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.facebook.FacebookContentProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.facebook.internal.FacebookInitProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.google.firebase.provider.FirebaseInitProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.google.mlkit.common.internal.MlKitInitProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.ss.android.account.share.data.write.provider.SecShareDataProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.ss.android.ugc.aweme.account.provider.AccountInfoProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.ss.android.ugc.aweme.account.provider.OneTapLoginTokenProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.ss.android.ugc.aweme.crash.cp.ShellProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.ss.android.ugc.aweme.lemon.TTReferrerForLemon8Provider` — declared in: base, com.tokopedia.tkpd
+- provider `com.ss.android.ugc.aweme.livewallpaper.WallPaperDataProvider` — declared in: base, com.tokopedia.tkpd
+- provider `com.ss.android.ugc.aweme.memory.kill.RestartContentProvider` — declared in: base, com.tokopedia.tkpd
+- provider `org.jetbrains.compose.resources.AndroidContextProvider` — declared in: base, com.tokopedia.tkpd
+
+## All components by split
+
+### base
+
+**activity** (464)
+
+- `androidx.activity.ComponentActivity`
+- `androidx.compose.ui.tooling.PreviewActivity` — exported
+- `androidx.credentials.playservices.HiddenActivity`
+- `com.airbnb.android.showkase.ui.ShowkaseBrowserActivity` — exported
+- `com.apple.android.sdk.authentication.SDKUriHandlerActivity`
+- `com.apple.android.sdk.authentication.StartAuthenticationActivity`
+- `com.aweme.account.login.OTLIntentHandlerActivity` — exported
+- `com.braintreepayments.api.BraintreeDeepLinkActivity` — exported
+- `com.bytedance.android.ecommerce.ocr.view.OcrActivity`
+- `com.bytedance.bdinstall.migrate.MigrateDetectorActivity`
+- `com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity`
+- `com.bytedance.globalpayment.googlepayapi.PIPOPayActivity` — exported
+- `com.bytedance.hybrid.spark.page.SparkActivity`
+- `com.bytedance.hybrid.spark.third.container.SparkThirdActivity`
+- `com.bytedance.ies.foundation.saf.shell.SafTikTokShellActivity`
+- `com.bytedance.ies.powerpermissions.FakeActivity`
+- `com.bytedance.ies.safemode.SafeModeActivity` — process=:safemode
+- `com.bytedance.ies.safemode.SafeModeBlankActivity` — process=:safemode
+- `com.bytedance.ies.safemode.SmartProtected.fastboot.DownloadApkActivity` — process=:safemode
+- `com.bytedance.ies.safemode.SmartProtected.fastboot.FastBootBlankActivity` — process=:safemode
+- `com.bytedance.ies.safemode.SmartProtected.fastboot.FastBootRedirectActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.advertiser.AdvertiserSettingsActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.personalization.AdPersonalizationActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.subscription.adfreeuk.ui.activity.AdFreeSubscriptionContainerActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.subscription.SubscriptionAdPageActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.thirdparty.DisconnectAdvertisersActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.thirdparty.InteractedAdvertisersActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.topics.AdTopicsActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.splash.show.NormalSplashAdActivity`
+- `com.bytedance.ies.xbridge.base.activity.GetPermissionActivity`
+- `com.bytedance.ies.xbridge.system.activity.GetPermissionActivity`
+- `com.bytedance.lobby.internal.LobbyInvisibleActivity`
+- `com.bytedance.pipo.checkout.sdk.internal.CheckoutActivity` — exported
+- `com.bytedance.pipo.checkout.sdk.internal.PIManagementActivity` — exported
+- `com.bytedance.pipo.kyc.singpass.PipoMiddleActivity`
+- `com.bytedance.pipo.ocr.view.CardOcrActivity`
+- `com.bytedance.pipo.ttpay.onboarding.TTPayOnBoardingActivity`
+- `com.bytedance.push.notification.PushActivity`
+- `com.bytedance.scene.ui.SceneContainerActivity`
+- `com.bytedance.sdk.account.OneTapLoginActivity`
+- `com.cyberfend.cyfsecurity.CCADialogActivity`
+- `com.facebook.CustomTabActivity` — exported
+- `com.facebook.CustomTabMainActivity`
+- `com.facebook.FacebookActivity`
+- `com.google.android.gms.auth.api.signin.internal.SignInHubActivity`
+- `com.google.android.gms.common.api.GoogleApiActivity`
+- `com.google.android.play.core.common.PlayCoreDialogWrapperActivity`
+- `com.google.ar.core.InstallActivity`
+- `com.kakao.sdk.auth.AuthCodeHandlerActivity` — exported
+- `com.microblink.blinkcard.activity.BlinkCardActivity`
+- `com.spotify.sdk.android.auth.LoginActivity`
+- `com.ss.android.account.share.data.read.ReadTempActivity`
+- `com.ss.android.account.share.data.write.activity.ShareDataActivity` — exported
+- `com.ss.android.deviceregister.AActivity`
+- `com.ss.android.sdk.activity.BootstrapActivity` — exported
+- `com.ss.android.sdk.activity.LiveDummyActivity`
+- `com.ss.android.ShowDialogActivity`
+- `com.ss.android.ugc.airemix.impl.fragment.AIRemixContainerActivity`
+- `com.ss.android.ugc.aweme.aabplugin.core.base.view.DFInstallBlankActivity`
+- `com.ss.android.ugc.aweme.account.agegate.activity.AccountDeletedActivity`
+- `com.ss.android.ugc.aweme.account.agegate.activity.FtcActivity`
+- `com.ss.android.ugc.aweme.account.agegate.activity.OperatorCompleteActivity`
+- `com.ss.android.ugc.aweme.account.leaked.password.LeakedPasswordInboxDialogActivity`
+- `com.ss.android.ugc.aweme.account.login.auth.I18nSignUpActivity`
+- `com.ss.android.ugc.aweme.account.login.auth.I18nSignUpActivityWithNoAnimation`
+- `com.ss.android.ugc.aweme.account.login.auth.ui.login.QRCodeLoginVerifyHostActivity`
+- `com.ss.android.ugc.aweme.account.login.authorize.AuthorizeActivity`
+- `com.ss.android.ugc.aweme.account.login.authorize.AuthorizeNewActivity`
+- `com.ss.android.ugc.aweme.account.login.passkey.management.PasskeyManagementActivity`
+- `com.ss.android.ugc.aweme.account.login.recover.RecoverAccountActivity`
+- `com.ss.android.ugc.aweme.account.login.twostep.TwoStep2046AuthActivity`
+- `com.ss.android.ugc.aweme.account.login.twostep.TwoStepAuthActivity`
+- `com.ss.android.ugc.aweme.account.login.twostep.TwoStepVerificationManagementActivity`
+- `com.ss.android.ugc.aweme.account.login.ui.MusCountryListActivity`
+- `com.ss.android.ugc.aweme.account.login.v2.base.CommonFlowActivity`
+- `com.ss.android.ugc.aweme.account.login.v2.ui.SignUpOrLoginActivity`
+- `com.ss.android.ugc.aweme.account.loginapproval.ConfirmLoginPageHostActivity`
+- `com.ss.android.ugc.aweme.account.org.create.OrgAccountsListHostActivity`
+- `com.ss.android.ugc.aweme.account.org.permissions.ManageOrgPermissionsActivity`
+- `com.ss.android.ugc.aweme.account.otl.BaseOTLIntentHandlerActivity`
+- `com.ss.android.ugc.aweme.account.passwordless.GoPasswordlessActivity`
+- `com.ss.android.ugc.aweme.account.passwordless.leaked.LeakedGoPasswordlessActivity`
+- `com.ss.android.ugc.aweme.account.pin.CreateOrManagePINActivity`
+- `com.ss.android.ugc.aweme.account.reactive.ReactiveAccountActivity`
+- `com.ss.android.ugc.aweme.account.risk.notification.RiskNotificationActivity`
+- `com.ss.android.ugc.aweme.account.security.SecurityCheckUpActivity`
+- `com.ss.android.ugc.aweme.account.ui.BindOrModifyPhoneActivity`
+- `com.ss.android.ugc.aweme.account.ui.EmailConsentPageActivity`
+- `com.ss.android.ugc.aweme.account.ui.SmsConsentPageActivity`
+- `com.ss.android.ugc.aweme.account.unbind.UnbindPhoneOrEmailActivity`
+- `com.ss.android.ugc.aweme.account.verify.TransparentCodeVerificationActivity`
+- `com.ss.android.ugc.aweme.activity.AnalyticsDetailActivity`
+- `com.ss.android.ugc.aweme.ailivephoto.AILivePhotoCreateActivity`
+- `com.ss.android.ugc.aweme.ailivephoto.AILivePhotoMiddleActivity`
+- `com.ss.android.ugc.aweme.aime.hub.view.AIMEHubActivity`
+- `com.ss.android.ugc.aweme.aime.navigation.AimeActivity`
+- `com.ss.android.ugc.aweme.amazon.service.BwaRedirectUriReceiverActivity`
+- `com.ss.android.ugc.aweme.anchor.AnchorBaseActivity`
+- `com.ss.android.ugc.aweme.anchor.liveevent.LiveEventSelectionActivity`
+- `com.ss.android.ugc.aweme.app.PushCameraBlurActivity`
+- `com.ss.android.ugc.aweme.app.PushLoginActivity`
+- `com.ss.android.ugc.aweme.audiomode.vopclone.instantclone.InstantCloneVoiceActivity`
+- `com.ss.android.ugc.aweme.autofill.settings.AdBrowserSettingsActivity`
+- `com.ss.android.ugc.aweme.biz.bnpl.biz.entry.BNPLTransparentEntryActivity`
+- `com.ss.android.ugc.aweme.bullet.BulletContainerActivity`
+- `com.ss.android.ugc.aweme.bullet.SingleTaskBulletContainerActivity`
+- `com.ss.android.ugc.aweme.challenge.ui.ChallengeDetailActivity`
+- `com.ss.android.ugc.aweme.changeregion.ui.MusCountryListActivity`
+- `com.ss.android.ugc.aweme.child.ChildEmptyFinishActivity`
+- `com.ss.android.ugc.aweme.choosemusic.activity.ChooseMusicActivity`
+- `com.ss.android.ugc.aweme.choosemusic.activity.MusicDetailListActivity`
+- `com.ss.android.ugc.aweme.comment.image.CommentImageEditActivity`
+- `com.ss.android.ugc.aweme.comment.photocomment.PhotoDetailActivity`
+- `com.ss.android.ugc.aweme.comment.photocomment.PhotoDetailActivityV2`
+- `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaAutoReplyEditActivity`
+- `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaAutoReplyListActivity`
+- `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaMessageSettingActivity`
+- `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaWelcomeMessageEditActivity`
+- `com.ss.android.ugc.aweme.commercialize.hybrid.impl.web.service.impl.AdWebSparkActivity`
+- `com.ss.android.ugc.aweme.commercialize.im.ChatCheckLoginActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.checkout.CheckoutActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.onestep.OnestepCheckoutActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.ordersv2.OrdersV2Activity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.ordersv2.OrdersV2OrderDetailsActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.pdp.PdpActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.shop.ShopActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.thankyou.ThankYouActivity`
+- `com.ss.android.ugc.aweme.compliance.business.kidsmode.KidsRelaunchPopup`
+- `com.ss.android.ugc.aweme.compliance.business.phl.PhlActivity`
+- `com.ss.android.ugc.aweme.compliance.consent.termsconditions.existing.KRExistingUserTermsConsentDialog`
+- `com.ss.android.ugc.aweme.compliance.protection.timelock.ui.activity.TimeUnlockActivity`
+- `com.ss.android.ugc.aweme.component.base.ui.PipoTransparentActivity`
+- `com.ss.android.ugc.aweme.coverpreview.activity.NewCoverPreviewActivity`
+- `com.ss.android.ugc.aweme.CQRCodeFailActivity`
+- `com.ss.android.ugc.aweme.creatoredit.CreatorCaptionEditActivity`
+- `com.ss.android.ugc.aweme.creatortools.CreatorToolsActivity`
+- `com.ss.android.ugc.aweme.creatortools.videogift.VideoGiftEligibilityActivity`
+- `com.ss.android.ugc.aweme.creatortools.videogift.VideoGiftSettingActivity`
+- `com.ss.android.ugc.aweme.crossplatform.activity.CrossPlatformActivity`
+- `com.ss.android.ugc.aweme.deeplink.AppLinkHandlerV2` — exported
+- `com.ss.android.ugc.aweme.deeplink.DeepLinkActivityV2` — exported
+- `com.ss.android.ugc.aweme.deeplink.DeeplinkNewHookActivity` — exported
+- `com.ss.android.ugc.aweme.deeplink.RequireLoginActivity`
+- `com.ss.android.ugc.aweme.deeplink.UpdateTipActivity`
+- `com.ss.android.ugc.aweme.detail.ui.DetailActivity`
+- `com.ss.android.ugc.aweme.donation.webpage.DonationWebPageActivity`
+- `com.ss.android.ugc.aweme.donation.webpage.DonationWebPageDialogActivity`
+- `com.ss.android.ugc.aweme.download.component_api.activity.DownloadDelegateActivity`
+- `com.ss.android.ugc.aweme.dsp.journey.MusicDspJourneyActivity`
+- `com.ss.android.ugc.aweme.dsp.main.MusicDspActivity`
+- `com.ss.android.ugc.aweme.dsp.main.MusicDspLibraryActivity`
+- `com.ss.android.ugc.aweme.dsp.main.MusicDspPlayerActivity`
+- `com.ss.android.ugc.aweme.ecommerce.anchor.fragment.EcCommentAnchorPanelActivity`
+- `com.ss.android.ugc.aweme.ecommerce.anchor.fragment.EcVideoAnchorPanelActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.address.edit.AddressEditActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.address.edit.detail.AddressEditDetailActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.address.list.AddressListActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.address.map.AddressMapDetailActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.messagecenter.MessageCenterActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.page.CombinedSkuOrderSubmitActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.page.MiniOspActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.page.OrderSubmitActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.page.TransparentLoadingOSPActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.bnpl.BnplMiddleActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.polling.PaymentFinishPollingActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.subpayment.SubPaymentListActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.view.PaymentTransitionActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.pdp.sea.blacklight.SeaPdpBlackLightActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.pdp.sea.ui.SeaPdpActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.pdp.ui.PdpActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.pdpv2.PdpV2Activity`
+- `com.ss.android.ugc.aweme.ecommerce.base.review.gallery.ReviewGalleryActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.selector.EcChoosePhotoActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.widget.regionpicker.activity.DistrictActivity`
+- `com.ss.android.ugc.aweme.ecommerce.compliance.utils.ComplianceDialogActivity`
+- `com.ss.android.ugc.aweme.ecommerce.epharmacy.router.EpharmacyEntryActivity`
+- `com.ss.android.ugc.aweme.ecommerce.search.page.ai.EcAISearchActivity`
+- `com.ss.android.ugc.aweme.ecommerce.search.page.EcSearchActivity`
+- `com.ss.android.ugc.aweme.ecommerce.search.vision.PhotoSearchActivity`
+- `com.ss.android.ugc.aweme.ecommerce.search.vision.record.EcTakePhotoActivity`
+- `com.ss.android.ugc.aweme.ecommerce.showcase.innerflow.InnerFlowActivity`
+- `com.ss.android.ugc.aweme.ecommerce.showcase.mix.view.StoreMixActivity`
+- `com.ss.android.ugc.aweme.ecommerce.showcase.showcase.ShowcaseActivity`
+- `com.ss.android.ugc.aweme.ecommerce.singpass.RedirectUriReceiverActivity`
+- `com.ss.android.ugc.aweme.ecommerce.singpass.TransparentSingPassHandleActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.address.edit.TokoAddressEditActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.address.list.TokoAddressListActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.address.map.TokoAddressMapActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.blackpage.TokoBlackPageActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.pdp.TokoPdpActivity`
+- `com.ss.android.ugc.aweme.ecommerce.ug.popup.view.ShopTabOverlayActivity`
+- `com.ss.android.ugc.aweme.ecommerce.ug.trending.page.ECAuctionActivity`
+- `com.ss.android.ugc.aweme.ecommerce.ug.trending.page.ECTrendingActivity`
+- `com.ss.android.ugc.aweme.ecommercelive.audience.common.playback.ECLivePlaybackActivity`
+- `com.ss.android.ugc.aweme.ecommercelive.audience.common.videoreplay.ECLiveVideoReplayActivity`
+- `com.ss.android.ugc.aweme.favorites.ui.UserFavoritesActivity`
+- `com.ss.android.ugc.aweme.fe.method.ImageChooseActivity`
+- `com.ss.android.ugc.aweme.fe.method.upload.ImageChooseUploadActivity`
+- `com.ss.android.ugc.aweme.fe.method.upload.PreviewUploadActivity`
+- `com.ss.android.ugc.aweme.feed.landscape.Landscape270FeedActivity`
+- `com.ss.android.ugc.aweme.feed.landscape.LandscapeFeedActivity`
+- `com.ss.android.ugc.aweme.feed.ui.VideoPlayActivity`
+- `com.ss.android.ugc.aweme.foundation.activity.CommonTransparentActivity`
+- `com.ss.android.ugc.aweme.general.AnchorGeneralHybridActivity`
+- `com.ss.android.ugc.aweme.history.AdWebHistoryActivity`
+- `com.ss.android.ugc.aweme.homepage.msadapt.DoubleFragmentMainActivity`
+- `com.ss.android.ugc.aweme.host.TikTokHostActivity`
+- `com.ss.android.ugc.aweme.hybridkit.spark.TranslucentActivity`
+- `com.ss.android.ugc.aweme.im.chatlist.impl.feature.messagerequest.ui.MessageRequestActivity`
+- `com.ss.android.ugc.aweme.im.creative.common.impl.framework.IMCreativeContainerActivity`
+- `com.ss.android.ugc.aweme.im.creative.common.impl.framework.IMCreativeTransparentBgContainerActivity`
+- `com.ss.android.ugc.aweme.im.sdk.chat.ui.powerpage.SelectChatMsgHostActivity`
+- `com.ss.android.ugc.aweme.im.sdk.chat.ui.singleactivity.ChatShellActivity`
+- `com.ss.android.ugc.aweme.im.sharepanel.impl.relations.ui.activity.RelationSelectActivity`
+- `com.ss.android.ugc.aweme.interactive.task.minigames.GamesCenterViewAllActivity`
+- `com.ss.android.ugc.aweme.interest.UpdateInterestActivity`
+- `com.ss.android.ugc.aweme.journey.NewUserJourneyActivity`
+- `com.ss.android.ugc.aweme.kids.choosemusic.activity.ChooseMusicActivity`
+- `com.ss.android.ugc.aweme.kids.choosemusic.activity.MusicDetailListActivity`
+- `com.ss.android.ugc.aweme.kids.discovery.detail.DiscoveryFeedActivity`
+- `com.ss.android.ugc.aweme.kids.discovery.gallery.GalleryActivity`
+- `com.ss.android.ugc.aweme.kids.homepage.ui.KidsMainActivity`
+- `com.ss.android.ugc.aweme.kids.liked.detail.FavoriteFeedActivity`
+- `com.ss.android.ugc.aweme.kids.profile.HeaderDetailActivity`
+- `com.ss.android.ugc.aweme.kids.setting.items.clearcache.KidsDiskClearActivity`
+- `com.ss.android.ugc.aweme.kids.setting.items.language.KidsLanguageActivity`
+- `com.ss.android.ugc.aweme.kids.setting.KidsSettingActivity`
+- `com.ss.android.ugc.aweme.landpage.popup.AdLandingPageFullScreenActivity`
+- `com.ss.android.ugc.aweme.lemon.postmode.ui.activity.Lemon8PostDetailActivity`
+- `com.ss.android.ugc.aweme.livewallpaper.ui.LiveWallPaperPreviewActivity`
+- `com.ss.android.ugc.aweme.livewallpaper.ui.LocalLiveWallPaperActivity`
+- `com.ss.android.ugc.aweme.login.ui.LogoutDialogActivity`
+- `com.ss.android.ugc.aweme.main.MainActivity` — exported
+- `com.ss.android.ugc.aweme.miniapp.appgroup.MicroAppGroupActivity`
+- `com.ss.android.ugc.aweme.miniapp.RecentlyUsedMicroAppActivity`
+- `com.ss.android.ugc.aweme.mix.createmix.CreatePlaylistActivity`
+- `com.ss.android.ugc.aweme.mix.editname.ChangePlaylistNameActivity`
+- `com.ss.android.ugc.aweme.mix.editplaylist.EditPlaylistActivity`
+- `com.ss.android.ugc.aweme.mix.manageplaylist.ManagePlaylistActivity`
+- `com.ss.android.ugc.aweme.mix.mixdetail.MixFeedManagerActivity`
+- `com.ss.android.ugc.aweme.mix.videodetail.MixVideoDetailActivity`
+- `com.ss.android.ugc.aweme.music.addtodsp.auth.RedirectUriReceiverActivity` — exported
+- `com.ss.android.ugc.aweme.music.fanspotlight.FanSpotlightActivity`
+- `com.ss.android.ugc.aweme.music.mymusic.detail.MyMusicDetailActivity`
+- `com.ss.android.ugc.aweme.music.mymusic.main.MyMusicActivity`
+- `com.ss.android.ugc.aweme.music.search.SearchMusicActivity`
+- `com.ss.android.ugc.aweme.music.ui.EditOriginMusicTitleActivity`
+- `com.ss.android.ugc.aweme.music.ui.MusicDetailActivity`
+- `com.ss.android.ugc.aweme.newcreatoredit.NewCreatorCaptionEditActivity`
+- `com.ss.android.ugc.aweme.NewUserJourneyContainerActivity`
+- `com.ss.android.ugc.aweme.nfc.KycNfcScanningActivity`
+- `com.ss.android.ugc.aweme.notification.MusNotificationDetailActivity`
+- `com.ss.android.ugc.aweme.notification.UserListActivity`
+- `com.ss.android.ugc.aweme.nows.feed.caption.NowCaptionEditActivity`
+- `com.ss.android.ugc.aweme.paidseries.broadcaster.before.activity.PaidSeriesAddActivity`
+- `com.ss.android.ugc.aweme.passkey.AdActTransitionActivity`
+- `com.ss.android.ugc.aweme.pipo.auth.PipoAuthActivity`
+- `com.ss.android.ugc.aweme.pipo.ccdc.ocr.MicroblinkCCDCOcrActivity`
+- `com.ss.android.ugc.aweme.pipo.payments.braintree.PayPalTransitionActivity` — exported
+- `com.ss.android.ugc.aweme.pipo.payments.braintree.VenmoTransitionActivity` — exported
+- `com.ss.android.ugc.aweme.pns.agegate.view.PNSAgeGateContainerActivity`
+- `com.ss.android.ugc.aweme.pns.universalpopup.core.ui.UniversalPopupActivity`
+- `com.ss.android.ugc.aweme.poi.detail.dishes.PoiRecommendDishesDetailActivity`
+- `com.ss.android.ugc.aweme.poi.detail.gallery.PoiGalleryActivity`
+- `com.ss.android.ugc.aweme.poi.uiwidget.gallery.dishes.PoiDishesGalleryActivity`
+- `com.ss.android.ugc.aweme.poi.uiwidget.gallery.PoiGalleryActivity`
+- `com.ss.android.ugc.aweme.poi.uiwidget.gallery.PoiGalleryActivityForReviews`
+- `com.ss.android.ugc.aweme.poi.uiwidget.gallery.reviews.PoiReviewsGalleryActivity`
+- `com.ss.android.ugc.aweme.qrcode.TextQRCodeActivity`
+- `com.ss.android.ugc.aweme.qrcode.view.QRCodePermissionActivity`
+- `com.ss.android.ugc.aweme.qrcode.view.ScanQRCodeActivityV2`
+- `com.ss.android.ugc.aweme.question.QuestionDetailActivity`
+- `com.ss.android.ugc.aweme.rich.reward.ui.RewardAdActivity`
+- `com.ss.android.ugc.aweme.search.pages.core.ui.activity.SearchResultActivity`
+- `com.ss.android.ugc.aweme.search.pages.result.effectlist.core.ui.SearchEffectListActivity`
+- `com.ss.android.ugc.aweme.search.pages.result.livelist.core.ui.SearchLiveListActivity`
+- `com.ss.android.ugc.aweme.search.pages.result.topsearch.minis.core.SearchMinisAllResultsActivity`
+- `com.ss.android.ugc.aweme.search.pages.visualsearch.landingpage.VisualSearchDetailSingleActivity`
+- `com.ss.android.ugc.aweme.series.innerfeed.activity.SeriesInnerFeedActivity`
+- `com.ss.android.ugc.aweme.series.payment.activity.SeriesRefundConfirmationActivity`
+- `com.ss.android.ugc.aweme.serviceplugin.AddServicePluginAnchorActivity`
+- `com.ss.android.ugc.aweme.setting.I18nSettingManageMyAccountActivity`
+- `com.ss.android.ugc.aweme.setting.page.accessibility.DynamicFontSizeActivity`
+- `com.ss.android.ugc.aweme.setting.ui.AdSettingsActivity`
+- `com.ss.android.ugc.aweme.setting.ui.BusinessAccountActivity`
+- `com.ss.android.ugc.aweme.setting.ui.PushSettingNotificationChoiceActivity`
+- `com.ss.android.ugc.aweme.setting.ui.SettingContainerActivity`
+- `com.ss.android.ugc.aweme.setting.ui.VideoAuthorizationActivity`
+- `com.ss.android.ugc.aweme.setting.verification.BlueVerificationActivity`
+- `com.ss.android.ugc.aweme.share.gif.ui.VideoShare2GifEditActivity`
+- `com.ss.android.ugc.aweme.share.gif.ui.VideoShare2GifPreviewActivity`
+- `com.ss.android.ugc.aweme.shortcut.ShortcutProxyActivity`
+- `com.ss.android.ugc.aweme.shortvideo.photo2sticker.ui.IMCustomStickerCreationActivity`
+- `com.ss.android.ugc.aweme.shortvideo.photo2sticker.ui.Photo2StickerEditActivity`
+- `com.ss.android.ugc.aweme.shortvideo.video2sticker.ui.Video2StickerEditActivity`
+- `com.ss.android.ugc.aweme.shoutouts.player.ShoutoutsPlayActivity`
+- `com.ss.android.ugc.aweme.social.creation.mediapicker.SocialMediaPickerActivity`
+- `com.ss.android.ugc.aweme.specact.mesentra.LoadingWebPageActivity`
+- `com.ss.android.ugc.aweme.tako.aivideo.detail.page.TakoAiVideoDetailActivity`
+- `com.ss.android.ugc.aweme.tako.camera.base.TakoCameraRecordActivity`
+- `com.ss.android.ugc.aweme.tako.multipletemplate.gallery.picker.TakoGalleryPickerActivity`
+- `com.ss.android.ugc.aweme.tako.multipletemplate.TakoTemplateActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.image.backstop.TakoImageBackstopActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.image.create.TakoImageCreateActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.image.detail.TakoImageActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.image.edit.TakoImageEditActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.languagestyle.ui.TakoLanguageStyleSettingActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.share.ui.TakoSharePageActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.video.TakoVideoDetailActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.waiting.TakoWaitingListActivity`
+- `com.ss.android.ugc.aweme.tako.ui.TakoChatActivity`
+- `com.ss.android.ugc.aweme.theater.asset.clouddraft.CameoCloudDraftListActivity`
+- `com.ss.android.ugc.aweme.theater.asset.clouddraft.CameoPreviewActivity`
+- `com.ss.android.ugc.aweme.theater.profile.AITheaterProfileActivity`
+- `com.ss.android.ugc.aweme.tkpd.arch.task.nfc.NFCHandlerActivity` — exported
+- `com.ss.android.ugc.aweme.ug.shortcut.ShortcutInnerPageActivity`
+- `com.ss.android.ugc.aweme.ui.RewardAdActivity`
+- `com.ss.android.ugc.aweme.utils.AppWidgetLinkProxyActivity`
+- `com.ss.android.ugc.aweme.verify.bio.BioVerifyTransparentActivity`
+- `com.ss.android.ugc.aweme.view.ProfileNaviActivity`
+- `com.ss.android.ugc.aweme.wiki.AddWikiActivity`
+- `com.ss.android.ugc.awemepushlib.ui.NotificationSettingPageAuthGuideActivity`
+- `com.ss.android.ugc.profile.business.profile.background.ProfileBgImagePreviewActivity`
+- `com.ss.android.ugc.profile.business.profile.background.ProfileBgVideoListActivity`
+- `com.ss.android.ugc.profile.business.profile.background.ProfileBgVideoPreviewActivity`
+- `com.ss.android.ugc.profile.business.profile.info.identifier.page.ProfileIdentifierActivity`
+- `com.ss.android.ugc.profile.business.ur.aigc.ProfileAigcIntroHostActivity`
+- `com.ss.android.ugc.profile.business.ur.aigc.ProfileAigcMainActivity`
+- `com.ss.android.ugc.profile.business.ur.camera.LiveCoverCameraActivity`
+- `com.ss.android.ugc.profile.business.ur.cut.AvatarChooseActivity`
+- `com.ss.android.ugc.profile.business.ur.cut.AvatarCutActivity`
+- `com.ss.android.ugc.profile.business.ur.enlarge.EnlargeAvatarActivity`
+- `com.ss.android.ugc.profile.business.ur.enlarge.EnlargeAvatarOptActivity`
+- `com.ss.android.ugc.profile.business.ur.following.ui.FollowRelationTabActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.CropActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.HeaderDetailActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.I18nHeaderDetailActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.ProfileEditActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.ProfileEditBioUrlActivity`
+- `com.ss.android.ugc.profile.business.ur.utils.ProfileAvatarChoosePhotoActivity`
+- `com.ss.android.ugc.profile.business.user.creator.product.hybrid.activity.AuthTransitActivity`
+- `com.ss.android.ugc.tiktok.pns.privacy.setting.paprompt.ui.PaPromptContainerActivity` — exported
+- `com.ss.android.ugc.tiktok.pns.ui.ManageByParentIntermediateActivity`
+- `com.ss.android.ugc.tiktok.pns.ui.ScheduleDowntimeServerDrivenActivity`
+- `com.ss.android.ugc.tiktok.report.ReportWebContainer`
+- `com.ss.android.ugc.tiktok.tkpd.code.offline.creative.imagepicker.TKPDSysImagePickerActivity`
+- `com.ss.android.ugc.tiktok.tkpd.code.offline.creative.tools.TKPDDisabledCreativeActivity`
+- `com.ss.android.ugc.tiktok.tkpdinbox.ui.debug.TkpdInboxNetworkDebugActivity`
+- `com.ss.android.ugc.tiktok.tkpdinbox.ui.debug.TkpdInboxNetworkDebugDetailActivity`
+- `com.ss.android.ugc.tiktok.tkpdinbox.ui.inbox.InboxActivity`
+- `com.ss.android.ugc.tiktok.tkpdinbox.ui.notifi.NotificationActivity`
+- `com.ss.android.ugc.tools.chat.demo.AiChatDemoActivity`
+- `com.ss.android.ugc.trill.main.shortcut.ShortcutMessageActivity`
+- `com.ss.android.ugc.trill.main.shortcut.ShortcutShootingActivity`
+- `com.ss.android.ugc.trill.setting.PushSettingActivity`
+- `com.ss.android.ugc.trill.setting.VideoLanguageActivity`
+- `com.ss.n_project.opensdk_tt.ui.Lemon8AuthActivity` — exported
+- `com.ss.n_project.opensdk_tt.ui.WebAuthActivity` — exported
+- `com.stripe.android.pushProvisioning.PushProvisioningActivity`
+- `com.tokopedia.additional_check.view.activity.BiometricOfferingActivity`
+- `com.tokopedia.additional_check.view.activity.LinkAccountReminderActivity`
+- `com.tokopedia.additional_check.view.activity.TwoFactorActivity`
+- `com.tokopedia.buyerorder.detail.revamp.activity.SeeInvoiceActivity`
+- `com.tokopedia.buyerorder.recharge.presentation.activity.RechargeOrderDetailActivity`
+- `com.tokopedia.chooseaccount.view.fingerprint.ChooseAccountFingerprintActivity`
+- `com.tokopedia.chooseaccount.view.general.ChooseAccountActivity`
+- `com.tokopedia.chooseaccount.view.ocl.OclChooseAccountActivity`
+- `com.tokopedia.common.topupbills.favoritepage.view.activity.TopupBillsPersoFavoriteNumberActivity`
+- `com.tokopedia.common.topupbills.favoritepage.view.activity.TopupBillsPersoSavedNumberActivity`
+- `com.tokopedia.common.topupbills.view.activity.TopupBillsSearchNumberActivity`
+- `com.tokopedia.digital.home.presentation.activity.DigitalHomePageSearchActivity`
+- `com.tokopedia.digital.home.presentation.activity.RechargeHomepageActivity`
+- `com.tokopedia.digitalcheckout.presentation.activity.DigitalCartActivity`
+- `com.tokopedia.digitaldynamicproductdetail.DigitalDynamicProductDetailActivity`
+- `com.tokopedia.digitalproductdetail.presentation.activity.DigitalPDPDataPlanActivity`
+- `com.tokopedia.digitalproductdetail.presentation.activity.DigitalPDPPulsaActivity`
+- `com.tokopedia.emoney.view.activity.EmoneyCheckBalanceActivity`
+- `com.tokopedia.loginfingerprint.view.activity.MainLoginFingerprintActivity`
+- `com.tokopedia.loginfingerprint.view.activity.RegisterFingerprintActivity`
+- `com.tokopedia.loginfingerprint.view.activity.SettingFingerprintActivity`
+- `com.tokopedia.loginfingerprint.view.activity.VerifyFingerprintActivity`
+- `com.tokopedia.loginkit.view.LoginLauncherActivity` — exported
+- `com.tokopedia.loginregister.forbidden.ForbiddenActivity`
+- `com.tokopedia.loginregister.login.view.activity.LoginActivity`
+- `com.tokopedia.loginregister.login.view.activity.LoginEmailActivity`
+- `com.tokopedia.loginregister.managename.view.activity.AddNameActivity`
+- `com.tokopedia.loginregister.redefineregisteremail.view.RedefineRegisterEmailActivity`
+- `com.tokopedia.loginregister.registerinitial.view.activity.RegisterEmailActivity`
+- `com.tokopedia.loginregister.registerinitial.view.activity.RegisterInitialActivity`
+- `com.tokopedia.loginregister.termprivacy.TermPrivacyActivity`
+- `com.tokopedia.loginregister.tt_account_binding.view.benefit.bottomsheet.TiktokBindingBottomSheetActivity` — exported
+- `com.tokopedia.loginregister.tt_account_binding.view.registerphonenumber.BindingRegisterPhoneNumberActivity`
+- `com.tokopedia.loginregister.tt_account_binding.view.TiktokBindingActivity` — exported
+- `com.tokopedia.loginregister.tt_account_binding.view.TiktokLoginActivity` — exported
+- `com.tokopedia.loginregister.ug.diversion.view.TikTokRedirectLoginActivity`
+- `com.tokopedia.logout.ForceLogoutDialogActivity`
+- `com.tokopedia.logout.LogoutActivity`
+- `com.tokopedia.logout.ocl.OclLogoutEmptyActivity`
+- `com.tokopedia.managepassword.addpassword.view.activity.AddPasswordActivity`
+- `com.tokopedia.managepassword.forgotpassword.view.activity.ForgotPasswordActivity`
+- `com.tokopedia.managepassword.haspassword.view.activity.HasPasswordActivity`
+- `com.tokopedia.managepassword.ManagePasswordWebViewActivity`
+- `com.tokopedia.payment.activity.TopPayActivity`
+- `com.tokopedia.rechargecreditcard.RechargeCCActivity`
+- `com.tokopedia.rechargegeneral.presentation.activity.RechargeGeneralActivity`
+- `com.tokopedia.rechargepdpemoney.presentation.activity.EmoneyPdpActivity`
+- `com.tokopedia.securitysetting.addphone.view.activity.AddPhoneActivity`
+- `com.tokopedia.securitysetting.addphone.view.activity.NewAddPhoneActivity`
+- `com.tokopedia.securitysetting.addpin.view.activity.AddPinActivity`
+- `com.tokopedia.securitysetting.addpin.view.activity.AddPinFrom2FAActivity`
+- `com.tokopedia.securitysetting.addpin.view.activity.PinCompleteActivity`
+- `com.tokopedia.securitysetting.addpin.view.activity.PinOnboardingActivity`
+- `com.tokopedia.securitysetting.changepin.view.activity.ChangePinActivity`
+- `com.tokopedia.settings.accountsecurity.AccountSecurityActivity`
+- `com.tokopedia.settings.applanguage.TkpdAppLanguageActivity`
+- `com.tokopedia.settings.darkmode.ui.DarkModeConfigActivity`
+- `com.tokopedia.settings.editprofile.changebiousername.view.activity.EditProfileChangeBioUsernameActivity`
+- `com.tokopedia.settings.editprofile.changebirthdate.view.activity.EditProfileChangeBirthDateActivity`
+- `com.tokopedia.settings.editprofile.changegender.view.activity.EditProfileChangeGenderActivity`
+- `com.tokopedia.settings.editprofile.changename.view.activity.EditProfileChangeNameActivity`
+- `com.tokopedia.settings.editprofile.main.view.activity.EditProfileMainActivity`
+- `com.tokopedia.settings.editprofile.mediauploader.camera.view.activity.MediaUploaderCameraActivity`
+- `com.tokopedia.settings.editprofile.mediauploader.gallery.view.activity.MediaUploaderGalleryActivity`
+- `com.tokopedia.settings.editprofile.mediauploader.photopreview.view.activity.MediaUploaderPhotoPreviewActivity`
+- `com.tokopedia.settings.editprofile.mediauploader.photoviewer.view.activity.MediaUploaderPhotoViewerActivity`
+- `com.tokopedia.settings.homesetting.UserSettingActivity`
+- `com.tokopedia.settings.kyd.addemail.KydAddEmailActivity`
+- `com.tokopedia.settings.kyd.KydActivity`
+- `com.tokopedia.settings.kyd.KydRouterActivity`
+- `com.tokopedia.settings.kyd.onprogress.KydOnProgressActivity`
+- `com.tokopedia.settings.kyd.success.KydSuccessActivity`
+- `com.tokopedia.settings.notification.email.view.activity.NotificationEmailActivity`
+- `com.tokopedia.settings.notification.main.view.activity.NotificationMainActivity`
+- `com.tokopedia.settings.notification.push.view.activity.NotificationPushActivity`
+- `com.tokopedia.settings.notification.sms.view.activity.NotificationSmsActivity`
+- `com.tokopedia.settings.privacycenter.ConsentWithdrawalActivity`
+- `com.tokopedia.settings.privacycenter.PrivacyCenterActivity`
+- `com.tokopedia.tokopro.openauthorize.AwemeAuthorizedActivity` — exported
+- `com.tokopedia.topupbills.postpaid.TelcoPostpaidActivityStub`
+- `com.tokopedia.topupbills.telco.postpaid.activity.TelcoPostpaidActivity`
+- `com.tokopedia.updateinactivephone.features.accountlist.InactivePhoneAccountListActivity`
+- `com.tokopedia.updateinactivephone.features.imagepicker.InactivePhoneImagePickerActivity`
+- `com.tokopedia.updateinactivephone.features.InactivePhoneActivity`
+- `com.tokopedia.updateinactivephone.features.inputoldphonenumber.activity.InputOldPhoneNumberActivity`
+- `com.tokopedia.updateinactivephone.features.onboarding.regular.InactivePhoneRegularActivity`
+- `com.tokopedia.updateinactivephone.features.onboarding.withpin.InactivePhoneWithPinActivity`
+- `com.tokopedia.updateinactivephone.features.submitnewphone.InactivePhoneSubmitDataActivity`
+- `com.tokopedia.updateinactivephone.features.successpage.InactivePhoneSuccessPageActivity`
+- `com.tokopedia.verification.otp.view.activity.VerificationActivity`
+- `com.tokopedia.verification.qrcode.view.activity.LoginByQrActivity`
+- `com.tokopedia.verification.qrcode.view.activity.LoginByQrResultActivity`
+- `com.tokopedia.vouchergame.detail.view.activity.VoucherGameDetailActivity`
+- `com.tokopedia.vouchergame.list.view.activity.VoucherGameListActivity`
+- `com.tokopedia.webview.BaseSimpleWebViewActivity`
+- `com.tokopedia.webview.BrowserRedirectActivity`
+- `com.tokopedia.webview.download.BaseDownloadAppLinkActivity`
+- `com.tokopedia.webview.download.BaseDownloadHtmlActivity`
+- `com.tt.appbrandimpl.bdp.View.BdpTransferActivity`
+- `com.tts.oecverify.twiceverify.TwiceVerifyWebActivity`
+- `com.zhihu.matisse.internal.ui.AlbumPreviewActivity`
+- `com.zhihu.matisse.internal.ui.SelectedPreviewActivity`
+- `com.zhihu.matisse.ui.MatisseActivity`
+- `net.openid.appauth.AuthorizationManagementActivity`
+- `net.openid.appauth.RedirectUriReceiverActivity` — exported
+
+**activity-alias** (1)
+
+- `com.ss.android.ugc.aweme.splash.SplashActivity` — exported
+
+**service** (74)
+
+- `androidx.credentials.playservices.CredentialProviderMetadataHolder`
+- `androidx.room.MultiInstanceInvalidationService`
+- `androidx.work.impl.background.systemalarm.SystemAlarmService`
+- `androidx.work.impl.background.systemjob.SystemJobService` — exported, permission=android.permission.BIND_JOB_SERVICE
+- `androidx.work.impl.foreground.SystemForegroundService`
+- `com.adm.push.ADMMessageHandler`
+- `com.adm.push.ADMMessageHandlerJob` — permission=android.permission.BIND_JOB_SERVICE
+- `com.aweme.storage.CompatJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.aweme.storage.JobService`
+- `com.benchmark.BenchmarkService` — process=:bm
+- `com.benchmark.collection.service.ByteBenchService` — process=:bm
+- `com.bytedance.apm6.traffic.TrafficTransportService`
+- `com.bytedance.common.wschannel.client.WsClientService`
+- `com.bytedance.common.wschannel.server.WsChannelService`
+- `com.bytedance.ies.telecom.RequestMobileService`
+- `com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService`
+- `com.bytedance.memdump.upload.HprofUploadJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.bytedance.ttnet.hostmonitor.HostMonitor`
+- `com.coloros.service.CompatibleOppoMessageHandleService` — exported, permission=com.coloros.mcs.permission.SEND_MCS_MESSAGE
+- `com.coloros.service.OppoMessageHandleService` — exported, permission=com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+- `com.fcm.service.FcmRegistrationJobIntentService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.fcm.service.SSGcmListenerService`
+- `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.auth.api.signin.RevocationBoundService` — exported, permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+- `com.google.android.gms.measurement.AppMeasurementJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.measurement.AppMeasurementService`
+- `com.google.firebase.components.ComponentDiscoveryService`
+- `com.google.firebase.messaging.FirebaseMessagingService`
+- `com.google.mlkit.common.internal.MlKitComponentDiscoveryService`
+- `com.heytap.msp.push.service.DataMessageReceivingService` — exported
+- `com.ss.android.http.OpenUrlService`
+- `com.ss.android.message.log.LogService`
+- `com.ss.android.message.NotifyService` — exported
+- `com.ss.android.newmedia.redbadge.RedbadgeHandler`
+- `com.ss.android.newmedia.redbadge.RedBadgePushProcessService`
+- `com.ss.android.push.DefaultService`
+- `com.ss.android.socialbase.downloader.downloader.DownloadService`
+- `com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService` — process=:downloader
+- `com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService`
+- `com.ss.android.socialbase.downloader.impls.DownloadHandleService`
+- `com.ss.android.socialbase.downloader.notification.DownloadNotificationService`
+- `com.ss.android.ugc.aweme.account.otl.LoginSyncService`
+- `com.ss.android.ugc.aweme.app.crash.LaunchProtectService` — permission=android.permission.BIND_JOB_SERVICE, process=:launch_protect
+- `com.ss.android.ugc.aweme.dsp.playerservice.plugin.mediasession.common.MediaSessionService`
+- `com.ss.android.ugc.aweme.effect.EffectCompatJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.ss.android.ugc.aweme.effect.EffectJobService`
+- `com.ss.android.ugc.aweme.feed.background.AudioMediaSessionService`
+- `com.ss.android.ugc.aweme.feed.background.BackgroundAudioBrowserService`
+- `com.ss.android.ugc.aweme.lancet.jobscheduler.SubJobInfoSchedulerService` — permission=android.permission.BIND_JOB_SERVICE, process=:jobInfoSchedulerService
+- `com.ss.android.ugc.aweme.lifecycle.task.ForegroundShortService`
+- `com.ss.android.ugc.aweme.lifecycle.task.KeepWarmJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.ss.android.ugc.aweme.lifecycle.task.TaskLifecycleProbeService`
+- `com.ss.android.ugc.aweme.live.livehostimpl.BgBroadcastService`
+- `com.ss.android.ugc.aweme.livewallpaper.AmeLiveWallpaper` — exported, permission=android.permission.BIND_WALLPAPER, process=:wallpaper
+- `com.ss.android.ugc.aweme.memory.kill.RestartApplicationService` — process=:memopt
+- `com.ss.android.ugc.aweme.push.downgrade.notice.MainProcessWsChannelService`
+- `com.ss.android.ugc.aweme.tile.HotVideoTileService` — exported, permission=android.permission.BIND_QUICK_SETTINGS_TILE
+- `com.ss.android.ugc.aweme.tile.PublishTileService` — exported, permission=android.permission.BIND_QUICK_SETTINGS_TILE
+- `com.ss.android.ugc.aweme.widget.AppWidgetSchedulerService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.ss.android.ugc.awemepushlib.di.ies.MessageHandler`
+- `com.ss.android.ugc.mediabox.bgplay.notification.BgPlayService`
+- `com.ss.android.ugc.tiktok.samsungfinder.SamsungSearchTikTokBrowserService` — exported
+- `com.ss.android.ugc.trill.account.TiktokAuthService` — exported
+- `org.chromium.content.app.SandboxedProcessService0` — process=:sandboxed_process1
+- `org.chromium.content.app.SandboxedProcessService1` — process=:sandboxed_process2
+- `org.chromium.content.app.SandboxedProcessService2` — process=:sandboxed_process3
+- `org.chromium.content.app.SandboxedProcessService3` — process=:sandboxed_process4
+- `org.chromium.content.app.SandboxedProcessService4` — process=:sandboxed_process5
+- `org.chromium.content.app.SandboxedProcessService5` — process=:sandboxed_process6
+- `org.chromium.content.app.SandboxedProcessService6` — process=:sandboxed_process7
+- `org.chromium.content.app.SandboxedProcessService7` — process=:sandboxed_process8
+- `org.chromium.content.app.SandboxedProcessService8` — process=:sandboxed_process9
+- `org.chromium.content.app.SandboxedProcessService9` — process=:sandboxed_process10
+
+**receiver** (36)
+
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver`
+- `androidx.work.impl.background.systemalarm.RescheduleReceiver`
+- `androidx.work.impl.diagnostics.DiagnosticsReceiver` — exported, permission=android.permission.DUMP
+- `androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver`
+- `com.adm.push.ADMMessageHandler$Receiver` — exported, permission=com.amazon.device.messaging.permission.SEND
+- `com.appsflyer.MultipleInstallBroadcastReceiver` — exported
+- `com.appsflyer.SingleInstallBroadcastReceiver` — exported
+- `com.bytedance.applog.collector.Collector`
+- `com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver`
+- `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver`
+- `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver`
+- `com.google.android.gms.measurement.AppMeasurementReceiver`
+- `com.google.firebase.iid.FirebaseInstanceIdReceiver` — exported, permission=com.google.android.c2dm.permission.SEND
+- `com.ss.android.common.applog.HotsoonReceiver`
+- `com.ss.android.message.MessageReceiver`
+- `com.ss.android.push.DefaultReceiver`
+- `com.ss.android.push.window.oppo.ScreenReceiver` — exported
+- `com.ss.android.ugc.aweme.common.net.NetworkReceiver` — exported
+- `com.ss.android.ugc.aweme.common.net.NetWorkStateReceiver` — exported
+- `com.ss.android.ugc.aweme.cubes.engage.EngageBroadcastReceiver` — exported
+- `com.ss.android.ugc.aweme.im.sdk.notification.PushQuickActionReceiver`
+- `com.ss.android.ugc.aweme.lifecycle.LifecycleActiveReceiver`
+- `com.ss.android.ugc.aweme.push.am.CrossProcReceiver`
+- `com.ss.android.ugc.aweme.push.CustomActionPushReceiver`
+- `com.ss.android.ugc.aweme.search.widget.core.ui.SearchMiddleWidget`
+- `com.ss.android.ugc.aweme.share.systemshare.SystemShareTargetChosenReceiver`
+- `com.ss.android.ugc.awemepushlib.os.receiver.NotificationBroadcastReceiver`
+- `com.ss.android.ugc.awemepushlib.PushDirectReplyReceiver`
+- `com.ss.android.ugc.awemepushlib.PushDislikeActionReceiver`
+- `com.ss.android.ugc.trill.abtest.impl.NotificationBroadcastReceiver` — exported
+- `com.tokopedia.webview.verification.util.SmsBroadcastReceiver` — exported
+
+**provider** (16)
+
+- `androidx.core.content.FileProvider`
+- `androidx.startup.InitializationProvider`
+- `com.bytedance.apm.battery.dao.MonitorContentProvider`
+- `com.bytedance.preinstall.attribution.provider.PreinstallAttributionProvider` — exported, permission=com.tokopedia.tkpd.permission.ATTRIBUTION_INFO
+- `com.facebook.FacebookContentProvider` — exported
+- `com.facebook.internal.FacebookInitProvider`
+- `com.google.firebase.provider.FirebaseInitProvider`
+- `com.google.mlkit.common.internal.MlKitInitProvider`
+- `com.ss.android.account.share.data.write.provider.SecShareDataProvider` — exported
+- `com.ss.android.ugc.aweme.account.provider.AccountInfoProvider` — exported, process=:account
+- `com.ss.android.ugc.aweme.account.provider.OneTapLoginTokenProvider` — exported
+- `com.ss.android.ugc.aweme.crash.cp.ShellProvider`
+- `com.ss.android.ugc.aweme.lemon.TTReferrerForLemon8Provider` — exported
+- `com.ss.android.ugc.aweme.livewallpaper.WallPaperDataProvider` — exported, permission=com.tokopedia.tkpd.permission.wallpaper
+- `com.ss.android.ugc.aweme.memory.kill.RestartContentProvider`
+- `org.jetbrains.compose.resources.AndroidContextProvider`
+
+### com.tokopedia.tkpd
+
+**activity** (464)
+
+- `androidx.activity.ComponentActivity`
+- `androidx.compose.ui.tooling.PreviewActivity` — exported
+- `androidx.credentials.playservices.HiddenActivity`
+- `com.airbnb.android.showkase.ui.ShowkaseBrowserActivity` — exported
+- `com.apple.android.sdk.authentication.SDKUriHandlerActivity`
+- `com.apple.android.sdk.authentication.StartAuthenticationActivity`
+- `com.aweme.account.login.OTLIntentHandlerActivity` — exported
+- `com.braintreepayments.api.BraintreeDeepLinkActivity` — exported
+- `com.bytedance.android.ecommerce.ocr.view.OcrActivity`
+- `com.bytedance.bdinstall.migrate.MigrateDetectorActivity`
+- `com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity`
+- `com.bytedance.globalpayment.googlepayapi.PIPOPayActivity` — exported
+- `com.bytedance.hybrid.spark.page.SparkActivity`
+- `com.bytedance.hybrid.spark.third.container.SparkThirdActivity`
+- `com.bytedance.ies.foundation.saf.shell.SafTikTokShellActivity`
+- `com.bytedance.ies.powerpermissions.FakeActivity`
+- `com.bytedance.ies.safemode.SafeModeActivity` — process=:safemode
+- `com.bytedance.ies.safemode.SafeModeBlankActivity` — process=:safemode
+- `com.bytedance.ies.safemode.SmartProtected.fastboot.DownloadApkActivity` — process=:safemode
+- `com.bytedance.ies.safemode.SmartProtected.fastboot.FastBootBlankActivity` — process=:safemode
+- `com.bytedance.ies.safemode.SmartProtected.fastboot.FastBootRedirectActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.advertiser.AdvertiserSettingsActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.personalization.AdPersonalizationActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.subscription.adfreeuk.ui.activity.AdFreeSubscriptionContainerActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.subscription.SubscriptionAdPageActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.thirdparty.DisconnectAdvertisersActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.thirdparty.InteractedAdvertisersActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.compliance.topics.AdTopicsActivity`
+- `com.bytedance.ies.ugc.aweme.commercialize.splash.show.NormalSplashAdActivity`
+- `com.bytedance.ies.xbridge.base.activity.GetPermissionActivity`
+- `com.bytedance.ies.xbridge.system.activity.GetPermissionActivity`
+- `com.bytedance.lobby.internal.LobbyInvisibleActivity`
+- `com.bytedance.pipo.checkout.sdk.internal.CheckoutActivity` — exported
+- `com.bytedance.pipo.checkout.sdk.internal.PIManagementActivity` — exported
+- `com.bytedance.pipo.kyc.singpass.PipoMiddleActivity`
+- `com.bytedance.pipo.ocr.view.CardOcrActivity`
+- `com.bytedance.pipo.ttpay.onboarding.TTPayOnBoardingActivity`
+- `com.bytedance.push.notification.PushActivity`
+- `com.bytedance.scene.ui.SceneContainerActivity`
+- `com.bytedance.sdk.account.OneTapLoginActivity`
+- `com.cyberfend.cyfsecurity.CCADialogActivity`
+- `com.facebook.CustomTabActivity` — exported
+- `com.facebook.CustomTabMainActivity`
+- `com.facebook.FacebookActivity`
+- `com.google.android.gms.auth.api.signin.internal.SignInHubActivity`
+- `com.google.android.gms.common.api.GoogleApiActivity`
+- `com.google.android.play.core.common.PlayCoreDialogWrapperActivity`
+- `com.google.ar.core.InstallActivity`
+- `com.kakao.sdk.auth.AuthCodeHandlerActivity` — exported
+- `com.microblink.blinkcard.activity.BlinkCardActivity`
+- `com.spotify.sdk.android.auth.LoginActivity`
+- `com.ss.android.account.share.data.read.ReadTempActivity`
+- `com.ss.android.account.share.data.write.activity.ShareDataActivity` — exported
+- `com.ss.android.deviceregister.AActivity`
+- `com.ss.android.sdk.activity.BootstrapActivity` — exported
+- `com.ss.android.sdk.activity.LiveDummyActivity`
+- `com.ss.android.ShowDialogActivity`
+- `com.ss.android.ugc.airemix.impl.fragment.AIRemixContainerActivity`
+- `com.ss.android.ugc.aweme.aabplugin.core.base.view.DFInstallBlankActivity`
+- `com.ss.android.ugc.aweme.account.agegate.activity.AccountDeletedActivity`
+- `com.ss.android.ugc.aweme.account.agegate.activity.FtcActivity`
+- `com.ss.android.ugc.aweme.account.agegate.activity.OperatorCompleteActivity`
+- `com.ss.android.ugc.aweme.account.leaked.password.LeakedPasswordInboxDialogActivity`
+- `com.ss.android.ugc.aweme.account.login.auth.I18nSignUpActivity`
+- `com.ss.android.ugc.aweme.account.login.auth.I18nSignUpActivityWithNoAnimation`
+- `com.ss.android.ugc.aweme.account.login.auth.ui.login.QRCodeLoginVerifyHostActivity`
+- `com.ss.android.ugc.aweme.account.login.authorize.AuthorizeActivity`
+- `com.ss.android.ugc.aweme.account.login.authorize.AuthorizeNewActivity`
+- `com.ss.android.ugc.aweme.account.login.passkey.management.PasskeyManagementActivity`
+- `com.ss.android.ugc.aweme.account.login.recover.RecoverAccountActivity`
+- `com.ss.android.ugc.aweme.account.login.twostep.TwoStep2046AuthActivity`
+- `com.ss.android.ugc.aweme.account.login.twostep.TwoStepAuthActivity`
+- `com.ss.android.ugc.aweme.account.login.twostep.TwoStepVerificationManagementActivity`
+- `com.ss.android.ugc.aweme.account.login.ui.MusCountryListActivity`
+- `com.ss.android.ugc.aweme.account.login.v2.base.CommonFlowActivity`
+- `com.ss.android.ugc.aweme.account.login.v2.ui.SignUpOrLoginActivity`
+- `com.ss.android.ugc.aweme.account.loginapproval.ConfirmLoginPageHostActivity`
+- `com.ss.android.ugc.aweme.account.org.create.OrgAccountsListHostActivity`
+- `com.ss.android.ugc.aweme.account.org.permissions.ManageOrgPermissionsActivity`
+- `com.ss.android.ugc.aweme.account.otl.BaseOTLIntentHandlerActivity`
+- `com.ss.android.ugc.aweme.account.passwordless.GoPasswordlessActivity`
+- `com.ss.android.ugc.aweme.account.passwordless.leaked.LeakedGoPasswordlessActivity`
+- `com.ss.android.ugc.aweme.account.pin.CreateOrManagePINActivity`
+- `com.ss.android.ugc.aweme.account.reactive.ReactiveAccountActivity`
+- `com.ss.android.ugc.aweme.account.risk.notification.RiskNotificationActivity`
+- `com.ss.android.ugc.aweme.account.security.SecurityCheckUpActivity`
+- `com.ss.android.ugc.aweme.account.ui.BindOrModifyPhoneActivity`
+- `com.ss.android.ugc.aweme.account.ui.EmailConsentPageActivity`
+- `com.ss.android.ugc.aweme.account.ui.SmsConsentPageActivity`
+- `com.ss.android.ugc.aweme.account.unbind.UnbindPhoneOrEmailActivity`
+- `com.ss.android.ugc.aweme.account.verify.TransparentCodeVerificationActivity`
+- `com.ss.android.ugc.aweme.activity.AnalyticsDetailActivity`
+- `com.ss.android.ugc.aweme.ailivephoto.AILivePhotoCreateActivity`
+- `com.ss.android.ugc.aweme.ailivephoto.AILivePhotoMiddleActivity`
+- `com.ss.android.ugc.aweme.aime.hub.view.AIMEHubActivity`
+- `com.ss.android.ugc.aweme.aime.navigation.AimeActivity`
+- `com.ss.android.ugc.aweme.amazon.service.BwaRedirectUriReceiverActivity`
+- `com.ss.android.ugc.aweme.anchor.AnchorBaseActivity`
+- `com.ss.android.ugc.aweme.anchor.liveevent.LiveEventSelectionActivity`
+- `com.ss.android.ugc.aweme.app.PushCameraBlurActivity`
+- `com.ss.android.ugc.aweme.app.PushLoginActivity`
+- `com.ss.android.ugc.aweme.audiomode.vopclone.instantclone.InstantCloneVoiceActivity`
+- `com.ss.android.ugc.aweme.autofill.settings.AdBrowserSettingsActivity`
+- `com.ss.android.ugc.aweme.biz.bnpl.biz.entry.BNPLTransparentEntryActivity`
+- `com.ss.android.ugc.aweme.bullet.BulletContainerActivity`
+- `com.ss.android.ugc.aweme.bullet.SingleTaskBulletContainerActivity`
+- `com.ss.android.ugc.aweme.challenge.ui.ChallengeDetailActivity`
+- `com.ss.android.ugc.aweme.changeregion.ui.MusCountryListActivity`
+- `com.ss.android.ugc.aweme.child.ChildEmptyFinishActivity`
+- `com.ss.android.ugc.aweme.choosemusic.activity.ChooseMusicActivity`
+- `com.ss.android.ugc.aweme.choosemusic.activity.MusicDetailListActivity`
+- `com.ss.android.ugc.aweme.comment.image.CommentImageEditActivity`
+- `com.ss.android.ugc.aweme.comment.photocomment.PhotoDetailActivity`
+- `com.ss.android.ugc.aweme.comment.photocomment.PhotoDetailActivityV2`
+- `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaAutoReplyEditActivity`
+- `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaAutoReplyListActivity`
+- `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaMessageSettingActivity`
+- `com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaWelcomeMessageEditActivity`
+- `com.ss.android.ugc.aweme.commercialize.hybrid.impl.web.service.impl.AdWebSparkActivity`
+- `com.ss.android.ugc.aweme.commercialize.im.ChatCheckLoginActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.checkout.CheckoutActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.onestep.OnestepCheckoutActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.ordersv2.OrdersV2Activity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.ordersv2.OrdersV2OrderDetailsActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.pdp.PdpActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.shop.ShopActivity`
+- `com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.thankyou.ThankYouActivity`
+- `com.ss.android.ugc.aweme.compliance.business.kidsmode.KidsRelaunchPopup`
+- `com.ss.android.ugc.aweme.compliance.business.phl.PhlActivity`
+- `com.ss.android.ugc.aweme.compliance.consent.termsconditions.existing.KRExistingUserTermsConsentDialog`
+- `com.ss.android.ugc.aweme.compliance.protection.timelock.ui.activity.TimeUnlockActivity`
+- `com.ss.android.ugc.aweme.component.base.ui.PipoTransparentActivity`
+- `com.ss.android.ugc.aweme.coverpreview.activity.NewCoverPreviewActivity`
+- `com.ss.android.ugc.aweme.CQRCodeFailActivity`
+- `com.ss.android.ugc.aweme.creatoredit.CreatorCaptionEditActivity`
+- `com.ss.android.ugc.aweme.creatortools.CreatorToolsActivity`
+- `com.ss.android.ugc.aweme.creatortools.videogift.VideoGiftEligibilityActivity`
+- `com.ss.android.ugc.aweme.creatortools.videogift.VideoGiftSettingActivity`
+- `com.ss.android.ugc.aweme.crossplatform.activity.CrossPlatformActivity`
+- `com.ss.android.ugc.aweme.deeplink.AppLinkHandlerV2` — exported
+- `com.ss.android.ugc.aweme.deeplink.DeepLinkActivityV2` — exported
+- `com.ss.android.ugc.aweme.deeplink.DeeplinkNewHookActivity` — exported
+- `com.ss.android.ugc.aweme.deeplink.RequireLoginActivity`
+- `com.ss.android.ugc.aweme.deeplink.UpdateTipActivity`
+- `com.ss.android.ugc.aweme.detail.ui.DetailActivity`
+- `com.ss.android.ugc.aweme.donation.webpage.DonationWebPageActivity`
+- `com.ss.android.ugc.aweme.donation.webpage.DonationWebPageDialogActivity`
+- `com.ss.android.ugc.aweme.download.component_api.activity.DownloadDelegateActivity`
+- `com.ss.android.ugc.aweme.dsp.journey.MusicDspJourneyActivity`
+- `com.ss.android.ugc.aweme.dsp.main.MusicDspActivity`
+- `com.ss.android.ugc.aweme.dsp.main.MusicDspLibraryActivity`
+- `com.ss.android.ugc.aweme.dsp.main.MusicDspPlayerActivity`
+- `com.ss.android.ugc.aweme.ecommerce.anchor.fragment.EcCommentAnchorPanelActivity`
+- `com.ss.android.ugc.aweme.ecommerce.anchor.fragment.EcVideoAnchorPanelActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.address.edit.AddressEditActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.address.edit.detail.AddressEditDetailActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.address.list.AddressListActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.address.map.AddressMapDetailActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.messagecenter.MessageCenterActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.page.CombinedSkuOrderSubmitActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.page.MiniOspActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.page.OrderSubmitActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.page.TransparentLoadingOSPActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.bnpl.BnplMiddleActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.polling.PaymentFinishPollingActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.subpayment.SubPaymentListActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.osp.payment.view.PaymentTransitionActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.pdp.sea.blacklight.SeaPdpBlackLightActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.pdp.sea.ui.SeaPdpActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.pdp.ui.PdpActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.pdpv2.PdpV2Activity`
+- `com.ss.android.ugc.aweme.ecommerce.base.review.gallery.ReviewGalleryActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.selector.EcChoosePhotoActivity`
+- `com.ss.android.ugc.aweme.ecommerce.base.widget.regionpicker.activity.DistrictActivity`
+- `com.ss.android.ugc.aweme.ecommerce.compliance.utils.ComplianceDialogActivity`
+- `com.ss.android.ugc.aweme.ecommerce.epharmacy.router.EpharmacyEntryActivity`
+- `com.ss.android.ugc.aweme.ecommerce.search.page.ai.EcAISearchActivity`
+- `com.ss.android.ugc.aweme.ecommerce.search.page.EcSearchActivity`
+- `com.ss.android.ugc.aweme.ecommerce.search.vision.PhotoSearchActivity`
+- `com.ss.android.ugc.aweme.ecommerce.search.vision.record.EcTakePhotoActivity`
+- `com.ss.android.ugc.aweme.ecommerce.showcase.innerflow.InnerFlowActivity`
+- `com.ss.android.ugc.aweme.ecommerce.showcase.mix.view.StoreMixActivity`
+- `com.ss.android.ugc.aweme.ecommerce.showcase.showcase.ShowcaseActivity`
+- `com.ss.android.ugc.aweme.ecommerce.singpass.RedirectUriReceiverActivity`
+- `com.ss.android.ugc.aweme.ecommerce.singpass.TransparentSingPassHandleActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.address.edit.TokoAddressEditActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.address.list.TokoAddressListActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.address.map.TokoAddressMapActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.blackpage.TokoBlackPageActivity`
+- `com.ss.android.ugc.aweme.ecommerce.tokopro.pdp.TokoPdpActivity`
+- `com.ss.android.ugc.aweme.ecommerce.ug.popup.view.ShopTabOverlayActivity`
+- `com.ss.android.ugc.aweme.ecommerce.ug.trending.page.ECAuctionActivity`
+- `com.ss.android.ugc.aweme.ecommerce.ug.trending.page.ECTrendingActivity`
+- `com.ss.android.ugc.aweme.ecommercelive.audience.common.playback.ECLivePlaybackActivity`
+- `com.ss.android.ugc.aweme.ecommercelive.audience.common.videoreplay.ECLiveVideoReplayActivity`
+- `com.ss.android.ugc.aweme.favorites.ui.UserFavoritesActivity`
+- `com.ss.android.ugc.aweme.fe.method.ImageChooseActivity`
+- `com.ss.android.ugc.aweme.fe.method.upload.ImageChooseUploadActivity`
+- `com.ss.android.ugc.aweme.fe.method.upload.PreviewUploadActivity`
+- `com.ss.android.ugc.aweme.feed.landscape.Landscape270FeedActivity`
+- `com.ss.android.ugc.aweme.feed.landscape.LandscapeFeedActivity`
+- `com.ss.android.ugc.aweme.feed.ui.VideoPlayActivity`
+- `com.ss.android.ugc.aweme.foundation.activity.CommonTransparentActivity`
+- `com.ss.android.ugc.aweme.general.AnchorGeneralHybridActivity`
+- `com.ss.android.ugc.aweme.history.AdWebHistoryActivity`
+- `com.ss.android.ugc.aweme.homepage.msadapt.DoubleFragmentMainActivity`
+- `com.ss.android.ugc.aweme.host.TikTokHostActivity`
+- `com.ss.android.ugc.aweme.hybridkit.spark.TranslucentActivity`
+- `com.ss.android.ugc.aweme.im.chatlist.impl.feature.messagerequest.ui.MessageRequestActivity`
+- `com.ss.android.ugc.aweme.im.creative.common.impl.framework.IMCreativeContainerActivity`
+- `com.ss.android.ugc.aweme.im.creative.common.impl.framework.IMCreativeTransparentBgContainerActivity`
+- `com.ss.android.ugc.aweme.im.sdk.chat.ui.powerpage.SelectChatMsgHostActivity`
+- `com.ss.android.ugc.aweme.im.sdk.chat.ui.singleactivity.ChatShellActivity`
+- `com.ss.android.ugc.aweme.im.sharepanel.impl.relations.ui.activity.RelationSelectActivity`
+- `com.ss.android.ugc.aweme.interactive.task.minigames.GamesCenterViewAllActivity`
+- `com.ss.android.ugc.aweme.interest.UpdateInterestActivity`
+- `com.ss.android.ugc.aweme.journey.NewUserJourneyActivity`
+- `com.ss.android.ugc.aweme.kids.choosemusic.activity.ChooseMusicActivity`
+- `com.ss.android.ugc.aweme.kids.choosemusic.activity.MusicDetailListActivity`
+- `com.ss.android.ugc.aweme.kids.discovery.detail.DiscoveryFeedActivity`
+- `com.ss.android.ugc.aweme.kids.discovery.gallery.GalleryActivity`
+- `com.ss.android.ugc.aweme.kids.homepage.ui.KidsMainActivity`
+- `com.ss.android.ugc.aweme.kids.liked.detail.FavoriteFeedActivity`
+- `com.ss.android.ugc.aweme.kids.profile.HeaderDetailActivity`
+- `com.ss.android.ugc.aweme.kids.setting.items.clearcache.KidsDiskClearActivity`
+- `com.ss.android.ugc.aweme.kids.setting.items.language.KidsLanguageActivity`
+- `com.ss.android.ugc.aweme.kids.setting.KidsSettingActivity`
+- `com.ss.android.ugc.aweme.landpage.popup.AdLandingPageFullScreenActivity`
+- `com.ss.android.ugc.aweme.lemon.postmode.ui.activity.Lemon8PostDetailActivity`
+- `com.ss.android.ugc.aweme.livewallpaper.ui.LiveWallPaperPreviewActivity`
+- `com.ss.android.ugc.aweme.livewallpaper.ui.LocalLiveWallPaperActivity`
+- `com.ss.android.ugc.aweme.login.ui.LogoutDialogActivity`
+- `com.ss.android.ugc.aweme.main.MainActivity` — exported
+- `com.ss.android.ugc.aweme.miniapp.appgroup.MicroAppGroupActivity`
+- `com.ss.android.ugc.aweme.miniapp.RecentlyUsedMicroAppActivity`
+- `com.ss.android.ugc.aweme.mix.createmix.CreatePlaylistActivity`
+- `com.ss.android.ugc.aweme.mix.editname.ChangePlaylistNameActivity`
+- `com.ss.android.ugc.aweme.mix.editplaylist.EditPlaylistActivity`
+- `com.ss.android.ugc.aweme.mix.manageplaylist.ManagePlaylistActivity`
+- `com.ss.android.ugc.aweme.mix.mixdetail.MixFeedManagerActivity`
+- `com.ss.android.ugc.aweme.mix.videodetail.MixVideoDetailActivity`
+- `com.ss.android.ugc.aweme.music.addtodsp.auth.RedirectUriReceiverActivity` — exported
+- `com.ss.android.ugc.aweme.music.fanspotlight.FanSpotlightActivity`
+- `com.ss.android.ugc.aweme.music.mymusic.detail.MyMusicDetailActivity`
+- `com.ss.android.ugc.aweme.music.mymusic.main.MyMusicActivity`
+- `com.ss.android.ugc.aweme.music.search.SearchMusicActivity`
+- `com.ss.android.ugc.aweme.music.ui.EditOriginMusicTitleActivity`
+- `com.ss.android.ugc.aweme.music.ui.MusicDetailActivity`
+- `com.ss.android.ugc.aweme.newcreatoredit.NewCreatorCaptionEditActivity`
+- `com.ss.android.ugc.aweme.NewUserJourneyContainerActivity`
+- `com.ss.android.ugc.aweme.nfc.KycNfcScanningActivity`
+- `com.ss.android.ugc.aweme.notification.MusNotificationDetailActivity`
+- `com.ss.android.ugc.aweme.notification.UserListActivity`
+- `com.ss.android.ugc.aweme.nows.feed.caption.NowCaptionEditActivity`
+- `com.ss.android.ugc.aweme.paidseries.broadcaster.before.activity.PaidSeriesAddActivity`
+- `com.ss.android.ugc.aweme.passkey.AdActTransitionActivity`
+- `com.ss.android.ugc.aweme.pipo.auth.PipoAuthActivity`
+- `com.ss.android.ugc.aweme.pipo.ccdc.ocr.MicroblinkCCDCOcrActivity`
+- `com.ss.android.ugc.aweme.pipo.payments.braintree.PayPalTransitionActivity` — exported
+- `com.ss.android.ugc.aweme.pipo.payments.braintree.VenmoTransitionActivity` — exported
+- `com.ss.android.ugc.aweme.pns.agegate.view.PNSAgeGateContainerActivity`
+- `com.ss.android.ugc.aweme.pns.universalpopup.core.ui.UniversalPopupActivity`
+- `com.ss.android.ugc.aweme.poi.detail.dishes.PoiRecommendDishesDetailActivity`
+- `com.ss.android.ugc.aweme.poi.detail.gallery.PoiGalleryActivity`
+- `com.ss.android.ugc.aweme.poi.uiwidget.gallery.dishes.PoiDishesGalleryActivity`
+- `com.ss.android.ugc.aweme.poi.uiwidget.gallery.PoiGalleryActivity`
+- `com.ss.android.ugc.aweme.poi.uiwidget.gallery.PoiGalleryActivityForReviews`
+- `com.ss.android.ugc.aweme.poi.uiwidget.gallery.reviews.PoiReviewsGalleryActivity`
+- `com.ss.android.ugc.aweme.qrcode.TextQRCodeActivity`
+- `com.ss.android.ugc.aweme.qrcode.view.QRCodePermissionActivity`
+- `com.ss.android.ugc.aweme.qrcode.view.ScanQRCodeActivityV2`
+- `com.ss.android.ugc.aweme.question.QuestionDetailActivity`
+- `com.ss.android.ugc.aweme.rich.reward.ui.RewardAdActivity`
+- `com.ss.android.ugc.aweme.search.pages.core.ui.activity.SearchResultActivity`
+- `com.ss.android.ugc.aweme.search.pages.result.effectlist.core.ui.SearchEffectListActivity`
+- `com.ss.android.ugc.aweme.search.pages.result.livelist.core.ui.SearchLiveListActivity`
+- `com.ss.android.ugc.aweme.search.pages.result.topsearch.minis.core.SearchMinisAllResultsActivity`
+- `com.ss.android.ugc.aweme.search.pages.visualsearch.landingpage.VisualSearchDetailSingleActivity`
+- `com.ss.android.ugc.aweme.series.innerfeed.activity.SeriesInnerFeedActivity`
+- `com.ss.android.ugc.aweme.series.payment.activity.SeriesRefundConfirmationActivity`
+- `com.ss.android.ugc.aweme.serviceplugin.AddServicePluginAnchorActivity`
+- `com.ss.android.ugc.aweme.setting.I18nSettingManageMyAccountActivity`
+- `com.ss.android.ugc.aweme.setting.page.accessibility.DynamicFontSizeActivity`
+- `com.ss.android.ugc.aweme.setting.ui.AdSettingsActivity`
+- `com.ss.android.ugc.aweme.setting.ui.BusinessAccountActivity`
+- `com.ss.android.ugc.aweme.setting.ui.PushSettingNotificationChoiceActivity`
+- `com.ss.android.ugc.aweme.setting.ui.SettingContainerActivity`
+- `com.ss.android.ugc.aweme.setting.ui.VideoAuthorizationActivity`
+- `com.ss.android.ugc.aweme.setting.verification.BlueVerificationActivity`
+- `com.ss.android.ugc.aweme.share.gif.ui.VideoShare2GifEditActivity`
+- `com.ss.android.ugc.aweme.share.gif.ui.VideoShare2GifPreviewActivity`
+- `com.ss.android.ugc.aweme.shortcut.ShortcutProxyActivity`
+- `com.ss.android.ugc.aweme.shortvideo.photo2sticker.ui.IMCustomStickerCreationActivity`
+- `com.ss.android.ugc.aweme.shortvideo.photo2sticker.ui.Photo2StickerEditActivity`
+- `com.ss.android.ugc.aweme.shortvideo.video2sticker.ui.Video2StickerEditActivity`
+- `com.ss.android.ugc.aweme.shoutouts.player.ShoutoutsPlayActivity`
+- `com.ss.android.ugc.aweme.social.creation.mediapicker.SocialMediaPickerActivity`
+- `com.ss.android.ugc.aweme.specact.mesentra.LoadingWebPageActivity`
+- `com.ss.android.ugc.aweme.tako.aivideo.detail.page.TakoAiVideoDetailActivity`
+- `com.ss.android.ugc.aweme.tako.camera.base.TakoCameraRecordActivity`
+- `com.ss.android.ugc.aweme.tako.multipletemplate.gallery.picker.TakoGalleryPickerActivity`
+- `com.ss.android.ugc.aweme.tako.multipletemplate.TakoTemplateActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.image.backstop.TakoImageBackstopActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.image.create.TakoImageCreateActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.image.detail.TakoImageActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.image.edit.TakoImageEditActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.languagestyle.ui.TakoLanguageStyleSettingActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.share.ui.TakoSharePageActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.video.TakoVideoDetailActivity`
+- `com.ss.android.ugc.aweme.tako.otherpage.waiting.TakoWaitingListActivity`
+- `com.ss.android.ugc.aweme.tako.ui.TakoChatActivity`
+- `com.ss.android.ugc.aweme.theater.asset.clouddraft.CameoCloudDraftListActivity`
+- `com.ss.android.ugc.aweme.theater.asset.clouddraft.CameoPreviewActivity`
+- `com.ss.android.ugc.aweme.theater.profile.AITheaterProfileActivity`
+- `com.ss.android.ugc.aweme.tkpd.arch.task.nfc.NFCHandlerActivity` — exported
+- `com.ss.android.ugc.aweme.ug.shortcut.ShortcutInnerPageActivity`
+- `com.ss.android.ugc.aweme.ui.RewardAdActivity`
+- `com.ss.android.ugc.aweme.utils.AppWidgetLinkProxyActivity`
+- `com.ss.android.ugc.aweme.verify.bio.BioVerifyTransparentActivity`
+- `com.ss.android.ugc.aweme.view.ProfileNaviActivity`
+- `com.ss.android.ugc.aweme.wiki.AddWikiActivity`
+- `com.ss.android.ugc.awemepushlib.ui.NotificationSettingPageAuthGuideActivity`
+- `com.ss.android.ugc.profile.business.profile.background.ProfileBgImagePreviewActivity`
+- `com.ss.android.ugc.profile.business.profile.background.ProfileBgVideoListActivity`
+- `com.ss.android.ugc.profile.business.profile.background.ProfileBgVideoPreviewActivity`
+- `com.ss.android.ugc.profile.business.profile.info.identifier.page.ProfileIdentifierActivity`
+- `com.ss.android.ugc.profile.business.ur.aigc.ProfileAigcIntroHostActivity`
+- `com.ss.android.ugc.profile.business.ur.aigc.ProfileAigcMainActivity`
+- `com.ss.android.ugc.profile.business.ur.camera.LiveCoverCameraActivity`
+- `com.ss.android.ugc.profile.business.ur.cut.AvatarChooseActivity`
+- `com.ss.android.ugc.profile.business.ur.cut.AvatarCutActivity`
+- `com.ss.android.ugc.profile.business.ur.enlarge.EnlargeAvatarActivity`
+- `com.ss.android.ugc.profile.business.ur.enlarge.EnlargeAvatarOptActivity`
+- `com.ss.android.ugc.profile.business.ur.following.ui.FollowRelationTabActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.CropActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.HeaderDetailActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.I18nHeaderDetailActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.ProfileEditActivity`
+- `com.ss.android.ugc.profile.business.ur.ui.ProfileEditBioUrlActivity`
+- `com.ss.android.ugc.profile.business.ur.utils.ProfileAvatarChoosePhotoActivity`
+- `com.ss.android.ugc.profile.business.user.creator.product.hybrid.activity.AuthTransitActivity`
+- `com.ss.android.ugc.tiktok.pns.privacy.setting.paprompt.ui.PaPromptContainerActivity` — exported
+- `com.ss.android.ugc.tiktok.pns.ui.ManageByParentIntermediateActivity`
+- `com.ss.android.ugc.tiktok.pns.ui.ScheduleDowntimeServerDrivenActivity`
+- `com.ss.android.ugc.tiktok.report.ReportWebContainer`
+- `com.ss.android.ugc.tiktok.tkpd.code.offline.creative.imagepicker.TKPDSysImagePickerActivity`
+- `com.ss.android.ugc.tiktok.tkpd.code.offline.creative.tools.TKPDDisabledCreativeActivity`
+- `com.ss.android.ugc.tiktok.tkpdinbox.ui.debug.TkpdInboxNetworkDebugActivity`
+- `com.ss.android.ugc.tiktok.tkpdinbox.ui.debug.TkpdInboxNetworkDebugDetailActivity`
+- `com.ss.android.ugc.tiktok.tkpdinbox.ui.inbox.InboxActivity`
+- `com.ss.android.ugc.tiktok.tkpdinbox.ui.notifi.NotificationActivity`
+- `com.ss.android.ugc.tools.chat.demo.AiChatDemoActivity`
+- `com.ss.android.ugc.trill.main.shortcut.ShortcutMessageActivity`
+- `com.ss.android.ugc.trill.main.shortcut.ShortcutShootingActivity`
+- `com.ss.android.ugc.trill.setting.PushSettingActivity`
+- `com.ss.android.ugc.trill.setting.VideoLanguageActivity`
+- `com.ss.n_project.opensdk_tt.ui.Lemon8AuthActivity` — exported
+- `com.ss.n_project.opensdk_tt.ui.WebAuthActivity` — exported
+- `com.stripe.android.pushProvisioning.PushProvisioningActivity`
+- `com.tokopedia.additional_check.view.activity.BiometricOfferingActivity`
+- `com.tokopedia.additional_check.view.activity.LinkAccountReminderActivity`
+- `com.tokopedia.additional_check.view.activity.TwoFactorActivity`
+- `com.tokopedia.buyerorder.detail.revamp.activity.SeeInvoiceActivity`
+- `com.tokopedia.buyerorder.recharge.presentation.activity.RechargeOrderDetailActivity`
+- `com.tokopedia.chooseaccount.view.fingerprint.ChooseAccountFingerprintActivity`
+- `com.tokopedia.chooseaccount.view.general.ChooseAccountActivity`
+- `com.tokopedia.chooseaccount.view.ocl.OclChooseAccountActivity`
+- `com.tokopedia.common.topupbills.favoritepage.view.activity.TopupBillsPersoFavoriteNumberActivity`
+- `com.tokopedia.common.topupbills.favoritepage.view.activity.TopupBillsPersoSavedNumberActivity`
+- `com.tokopedia.common.topupbills.view.activity.TopupBillsSearchNumberActivity`
+- `com.tokopedia.digital.home.presentation.activity.DigitalHomePageSearchActivity`
+- `com.tokopedia.digital.home.presentation.activity.RechargeHomepageActivity`
+- `com.tokopedia.digitalcheckout.presentation.activity.DigitalCartActivity`
+- `com.tokopedia.digitaldynamicproductdetail.DigitalDynamicProductDetailActivity`
+- `com.tokopedia.digitalproductdetail.presentation.activity.DigitalPDPDataPlanActivity`
+- `com.tokopedia.digitalproductdetail.presentation.activity.DigitalPDPPulsaActivity`
+- `com.tokopedia.emoney.view.activity.EmoneyCheckBalanceActivity`
+- `com.tokopedia.loginfingerprint.view.activity.MainLoginFingerprintActivity`
+- `com.tokopedia.loginfingerprint.view.activity.RegisterFingerprintActivity`
+- `com.tokopedia.loginfingerprint.view.activity.SettingFingerprintActivity`
+- `com.tokopedia.loginfingerprint.view.activity.VerifyFingerprintActivity`
+- `com.tokopedia.loginkit.view.LoginLauncherActivity` — exported
+- `com.tokopedia.loginregister.forbidden.ForbiddenActivity`
+- `com.tokopedia.loginregister.login.view.activity.LoginActivity`
+- `com.tokopedia.loginregister.login.view.activity.LoginEmailActivity`
+- `com.tokopedia.loginregister.managename.view.activity.AddNameActivity`
+- `com.tokopedia.loginregister.redefineregisteremail.view.RedefineRegisterEmailActivity`
+- `com.tokopedia.loginregister.registerinitial.view.activity.RegisterEmailActivity`
+- `com.tokopedia.loginregister.registerinitial.view.activity.RegisterInitialActivity`
+- `com.tokopedia.loginregister.termprivacy.TermPrivacyActivity`
+- `com.tokopedia.loginregister.tt_account_binding.view.benefit.bottomsheet.TiktokBindingBottomSheetActivity` — exported
+- `com.tokopedia.loginregister.tt_account_binding.view.registerphonenumber.BindingRegisterPhoneNumberActivity`
+- `com.tokopedia.loginregister.tt_account_binding.view.TiktokBindingActivity` — exported
+- `com.tokopedia.loginregister.tt_account_binding.view.TiktokLoginActivity` — exported
+- `com.tokopedia.loginregister.ug.diversion.view.TikTokRedirectLoginActivity`
+- `com.tokopedia.logout.ForceLogoutDialogActivity`
+- `com.tokopedia.logout.LogoutActivity`
+- `com.tokopedia.logout.ocl.OclLogoutEmptyActivity`
+- `com.tokopedia.managepassword.addpassword.view.activity.AddPasswordActivity`
+- `com.tokopedia.managepassword.forgotpassword.view.activity.ForgotPasswordActivity`
+- `com.tokopedia.managepassword.haspassword.view.activity.HasPasswordActivity`
+- `com.tokopedia.managepassword.ManagePasswordWebViewActivity`
+- `com.tokopedia.payment.activity.TopPayActivity`
+- `com.tokopedia.rechargecreditcard.RechargeCCActivity`
+- `com.tokopedia.rechargegeneral.presentation.activity.RechargeGeneralActivity`
+- `com.tokopedia.rechargepdpemoney.presentation.activity.EmoneyPdpActivity`
+- `com.tokopedia.securitysetting.addphone.view.activity.AddPhoneActivity`
+- `com.tokopedia.securitysetting.addphone.view.activity.NewAddPhoneActivity`
+- `com.tokopedia.securitysetting.addpin.view.activity.AddPinActivity`
+- `com.tokopedia.securitysetting.addpin.view.activity.AddPinFrom2FAActivity`
+- `com.tokopedia.securitysetting.addpin.view.activity.PinCompleteActivity`
+- `com.tokopedia.securitysetting.addpin.view.activity.PinOnboardingActivity`
+- `com.tokopedia.securitysetting.changepin.view.activity.ChangePinActivity`
+- `com.tokopedia.settings.accountsecurity.AccountSecurityActivity`
+- `com.tokopedia.settings.applanguage.TkpdAppLanguageActivity`
+- `com.tokopedia.settings.darkmode.ui.DarkModeConfigActivity`
+- `com.tokopedia.settings.editprofile.changebiousername.view.activity.EditProfileChangeBioUsernameActivity`
+- `com.tokopedia.settings.editprofile.changebirthdate.view.activity.EditProfileChangeBirthDateActivity`
+- `com.tokopedia.settings.editprofile.changegender.view.activity.EditProfileChangeGenderActivity`
+- `com.tokopedia.settings.editprofile.changename.view.activity.EditProfileChangeNameActivity`
+- `com.tokopedia.settings.editprofile.main.view.activity.EditProfileMainActivity`
+- `com.tokopedia.settings.editprofile.mediauploader.camera.view.activity.MediaUploaderCameraActivity`
+- `com.tokopedia.settings.editprofile.mediauploader.gallery.view.activity.MediaUploaderGalleryActivity`
+- `com.tokopedia.settings.editprofile.mediauploader.photopreview.view.activity.MediaUploaderPhotoPreviewActivity`
+- `com.tokopedia.settings.editprofile.mediauploader.photoviewer.view.activity.MediaUploaderPhotoViewerActivity`
+- `com.tokopedia.settings.homesetting.UserSettingActivity`
+- `com.tokopedia.settings.kyd.addemail.KydAddEmailActivity`
+- `com.tokopedia.settings.kyd.KydActivity`
+- `com.tokopedia.settings.kyd.KydRouterActivity`
+- `com.tokopedia.settings.kyd.onprogress.KydOnProgressActivity`
+- `com.tokopedia.settings.kyd.success.KydSuccessActivity`
+- `com.tokopedia.settings.notification.email.view.activity.NotificationEmailActivity`
+- `com.tokopedia.settings.notification.main.view.activity.NotificationMainActivity`
+- `com.tokopedia.settings.notification.push.view.activity.NotificationPushActivity`
+- `com.tokopedia.settings.notification.sms.view.activity.NotificationSmsActivity`
+- `com.tokopedia.settings.privacycenter.ConsentWithdrawalActivity`
+- `com.tokopedia.settings.privacycenter.PrivacyCenterActivity`
+- `com.tokopedia.tokopro.openauthorize.AwemeAuthorizedActivity` — exported
+- `com.tokopedia.topupbills.postpaid.TelcoPostpaidActivityStub`
+- `com.tokopedia.topupbills.telco.postpaid.activity.TelcoPostpaidActivity`
+- `com.tokopedia.updateinactivephone.features.accountlist.InactivePhoneAccountListActivity`
+- `com.tokopedia.updateinactivephone.features.imagepicker.InactivePhoneImagePickerActivity`
+- `com.tokopedia.updateinactivephone.features.InactivePhoneActivity`
+- `com.tokopedia.updateinactivephone.features.inputoldphonenumber.activity.InputOldPhoneNumberActivity`
+- `com.tokopedia.updateinactivephone.features.onboarding.regular.InactivePhoneRegularActivity`
+- `com.tokopedia.updateinactivephone.features.onboarding.withpin.InactivePhoneWithPinActivity`
+- `com.tokopedia.updateinactivephone.features.submitnewphone.InactivePhoneSubmitDataActivity`
+- `com.tokopedia.updateinactivephone.features.successpage.InactivePhoneSuccessPageActivity`
+- `com.tokopedia.verification.otp.view.activity.VerificationActivity`
+- `com.tokopedia.verification.qrcode.view.activity.LoginByQrActivity`
+- `com.tokopedia.verification.qrcode.view.activity.LoginByQrResultActivity`
+- `com.tokopedia.vouchergame.detail.view.activity.VoucherGameDetailActivity`
+- `com.tokopedia.vouchergame.list.view.activity.VoucherGameListActivity`
+- `com.tokopedia.webview.BaseSimpleWebViewActivity`
+- `com.tokopedia.webview.BrowserRedirectActivity`
+- `com.tokopedia.webview.download.BaseDownloadAppLinkActivity`
+- `com.tokopedia.webview.download.BaseDownloadHtmlActivity`
+- `com.tt.appbrandimpl.bdp.View.BdpTransferActivity`
+- `com.tts.oecverify.twiceverify.TwiceVerifyWebActivity`
+- `com.zhihu.matisse.internal.ui.AlbumPreviewActivity`
+- `com.zhihu.matisse.internal.ui.SelectedPreviewActivity`
+- `com.zhihu.matisse.ui.MatisseActivity`
+- `net.openid.appauth.AuthorizationManagementActivity`
+- `net.openid.appauth.RedirectUriReceiverActivity` — exported
+
+**activity-alias** (1)
+
+- `com.ss.android.ugc.aweme.splash.SplashActivity` — exported
+
+**service** (74)
+
+- `androidx.credentials.playservices.CredentialProviderMetadataHolder`
+- `androidx.room.MultiInstanceInvalidationService`
+- `androidx.work.impl.background.systemalarm.SystemAlarmService`
+- `androidx.work.impl.background.systemjob.SystemJobService` — exported, permission=android.permission.BIND_JOB_SERVICE
+- `androidx.work.impl.foreground.SystemForegroundService`
+- `com.adm.push.ADMMessageHandler`
+- `com.adm.push.ADMMessageHandlerJob` — permission=android.permission.BIND_JOB_SERVICE
+- `com.aweme.storage.CompatJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.aweme.storage.JobService`
+- `com.benchmark.BenchmarkService` — process=:bm
+- `com.benchmark.collection.service.ByteBenchService` — process=:bm
+- `com.bytedance.apm6.traffic.TrafficTransportService`
+- `com.bytedance.common.wschannel.client.WsClientService`
+- `com.bytedance.common.wschannel.server.WsChannelService`
+- `com.bytedance.ies.telecom.RequestMobileService`
+- `com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService`
+- `com.bytedance.memdump.upload.HprofUploadJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.bytedance.ttnet.hostmonitor.HostMonitor`
+- `com.coloros.service.CompatibleOppoMessageHandleService` — exported, permission=com.coloros.mcs.permission.SEND_MCS_MESSAGE
+- `com.coloros.service.OppoMessageHandleService` — exported, permission=com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+- `com.fcm.service.FcmRegistrationJobIntentService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.fcm.service.SSGcmListenerService`
+- `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.auth.api.signin.RevocationBoundService` — exported, permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+- `com.google.android.gms.measurement.AppMeasurementJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.measurement.AppMeasurementService`
+- `com.google.firebase.components.ComponentDiscoveryService`
+- `com.google.firebase.messaging.FirebaseMessagingService`
+- `com.google.mlkit.common.internal.MlKitComponentDiscoveryService`
+- `com.heytap.msp.push.service.DataMessageReceivingService` — exported
+- `com.ss.android.http.OpenUrlService`
+- `com.ss.android.message.log.LogService`
+- `com.ss.android.message.NotifyService` — exported
+- `com.ss.android.newmedia.redbadge.RedbadgeHandler`
+- `com.ss.android.newmedia.redbadge.RedBadgePushProcessService`
+- `com.ss.android.push.DefaultService`
+- `com.ss.android.socialbase.downloader.downloader.DownloadService`
+- `com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService` — process=:downloader
+- `com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService`
+- `com.ss.android.socialbase.downloader.impls.DownloadHandleService`
+- `com.ss.android.socialbase.downloader.notification.DownloadNotificationService`
+- `com.ss.android.ugc.aweme.account.otl.LoginSyncService`
+- `com.ss.android.ugc.aweme.app.crash.LaunchProtectService` — permission=android.permission.BIND_JOB_SERVICE, process=:launch_protect
+- `com.ss.android.ugc.aweme.dsp.playerservice.plugin.mediasession.common.MediaSessionService`
+- `com.ss.android.ugc.aweme.effect.EffectCompatJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.ss.android.ugc.aweme.effect.EffectJobService`
+- `com.ss.android.ugc.aweme.feed.background.AudioMediaSessionService`
+- `com.ss.android.ugc.aweme.feed.background.BackgroundAudioBrowserService`
+- `com.ss.android.ugc.aweme.lancet.jobscheduler.SubJobInfoSchedulerService` — permission=android.permission.BIND_JOB_SERVICE, process=:jobInfoSchedulerService
+- `com.ss.android.ugc.aweme.lifecycle.task.ForegroundShortService`
+- `com.ss.android.ugc.aweme.lifecycle.task.KeepWarmJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.ss.android.ugc.aweme.lifecycle.task.TaskLifecycleProbeService`
+- `com.ss.android.ugc.aweme.live.livehostimpl.BgBroadcastService`
+- `com.ss.android.ugc.aweme.livewallpaper.AmeLiveWallpaper` — exported, permission=android.permission.BIND_WALLPAPER, process=:wallpaper
+- `com.ss.android.ugc.aweme.memory.kill.RestartApplicationService` — process=:memopt
+- `com.ss.android.ugc.aweme.push.downgrade.notice.MainProcessWsChannelService`
+- `com.ss.android.ugc.aweme.tile.HotVideoTileService` — exported, permission=android.permission.BIND_QUICK_SETTINGS_TILE
+- `com.ss.android.ugc.aweme.tile.PublishTileService` — exported, permission=android.permission.BIND_QUICK_SETTINGS_TILE
+- `com.ss.android.ugc.aweme.widget.AppWidgetSchedulerService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.ss.android.ugc.awemepushlib.di.ies.MessageHandler`
+- `com.ss.android.ugc.mediabox.bgplay.notification.BgPlayService`
+- `com.ss.android.ugc.tiktok.samsungfinder.SamsungSearchTikTokBrowserService` — exported
+- `com.ss.android.ugc.trill.account.TiktokAuthService` — exported
+- `org.chromium.content.app.SandboxedProcessService0` — process=:sandboxed_process1
+- `org.chromium.content.app.SandboxedProcessService1` — process=:sandboxed_process2
+- `org.chromium.content.app.SandboxedProcessService2` — process=:sandboxed_process3
+- `org.chromium.content.app.SandboxedProcessService3` — process=:sandboxed_process4
+- `org.chromium.content.app.SandboxedProcessService4` — process=:sandboxed_process5
+- `org.chromium.content.app.SandboxedProcessService5` — process=:sandboxed_process6
+- `org.chromium.content.app.SandboxedProcessService6` — process=:sandboxed_process7
+- `org.chromium.content.app.SandboxedProcessService7` — process=:sandboxed_process8
+- `org.chromium.content.app.SandboxedProcessService8` — process=:sandboxed_process9
+- `org.chromium.content.app.SandboxedProcessService9` — process=:sandboxed_process10
+
+**receiver** (36)
+
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver`
+- `androidx.work.impl.background.systemalarm.RescheduleReceiver`
+- `androidx.work.impl.diagnostics.DiagnosticsReceiver` — exported, permission=android.permission.DUMP
+- `androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver`
+- `com.adm.push.ADMMessageHandler$Receiver` — exported, permission=com.amazon.device.messaging.permission.SEND
+- `com.appsflyer.MultipleInstallBroadcastReceiver` — exported
+- `com.appsflyer.SingleInstallBroadcastReceiver` — exported
+- `com.bytedance.applog.collector.Collector`
+- `com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver`
+- `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver`
+- `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver`
+- `com.google.android.gms.measurement.AppMeasurementReceiver`
+- `com.google.firebase.iid.FirebaseInstanceIdReceiver` — exported, permission=com.google.android.c2dm.permission.SEND
+- `com.ss.android.common.applog.HotsoonReceiver`
+- `com.ss.android.message.MessageReceiver`
+- `com.ss.android.push.DefaultReceiver`
+- `com.ss.android.push.window.oppo.ScreenReceiver` — exported
+- `com.ss.android.ugc.aweme.common.net.NetworkReceiver` — exported
+- `com.ss.android.ugc.aweme.common.net.NetWorkStateReceiver` — exported
+- `com.ss.android.ugc.aweme.cubes.engage.EngageBroadcastReceiver` — exported
+- `com.ss.android.ugc.aweme.im.sdk.notification.PushQuickActionReceiver`
+- `com.ss.android.ugc.aweme.lifecycle.LifecycleActiveReceiver`
+- `com.ss.android.ugc.aweme.push.am.CrossProcReceiver`
+- `com.ss.android.ugc.aweme.push.CustomActionPushReceiver`
+- `com.ss.android.ugc.aweme.search.widget.core.ui.SearchMiddleWidget`
+- `com.ss.android.ugc.aweme.share.systemshare.SystemShareTargetChosenReceiver`
+- `com.ss.android.ugc.awemepushlib.os.receiver.NotificationBroadcastReceiver`
+- `com.ss.android.ugc.awemepushlib.PushDirectReplyReceiver`
+- `com.ss.android.ugc.awemepushlib.PushDislikeActionReceiver`
+- `com.ss.android.ugc.trill.abtest.impl.NotificationBroadcastReceiver` — exported
+- `com.tokopedia.webview.verification.util.SmsBroadcastReceiver` — exported
+
+**provider** (16)
+
+- `androidx.core.content.FileProvider`
+- `androidx.startup.InitializationProvider`
+- `com.bytedance.apm.battery.dao.MonitorContentProvider`
+- `com.bytedance.preinstall.attribution.provider.PreinstallAttributionProvider` — exported, permission=com.tokopedia.tkpd.permission.ATTRIBUTION_INFO
+- `com.facebook.FacebookContentProvider` — exported
+- `com.facebook.internal.FacebookInitProvider`
+- `com.google.firebase.provider.FirebaseInitProvider`
+- `com.google.mlkit.common.internal.MlKitInitProvider`
+- `com.ss.android.account.share.data.write.provider.SecShareDataProvider` — exported
+- `com.ss.android.ugc.aweme.account.provider.AccountInfoProvider` — exported, process=:account
+- `com.ss.android.ugc.aweme.account.provider.OneTapLoginTokenProvider` — exported
+- `com.ss.android.ugc.aweme.crash.cp.ShellProvider`
+- `com.ss.android.ugc.aweme.lemon.TTReferrerForLemon8Provider` — exported
+- `com.ss.android.ugc.aweme.livewallpaper.WallPaperDataProvider` — exported, permission=com.tokopedia.tkpd.permission.wallpaper
+- `com.ss.android.ugc.aweme.memory.kill.RestartContentProvider`
+- `org.jetbrains.compose.resources.AndroidContextProvider`
+
+### config.ar
+
+### config.arm64_v8a
+
+### config.de
+
+### config.en
+
+### config.es
+
+### config.fr
+
+### config.hi
+
+### config.id
+
+### config.in
+
+### config.it
+
+### config.ja
+
+### config.ko
+
+### config.my
+
+### config.pt
+
+### config.ru
+
+### config.th
+
+### config.tr
+
+### config.vi
+
+### config.xxhdpi
+
+### config.zh
+
+### df_a_dex
+
+### df_kakao
+
+### df_kakao.config.arm64_v8a
+
+### df_line
+
+**activity** (2)
+
+- `com.linecorp.linesdk.auth.internal.LineAuthenticationActivity`
+- `com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity` — exported
+
+### df_line.config.arm64_v8a
+
+### df_line_nonus
+
+### df_location
+
+### df_location.config.arm64_v8a
+
+### df_oppo_hyperboost
+
+### df_oppo_hyperboost.config.arm64_v8a
+
+### df_pns_biz
+

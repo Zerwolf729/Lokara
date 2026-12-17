@@ -1,0 +1,603 @@
+[
+  {
+    "target": "product/data/SKU.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/SKU.smali",
+    "bytes": 29396,
+    "fieldCount": 8,
+    "shortFieldCount": 7,
+    "readableFieldCount": 1,
+    "fields": [
+      {
+        "name": "CREATOR",
+        "type": "Landroid/os/Parcelable$Creator;"
+      },
+      {
+        "name": "a",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "b",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "c",
+        "type": "Lproduct/data/Price;"
+      },
+      {
+        "name": "d",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "e",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "f",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "g",
+        "type": "Ljava/lang/Long;"
+      }
+    ],
+    "strings": [
+      "id",
+      "sellerSku",
+      "regionPrices",
+      "quantities",
+      "properties",
+      "",
+      "SKU(id=",
+      ", sellerSku=",
+      ", basePrice=",
+      ", regionPrices=",
+      ", quantities=",
+      ", properties=",
+      ", createTime=",
+      "out"
+    ],
+    "stringCount": 14
+  },
+  {
+    "target": "product/data/Product.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/Product.smali",
+    "bytes": 111660,
+    "fieldCount": 35,
+    "shortFieldCount": 34,
+    "readableFieldCount": 1,
+    "fields": [
+      {
+        "name": "CREATOR",
+        "type": "Landroid/os/Parcelable$Creator;"
+      },
+      {
+        "name": "A",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "B",
+        "type": "Lcommon/Image;"
+      },
+      {
+        "name": "C",
+        "type": "Lk62/h;"
+      },
+      {
+        "name": "D",
+        "type": "Ljava/lang/Boolean;"
+      },
+      {
+        "name": "E",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "F",
+        "type": "Lproduct/data/ProductSuspendReason;"
+      },
+      {
+        "name": "G",
+        "type": "Lproduct/data/ProductShowcase;"
+      },
+      {
+        "name": "H",
+        "type": "Lcommon/Warehouse;"
+      },
+      {
+        "name": "a",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "b",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "c",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "d",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "e",
+        "type": "Lproduct/data/Brand;"
+      },
+      {
+        "name": "f",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "g",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "h",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "i",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "j",
+        "type": "Lcommon/Video;"
+      },
+      {
+        "name": "k",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "l",
+        "type": "Lproduct/data/WarrantyPeriod;"
+      },
+      {
+        "name": "m",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "n",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "o",
+        "type": "Ljava/lang/Integer;"
+      },
+      {
+        "name": "p",
+        "type": "Ljava/lang/Integer;"
+      },
+      {
+        "name": "q",
+        "type": "Ljava/lang/Integer;"
+      },
+      {
+        "name": "r",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "s",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "t",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "u",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "v",
+        "type": "Lk62/g;"
+      },
+      {
+        "name": "w",
+        "type": "Lk62/a;"
+      },
+      {
+        "name": "x",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "y",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "z",
+        "type": "Ljava/lang/Integer;"
+      }
+    ],
+    "strings": [
+      "productId",
+      "saleRegions",
+      "productName",
+      "categories",
+      "brand",
+      "model",
+      "images",
+      "qualificationCodeImages",
+      "certificateImages",
+      "description",
+      "warrantyPeriod",
+      "packageWeight",
+      "keyProperties",
+      "saleProperties",
+      "skus",
+      "salePriceRanges",
+      "promotionInfos",
+      "qualificationInfo",
+      "productProperties",
+      "Product(productId=",
+      ", saleRegions=",
+      ", productName=",
+      ", categories=",
+      ", brand=",
+      ", model=",
+      ", images=",
+      ", qualificationCodeImages=",
+      ", certificateImages=",
+      ", video=",
+      ", description=",
+      ", warrantyPeriod=",
+      ", warrantyPolicy=",
+      ", packageWeight=",
+      ", packageWidth=",
+      ", packageHeight=",
+      ", packageLength=",
+      ", packingList=",
+      ", keyProperties=",
+      ", saleProperties=",
+      ", skus=",
+      ", productStatus=",
+      ", auditStatus=",
+      ", salePriceRanges=",
+      ", promotionInfos=",
+      ", showcaseBindCount=",
+      ", qualificationInfo=",
+      ", sizeChartImage=",
+      ", saleType=",
+      ", isCodOpen=",
+      ", productProperties=",
+      ", suspendReason=",
+      ", productShowcase=",
+      ", warehouse=",
+      "out"
+    ],
+    "stringCount": 54
+  },
+  {
+    "target": "product/data/Price.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/Price.smali",
+    "bytes": 26899,
+    "fieldCount": 9,
+    "shortFieldCount": 8,
+    "readableFieldCount": 1,
+    "fields": [
+      {
+        "name": "CREATOR",
+        "type": "Landroid/os/Parcelable$Creator;"
+      },
+      {
+        "name": "a",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "b",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "c",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "d",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "e",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "f",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "g",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "h",
+        "type": "Ljava/lang/String;"
+      }
+    ],
+    "strings": [
+      "region",
+      "currency",
+      "listPrice",
+      "listPriceDisplay",
+      "salePrice",
+      "salePriceDisplay",
+      "",
+      "Price(region=",
+      ", currency=",
+      ", listPrice=",
+      ", listPriceDisplay=",
+      ", salePrice=",
+      ", salePriceDisplay=",
+      ", localizedDutiablePrice=",
+      ", localizedDutiablePriceDisplay="
+    ],
+    "stringCount": 15
+  },
+  {
+    "target": "trade/data/OrderDetailResponse.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/trade/data/OrderDetailResponse.smali",
+    "bytes": 13012,
+    "fieldCount": 4,
+    "shortFieldCount": 3,
+    "readableFieldCount": 1,
+    "fields": [
+      {
+        "name": "CREATOR",
+        "type": "Landroid/os/Parcelable$Creator;"
+      },
+      {
+        "name": "a",
+        "type": "I"
+      },
+      {
+        "name": "b",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "c",
+        "type": "Ltrade/data/PackedOrder;"
+      }
+    ],
+    "strings": [
+      "message",
+      "OrderDetailResponse(code=",
+      ", message=",
+      ", data=",
+      "out"
+    ],
+    "stringCount": 5
+  },
+  {
+    "target": "fulfillment/data/Package.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes6/fulfillment/data/Package.smali",
+    "bytes": 57569,
+    "fieldCount": 18,
+    "shortFieldCount": 17,
+    "readableFieldCount": 1,
+    "fields": [
+      {
+        "name": "CREATOR",
+        "type": "Landroid/os/Parcelable$Creator;"
+      },
+      {
+        "name": "a",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "b",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "c",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "d",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "e",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "f",
+        "type": "Lfulfillment/data/LogisticSupplier;"
+      },
+      {
+        "name": "g",
+        "type": "Lfulfillment/data/LogisticDetail;"
+      },
+      {
+        "name": "h",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "i",
+        "type": "I"
+      },
+      {
+        "name": "j",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "k",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "l",
+        "type": "Lfulfillment/data/PackageUpdateInfo;"
+      },
+      {
+        "name": "m",
+        "type": "Lfulfillment/data/LatestAging;"
+      },
+      {
+        "name": "n",
+        "type": "Lfulfillment/data/CollectMethodInfo;"
+      },
+      {
+        "name": "o",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "p",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "q",
+        "type": "Ljava/lang/String;"
+      }
+    ],
+    "strings": [
+      "mainOrderId",
+      "orderLineIds",
+      "packageId",
+      "trackingNo",
+      "itemList",
+      "mainOrderIds",
+      "",
+      "Package(mainOrderId=",
+      ", orderLineIds=",
+      ", packageId=",
+      ", trackingNo=",
+      ", invoiceNo=",
+      ", logisticSupplier=",
+      ", logisticDetail=",
+      ", itemList=",
+      ", orderLineAmount=",
+      ", deliveryOption=",
+      ", failReason=",
+      ", updateInfo=",
+      ", latestAging=",
+      ", collectMethod=",
+      ", fulfillUnitId=",
+      ", mainOrderIds=",
+      ", predictDeliveryTimeText=",
+      "out"
+    ],
+    "stringCount": 25
+  },
+  {
+    "target": "fulfillment/data/LogisticDetail.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes6/fulfillment/data/LogisticDetail.smali",
+    "bytes": 10130,
+    "fieldCount": 2,
+    "shortFieldCount": 1,
+    "readableFieldCount": 1,
+    "fields": [
+      {
+        "name": "CREATOR",
+        "type": "Landroid/os/Parcelable$Creator;"
+      },
+      {
+        "name": "a",
+        "type": "Ljava/util/List;"
+      }
+    ],
+    "strings": [
+      "trackList",
+      "LogisticDetail(trackList=",
+      "out"
+    ],
+    "stringCount": 3
+  },
+  {
+    "target": "reverse/data/ReverseSubmitDetail.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/reverse/data/ReverseSubmitDetail.smali",
+    "bytes": 55039,
+    "fieldCount": 16,
+    "shortFieldCount": 15,
+    "readableFieldCount": 1,
+    "fields": [
+      {
+        "name": "CREATOR",
+        "type": "Landroid/os/Parcelable$Creator;"
+      },
+      {
+        "name": "a",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "b",
+        "type": "Lcommon/BillSummary;"
+      },
+      {
+        "name": "c",
+        "type": "Lcommon/InfoForm;"
+      },
+      {
+        "name": "d",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "e",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "f",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "g",
+        "type": "Lcommon/Seller;"
+      },
+      {
+        "name": "h",
+        "type": "Lreverse/data/ReverseOrderMetaInfo;"
+      },
+      {
+        "name": "i",
+        "type": "Ljava/lang/Integer;"
+      },
+      {
+        "name": "j",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "k",
+        "type": "Ljava/util/List;"
+      },
+      {
+        "name": "l",
+        "type": "Ljava/lang/String;"
+      },
+      {
+        "name": "m",
+        "type": "Ljava/lang/Integer;"
+      },
+      {
+        "name": "n",
+        "type": "Ljava/lang/Boolean;"
+      },
+      {
+        "name": "o",
+        "type": "Ljava/lang/Boolean;"
+      }
+    ],
+    "strings": [
+      "skus",
+      "cancelReasonList",
+      "imageList",
+      "ReverseSubmitDetail(skus=",
+      ", price=",
+      ", infoForm=",
+      ", priceDescription=",
+      ", phoneNumber=",
+      ", cancelReasonList=",
+      ", seller=",
+      ", metaInfo=",
+      ", quantity=",
+      ", cancelReason=",
+      ", imageList=",
+      ", userNote=",
+      ", reverseType=",
+      ", quantityEditable=",
+      ", imageEditable=",
+      "out"
+    ],
+    "stringCount": 19
+  }
+]

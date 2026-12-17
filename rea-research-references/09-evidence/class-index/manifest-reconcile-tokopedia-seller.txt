@@ -1,0 +1,267 @@
+# AndroidManifest component reconciliation — tokopedia-seller
+
+Generated: 2026-12-16T11:44:20.956Z
+Package: com.tiktokshop.seller
+Generator: 09-evidence/tools/reconcile-manifest-components.mjs
+
+Scope: every decoded split manifest under `00-reference-apks/tokopedia-seller/decoded/*/AndroidManifest.xml`.
+This fuses base and configuration/dynamic-feature manifests, which the earlier
+base-only extraction did not do. Split provenance is retained for every component.
+
+## Per-split counts
+
+| Split | activity | activity-alias | service | receiver | provider | manifest bytes |
+|---|---:|---:|---:|---:|---:|---:|
+| com.tiktokshop.seller | 141 | 3 | 26 | 9 | 13 | 44834 |
+| config.arm64_v8a | 0 | 0 | 0 | 0 | 0 | 365 |
+| config.armeabi_v7a | 0 | 0 | 0 | 0 | 0 | 367 |
+| config.ldpi | 0 | 0 | 0 | 0 | 0 | 364 |
+| config.mdpi | 0 | 0 | 0 | 0 | 0 | 364 |
+| config.tvdpi | 0 | 0 | 0 | 0 | 0 | 365 |
+| config.xhdpi | 0 | 0 | 0 | 0 | 0 | 365 |
+| config.xxhdpi | 0 | 0 | 0 | 0 | 0 | 366 |
+| config.xxxhdpi | 0 | 0 | 0 | 0 | 0 | 367 |
+
+## Fused union counts
+
+| Kind | Union (unique names) | Names declared in more than one split |
+|---|---:|---:|
+| activity | 141 | 0 |
+| activity-alias | 3 | 0 |
+| service | 26 | 0 |
+| receiver | 9 | 0 |
+| provider | 13 | 0 |
+
+Total fused component declarations (unique): 192
+
+## Cross-split duplicates
+
+None.
+
+## All components by split
+
+### com.tiktokshop.seller
+
+**activity** (141)
+
+- `com.bytedance.bdinstall.migrate.MigrateDetectorActivity`
+- `com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity`
+- `com.bytedance.hybrid.spark.page.SparkActivity`
+- `com.bytedance.i18n.magellan.business.gallery.impl.capture.CustomCaptureActivity`
+- `com.bytedance.i18n.magellan.business.gallery.impl.chooser.ImageChooserActivity`
+- `com.bytedance.i18n.magellan.business.gallery.impl.cropper.ImageCropperActivity`
+- `com.bytedance.i18n.magellan.business.gallery.impl.edit.ImageEditActivity`
+- `com.bytedance.i18n.magellan.business.gallery.impl.utils.permission.GoPermissionSettingsActivity`
+- `com.bytedance.i18n.magellan.business.gallery.impl.video.VideoPlayActivity`
+- `com.bytedance.i18n.magellan.business.gallery.impl.viewer.ImageViewerActivity`
+- `com.bytedance.i18n.magellan.infra.stability.protector.SafeModeActivity` — process=:safe_mode
+- `com.bytedance.ies.powerpermissions.FakeActivity`
+- `com.bytedance.ies.xbridge.base.activity.GetPermissionActivity`
+- `com.bytedance.ies.xbridge.system.activity.GetPermissionActivity`
+- `com.bytedance.pipo.kyc.singpass.PipoMiddleActivity`
+- `com.bytedance.pumbaa.offline.base.dialog.PumbaaOfflineDialog` — exported
+- `com.bytedance.pumbaa.offline.base.PumbaaOfflineEntry` — exported
+- `com.bytedance.push.notification.PushActivity`
+- `com.bytedance.scene.ui.SceneContainerActivity`
+- `com.bytedance.sdk.account.platform.tiktok.TiktokEntryActivity` — exported
+- `com.facebook.CustomTabActivity` — exported
+- `com.facebook.CustomTabMainActivity`
+- `com.facebook.FacebookActivity`
+- `com.google.android.gms.auth.api.signin.internal.SignInHubActivity`
+- `com.google.android.gms.common.api.GoogleApiActivity`
+- `com.google.android.play.core.common.PlayCoreDialogWrapperActivity`
+- `com.journeyapps.barcodescanner.CaptureActivity`
+- `com.kakao.sdk.auth.AuthCodeHandlerActivity`
+- `com.kakao.sdk.auth.TalkAuthCodeActivity`
+- `com.linecorp.linesdk.auth.internal.LineAuthenticationActivity`
+- `com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity` — exported
+- `com.orbu.debug.ui.App2AppMockActivity`
+- `com.orbu.debug.ui.EntryActivity`
+- `com.orbu.debug.ui.IllegalDFIDDetailActivity`
+- `com.orbu.debug.ui.MockActivity`
+- `com.orbu.debug.ui.NetworkMockActivity`
+- `com.orbu.debug.ui.RecordReplayActivity`
+- `com.orbu.debug.ui.SystemAPIMockActivity`
+- `com.orbu.debug.ui.TestCostActivity`
+- `com.ss.android.deviceregister.AActivity`
+- `com.ss.android.ShowDialogActivity`
+- `com.tiktokshop.seller.business.account_delete.delete.first.AccountDeleteFirstVerifyStep`
+- `com.tiktokshop.seller.business.account_delete.delete.second.AccountDeleteSecondCheckCriteriaStep`
+- `com.tiktokshop.seller.business.account_delete.delete.third.AccountDeleteFinishedActivity`
+- `com.tiktokshop.seller.business.account_delete.delete.third.AccountDeleteThirdSignAgreementStep`
+- `com.tiktokshop.seller.business.account_delete.notice.AccountDeleteNoticeFirstStepActivity`
+- `com.tiktokshop.seller.business.account_delete.notice.AccountDeleteNoticeSecondStepActivity`
+- `com.tiktokshop.seller.business.account.impl.business.AccountLoginRegisterActivity`
+- `com.tiktokshop.seller.business.account.impl.business.identity.VerifyActivity`
+- `com.tiktokshop.seller.business.account.impl.business.info_input.email.EditEmailActivity`
+- `com.tiktokshop.seller.business.account.impl.business.info_input.phone.EditPhoneActivity`
+- `com.tiktokshop.seller.business.account.impl.business.password.activity.CreatePasswordActivity`
+- `com.tiktokshop.seller.business.account.impl.business.password.activity.ResetAccountPasswordActivity`
+- `com.tiktokshop.seller.business.account.impl.business.password.activity.ResetPinPasswordActivity`
+- `com.tiktokshop.seller.business.account.impl.business.seller_plus.fast_onboarding.TokoFastOnboardingActivity`
+- `com.tiktokshop.seller.business.account.impl.business.seller_plus.login.TokoBindingLoginRegisterActivity`
+- `com.tiktokshop.seller.business.account.impl.business.seller_plus.toko_binding.TokoBindingActivity`
+- `com.tiktokshop.seller.business.account.impl.business.twosv.setting.totp.SetTotpActivity`
+- `com.tiktokshop.seller.business.account.impl.business.twosv.setting.TwoSVSettingActivity`
+- `com.tiktokshop.seller.business.account.impl.business.twosv.verify.TwoSVActivity`
+- `com.tiktokshop.seller.business.account.impl.v2.add_info.AddEmailOrPhoneForThirdPartyBindingActivity`
+- `com.tiktokshop.seller.business.auto_generate.view.activities.AutoGeneratePreviewActivity`
+- `com.tiktokshop.seller.business.auto_generate.view.activities.AutoGenerateVideoPreviewActivity`
+- `com.tiktokshop.seller.business.chatting.conversation_detail.ConversationDetailActivity`
+- `com.tiktokshop.seller.business.chatting.conversation_detail.customer.CustomerDetailActivity`
+- `com.tiktokshop.seller.business.chatting.conversation_detail.report.SelectableMessageActivity`
+- `com.tiktokshop.seller.business.chatting.conversation_detail.translation.setting.ConversationTranslationSettingActivity`
+- `com.tiktokshop.seller.business.chatting.search_net.ConversationSearchListActivity`
+- `com.tiktokshop.seller.business.chatting.search_net.ConversationSearchNetActivity`
+- `com.tiktokshop.seller.business.chatting.search.ConversationSearchActivity`
+- `com.tiktokshop.seller.business.chatting.setting.ChatGreetingActivity`
+- `com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyActivity`
+- `com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyEditActivity`
+- `com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyListActivity`
+- `com.tiktokshop.seller.business.chatting.setting.ChatSettingActivity`
+- `com.tiktokshop.seller.business.chatting.setting.PersonalInformationActivity`
+- `com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity`
+- `com.tiktokshop.seller.business.common_jsb.impl.gallery.SysCameraActivity`
+- `com.tiktokshop.seller.business.common_jsb.impl.pipo.jumio.PipoVerifyMiddleActivity`
+- `com.tiktokshop.seller.business.common_jsb.impl.pipo.singpass.SingpassVerifyMiddleActivity`
+- `com.tiktokshop.seller.business.details.HashtagDetailActivity`
+- `com.tiktokshop.seller.business.details.SongDetailActivity`
+- `com.tiktokshop.seller.business.entry.ShopVideoEntryActivity`
+- `com.tiktokshop.seller.business.feed.VideoFeedActivity`
+- `com.tiktokshop.seller.business.feedback.email_ticket.EmailTicketActivity`
+- `com.tiktokshop.seller.business.feedback.list.FAQListActivity`
+- `com.tiktokshop.seller.business.feedback.search.FAQSearchActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.entrance_page.AccountEntranceActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.LinkedAccountActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.LinkedNewAccountResultActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.MarketingAccountDetailActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.official_account_new_c2b_page.NewOfficialAccountActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.official_account_page_v3.OfficialAccountPageV3Activity`
+- `com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialAccountActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialRenameActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialUpdateActivity`
+- `com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialVerifyActivity`
+- `com.tiktokshop.seller.business.main.MainActivity`
+- `com.tiktokshop.seller.business.message.view.MessageActivity`
+- `com.tiktokshop.seller.business.message.view.MessageCategoryActivity`
+- `com.tiktokshop.seller.business.missions.MissionsActivity`
+- `com.tiktokshop.seller.business.onelink.EmptyActivity`
+- `com.tiktokshop.seller.business.ordertask.SellOnTikTokActivity`
+- `com.tiktokshop.seller.business.ordertask.SellOnTikTokEntranceActivity`
+- `com.tiktokshop.seller.business.player.VideoPlayerFeedActivity`
+- `com.tiktokshop.seller.business.push.PushActivity`
+- `com.tiktokshop.seller.business.reward.RewardActivity`
+- `com.tiktokshop.seller.business.scancode.impl.activity.ScanCodeActivity`
+- `com.tiktokshop.seller.business.scancode.impl.activity.ScanCodeTriggerActivity`
+- `com.tiktokshop.seller.business.sellerinfo.accountinfo.AccountInfoActivity`
+- `com.tiktokshop.seller.business.sellerinfo.address.AddressActivity`
+- `com.tiktokshop.seller.business.sellerinfo.address.edit.NewAddressActivity`
+- `com.tiktokshop.seller.business.sellerinfo.address.recommend.AddressRecommendActivity`
+- `com.tiktokshop.seller.business.sellerinfo.business_info.BusinessInfoActivity`
+- `com.tiktokshop.seller.business.sellerinfo.business_info.ConfirmAddressActivity`
+- `com.tiktokshop.seller.business.setting.about.AboutInformationActivity`
+- `com.tiktokshop.seller.business.setting.delivery.DeliveryActivity`
+- `com.tiktokshop.seller.business.setting.delivery.provider.DeliveryProviderActivity`
+- `com.tiktokshop.seller.business.setting.errorpage.ExceptionPageActivity`
+- `com.tiktokshop.seller.business.setting.holidaymode.HolidayModeActivity`
+- `com.tiktokshop.seller.business.setting.language.LanguageActivity`
+- `com.tiktokshop.seller.business.setting.notification.NotificationActivity`
+- `com.tiktokshop.seller.business.setting.setting.SettingsActivity`
+- `com.tiktokshop.seller.business.setting.shop.ShopActivity`
+- `com.tiktokshop.seller.business.setting.timezone.TimeZoneActivity`
+- `com.tiktokshop.seller.business.setting.timezone.TimeZoneNoPermissonActivity`
+- `com.tiktokshop.seller.business.setting.upgrade.AppUpgradeDialogActivity`
+- `com.tiktokshop.seller.business.user.impl.business.exception.ExceptionActivity`
+- `com.tiktokshop.seller.business.user.impl.business.welcome.WelcomeActivity`
+- `com.tiktokshop.seller.SplashActivity` — exported
+- `com.tiktokshop.seller.view.NewVideoPlayerTemplateActivity`
+- `com.tiktokshop.seller.view.TemplateActivity`
+- `com.tiktokshop.seller.view.VideoPlayerTemplateActivity`
+- `com.tokopedia.loginkit.view.LoginLauncherActivity` — exported
+- `com.tts.oecverify.twiceverify.TwiceVerifyWebActivity`
+- `com.twitter.sdk.android.core.identity.OAuthActivity`
+- `com.vk.api.sdk.ui.VKCaptchaActivity`
+- `com.vk.api.sdk.ui.VKConfirmationActivity`
+- `com.vk.api.sdk.ui.VKWebViewAuthActivity`
+- `net.openid.appauth.AuthorizationManagementActivity`
+- `net.openid.appauth.RedirectUriReceiverActivity` — exported
+
+**activity-alias** (3)
+
+- `com.tiktokshop.seller.AppLauncher` — exported
+- `com.tiktokshop.seller.AppLauncher.Default` — exported
+- `com.tiktokshop.seller.AppLauncher.ID` — exported
+
+**service** (26)
+
+- `androidx.camera.core.impl.MetadataHolderService`
+- `androidx.room.MultiInstanceInvalidationService`
+- `com.bytedance.apm6.traffic.TrafficTransportService`
+- `com.bytedance.common.wschannel.client.WsClientService`
+- `com.bytedance.common.wschannel.server.WsChannelService`
+- `com.bytedance.ies.stark.framework.StarkService`
+- `com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService`
+- `com.fcm.service.FcmRegistrationJobIntentService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.fcm.service.SSGcmListenerService`
+- `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.auth.api.signin.RevocationBoundService` — exported, permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+- `com.google.android.gms.measurement.AppMeasurementJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.measurement.AppMeasurementService`
+- `com.google.firebase.components.ComponentDiscoveryService`
+- `com.google.firebase.messaging.FirebaseMessagingService`
+- `com.ss.android.message.log.LogService`
+- `com.ss.android.message.NotifyService` — exported
+- `com.ss.android.newmedia.redbadge.RedbadgeHandler`
+- `com.ss.android.newmedia.redbadge.RedBadgePushProcessService`
+- `com.ss.android.push.DefaultService`
+- `com.ss.android.socialbase.downloader.downloader.DownloadService`
+- `com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService` — process=:downloader
+- `com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService`
+- `com.ss.android.socialbase.downloader.impls.DownloadHandleService`
+- `com.ss.android.socialbase.downloader.notification.DownloadNotificationService`
+
+**receiver** (9)
+
+- `androidx.profileinstaller.ProfileInstallReceiver` — exported, permission=android.permission.DUMP
+- `com.bytedance.applog.collector.Collector`
+- `com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver`
+- `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver`
+- `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver`
+- `com.google.android.gms.measurement.AppMeasurementReceiver`
+- `com.google.firebase.iid.FirebaseInstanceIdReceiver` — exported, permission=com.google.android.c2dm.permission.SEND
+- `com.ss.android.push.DefaultReceiver`
+
+**provider** (13)
+
+- `androidx.core.content.FileProvider`
+- `androidx.startup.InitializationProvider`
+- `com.bytedance.android.sdk.ticketguard.TicketGuardProvider`
+- `com.bytedance.apm.battery.dao.MonitorContentProvider`
+- `com.bytedance.bdinstall.BDInstallProvider`
+- `com.bytedance.common.wschannel.WsChannelMultiProcessSharedProvider`
+- `com.bytedance.ies.powerpermissions.PermissionsProvider`
+- `com.bytedance.push.settings.storage.PushProvider`
+- `com.facebook.internal.FacebookInitProvider`
+- `com.google.firebase.provider.FirebaseInitProvider`
+- `com.ss.android.pushmanager.setting.PushMultiProcessSharedProvider`
+- `com.ss.android.token.AuthTokenMultiProcessSharedProvider`
+- `com.vk.api.sdk.internal.VKInitProvider`
+
+### config.arm64_v8a
+
+### config.armeabi_v7a
+
+### config.ldpi
+
+### config.mdpi
+
+### config.tvdpi
+
+### config.xhdpi
+
+### config.xxhdpi
+
+### config.xxxhdpi
+

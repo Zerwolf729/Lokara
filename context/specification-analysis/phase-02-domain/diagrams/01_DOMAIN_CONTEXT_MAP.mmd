@@ -1,0 +1,108 @@
+flowchart TB
+    subgraph Identity["Identity and Access"]
+        U[User]
+        UP[UserProfile]
+        RA[RoleAssignment]
+    end
+    subgraph StoreMgmt["Store Management"]
+        S[Store]
+        SM[StoreMember]
+        SV[StoreVerification]
+        SOS[StoreOperatingSchedule]
+    end
+    subgraph Catalog["Catalog"]
+        CAT[Category]
+        P[Product]
+        PV[ProductVariant]
+        PO[ProductOption]
+        PI[ProductImage]
+        PM[ProductModeration]
+    end
+    subgraph Inventory["Inventory"]
+        IB[InventoryBalance]
+        IR[InventoryReservation]
+        STM[StockMovement]
+    end
+    subgraph Commerce["Cart / Checkout / Order"]
+        CART[Cart]
+        CI[CartItem]
+        CS[CheckoutSession]
+        O[Order]
+        OI[OrderItem]
+        OSE[OrderStatusEvent]
+    end
+    subgraph Payment["Payment"]
+        PAY[Payment]
+        PAT[PaymentAttempt]
+        PE[PaymentEvent]
+        RF[Refund]
+    end
+    subgraph Fulfilment["Fulfillment"]
+        SO[ShippingOption]
+        SH[Shipment]
+        SHE[ShipmentEvent]
+    end
+    subgraph Returns["Returns"]
+        RR[ReturnRequest]
+        RI[ReturnItem]
+    end
+    subgraph Supporting["Supporting"]
+        AD[Address]
+        WL[Wishlist]
+        REV[Review]
+        DISC[Discount]
+        NOTIF[Notification]
+        DEV[DeviceRegistration]
+        MC[ModerationCase]
+        AUD[AdminAuditLog]
+    end
+
+    U --> UP
+    U --> RA
+    U --> S
+    S --> SM
+    S --> SV
+    S --> SOS
+    S --> P
+    CAT --> P
+    P --> PV
+    P --> PO
+    P --> PI
+    P --> PM
+    PV --> IB
+    PV --> IR
+    PV --> STM
+    U --> CART
+    CART --> CI
+    CI --> PV
+    CART --> CS
+    CS --> O
+    O --> OI
+    O --> OSE
+    OI --> PV
+    O --> PAY
+    PAY --> PAT
+    PAY --> PE
+    PAY --> RF
+    O --> SH
+    SH --> SHE
+    S --> SO
+    O --> RR
+    RR --> RI
+    RI --> OI
+    U --> AD
+    U --> WL
+    U --> REV
+    OI --> REV
+    S --> DISC
+    U --> NOTIF
+    U --> DEV
+    MC --> P
+    MC --> S
+    MC --> REV
+    AUD -.-> MC
+
+    classDef core fill:#245B78,color:#FFFFFF
+    classDef supporting fill:#DCEBF1,color:#1E2C33
+    class O,PAY,IB core
+    class AD,WL,REV,DISC,NOTIF,DEV,MC,AUD supporting

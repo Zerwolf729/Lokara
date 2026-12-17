@@ -1,0 +1,10 @@
+# Original XAPK integrity records — recorded 2026-12-15
+# Originals preserved unchanged under 00-reference-apks/**/original/
+
+reference_id | file | size_bytes | sha256
+SHP-BUYER | shopee-buyer/original/Shopee+Indonesia_3.87.12_APKPure.xapk | 116396275 | 3011f1bc2e95e029651f19ad4ca83c8dc02da7412480ce7ce746c48077a55141
+SHP-SELLER | shopee-seller/original/Shopee+Seller+Center_3.62.74_APKPure.xapk | 107024891 | 69b56541bc04478fc3fc41c272b596677c9d4300972997d8b6d12e4d45ebc625
+TKP-BUYER | tokopedia-buyer/original/Tokopedia_45.4.5_APKPure.xapk | 180524699 | 8e00b4d66a8b50c5c2d29e6a3562f9a0a6d424b0db677303e9cfc2dfac9d23fa
+TKP-SELLER | tokopedia-seller/original/TikTok+Shop+Seller+Center_11.3.1_APKPure.xapk | 154750128 | 0dc0bdd8c810c62506aca2655d18b7243edb34fc4bf400279f013a1099c3bfc4
+
+method: PowerShell Get-FileHash -Algorithm SHA256

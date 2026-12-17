@@ -1,0 +1,269 @@
+# URL and API path evidence — tokopedia-seller
+# Source: DEX string table (static), 647678 strings
+
+## Hosts (count = distinct string occurrences)
+   13  api.tiktokglobalshopv.com
+   13  mon.isnssdk.com
+   12  sf16-sg.tiktokcdn.com
+    9  www.tiktok.com
+    9  log.isnssdk.com
+    8  lf16-gecko-source.tiktokcdn.com
+    7  kotlin.jvm.PlatformType
+    7  i.isnssdk.com
+    6  android.intent.action.VIEW
+    6  p16-oec-common-va.ibyteimg.com
+    6  p19-oec-common-va.ibyteimg.com
+    5  android.app.ActivityThread
+    5  android.os.SystemProperties
+    5  android.permission.CAMERA
+    5  java.lang.String
+    4  android.intent.category.OPENABLE
+    4  android.os.FileUtils
+    4  android.view.ViewRootImpl
+    4  com.android.vending
+    4  api.eu.tiktokglobalshopv.com
+    4  api.tiktokglobalshopv.us
+    4  ro.build.version.emui
+    4  play.google.com
+    4  java.lang.Boolean
+    4  java.lang.Double
+    4  java.lang.Float
+    4  java.lang.Integer
+    4  java.lang.Long
+    4  android.intent.category.BROWSABLE
+    4  log.byteoversea.com
+    4  log.sgsnssdk.com
+    4  sandbox-qa.tiktok-row.net
+    3  android.permission.INTERNET
+    3  android.support.customtabs.action.CustomTabsService
+    3  com.google.android.gms
+    3  schemas.android.com
+    3  java.lang.Void
+    3  java.vm.version
+    3  android.intent.action.SENDTO
+    3  android.view.WindowManagerGlobal
+    3  api.row.tiktokglobalshopv.com
+    3  api.tokopediax.com
+    3  i.sgsnssdk.com
+    3  mon.byteoversea.com
+    3  mon16-normal-useast5.tiktokv.us
+    3  oec-api.tiktokv.com
+    3  java.lang.Object
+    3  java.util.List
+    3  java.util.Map
+    3  miui.os.Build
+    3  sf16-va.tiktokcdn.com
+    3  sun.misc.Unsafe
+    3  com.android.providers.media.documents
+    3  xmlpull.org
+    3  java.lang.Byte
+    3  java.lang.Character
+    3  java.lang.Short
+    3  java.util.ArrayList
+    3  rtlog.isnssdk.com
+    2  android.iawareperf.UniPerf
+
+## Sample API paths (first 200 alphabetical)
+/...
+/../
+/.well-known/oauth/openid/keys/
+//action/check_for_update
+//action/copy
+//action/send_hybrid_event
+//action/show_toast
+//add_email
+//add_email_or_phone
+//add_email_or_phone_for_tt
+//add_phone
+//app_upgrade
+//applink
+//change_email
+//change_password
+//change_phone
+//contact_us
+//edit_email
+//edit_phone
+//error
+//error_page
+//faq/home
+//faq/search
+//fast_onboarding_precheck_error_handle
+//gallery
+//home
+//home/refresh
+//im/chat
+//im/conversation/translation_setting
+//im/customer_detail
+//im/quick_reply_group
+//im/report_legacy
+//im/report_uk_osa
+//im/search
+//im/search_es
+//im/voucher/list
+//image_chooser
+//image_cropper
+//image_edit
+//login
+//main
+//message_center
+//message_list
+//missions
+//missions/detail
+//multi_shop/pannel
+//pin/dialog/set
+//pin/set
+//popup
+//pulse_bottom_sheet
+//pulse_popup
+//pulse_sheet
+//remote_debug_lynx
+//rewards
+//rewards/detail
+//sell_on_tt
+//sell_on_tt_subpage
+//sellerplus/toko_fast_onboard
+//sellerplus/toko_login
+//sellway_guide_sheet
+//setting
+//setting/about
+//setting/account_entrance
+//setting/account_info
+//setting/business_information
+//setting/chat_settings
+//setting/delivery
+//setting/holiday_mode
+//setting/language
+//setting/marketing_details_page
+//setting/marketing_page
+//setting/notification
+//setting/official_page
+//setting/payments
+//setting/shop_information
+//setting/timezone
+//setting/timezone_error
+//setting/warehouse/edit
+//setting/warehouse/list
+//setting/warehouse/po_box_tips_sheet
+//setting/warehouse/recommend
+//setting/warehouse/us_tips_sheet
+//setup_task_benefit_sheet
+//setup_task_help_sheet
+//shop_closure
+//shop_name_relationship_sheet
+//shop_region/change
+//shop_region/pannel
+//test/tts/singpass
+//text_sheet
+//ticket
+//toko_account_binding
+//toko_shop_integration
+//tts/singpass
+//two_sv_setting
+//verify_identify
+//video_center/auto_generate
+//video_center/auto_generate/video_list
+//video_center/auto_generate/video_preview
+//video_center/inspiration
+//video_center/inspiration/full_video
+//video_center/inspiration/hashtag/detail
+//video_center/template
+//video_feed
+//video_player
+//video_player_feed
+//welcome
+/10000000
+/140
+/500
+/activatecell
+/affected_cpus
+/alog
+/anr_config.txt
+/anr_profiler
+/anr_profiler.txt
+/apex/
+/apex/com.android.art/lib
+/apex/com.android.runtime/lib
+/api/app/feedback/3/common_feedback_list
+/api/app/fulfillment/logistic_detail/list
+/api/app/fulfillment/shipping_doc/generate
+/api/app/fulfillment/shipping/options
+/api/app/logistics/district/list
+/api/app/logistics/logistics_service/get_subscribable_service
+/api/app/multimedia/file/upload_token/get
+/api/app/multimedia/image/common_upload_token/get
+/api/app/multimedia/image/get
+/api/app/multimedia/image/upload_token/get
+/api/app/multimedia/upload_completion/notify
+/api/app/multimedia/video/upload_token/get
+/api/app/pay/settlement/amount/get
+/api/app/pay/settlement/auto/withdraw/config
+/api/app/pay/settlement/auto/withdraw/info/query
+/api/app/pay/settlement/balance/detail/query
+/api/app/pay/settlement/balance/get
+/api/app/pay/settlement/common/info/get
+/api/app/pay/settlement/detail/search
+/api/app/pay/settlement/identity/type/get
+/api/app/pay/settlement/identity/verify
+/api/app/pay/settlement/info/compliance/security/get
+/api/app/pay/settlement/settings
+/api/app/pay/settlement/terms/get
+/api/app/pay/settlement/withdraw
+/api/app/pay/settlement/withdraw/detail/query
+/api/app/pay/settlement/withdraw/fail/msg/query
+/api/app/pay/settlement/withdraw/info/get
+/api/app/pay/settlement/withdraw/rules/get
+/api/app/product/audit/product/get
+/api/app/product/category/bind_info/get
+/api/app/product/child_categories/list
+/api/app/product/local/product/create
+/api/app/product/local/product/edit
+/api/app/product/local/product/get
+/api/app/product/local/product/skus/list
+/api/app/product/parcel/check
+/api/app/product/product_creation/preload
+/api/app/product/product_creation/preload_all_categories
+/api/app/product/products/activate
+/api/app/product/products/deactivate
+/api/app/product/sku/price/stocks/update
+/api/app/product/tab/count/get
+/api/app/product/web/categories/search
+/api/app/product/web/local/products/list
+/api/app/reverse/orders/actions/delay_receiving
+/api/app/reverse/orders/actions/return_apply_accept
+/api/app/reverse/orders/actions/return_apply_reject
+/api/app/reverse/orders/actions/return_parcel_accept
+/api/app/reverse/orders/actions/return_parcel_reject
+/api/app/reverse/orders/get
+/api/app/reverse/orders/list
+/api/app/seller/account/update
+/api/app/seller/action/report
+/api/app/seller/am_info/get
+/api/app/seller/auth/tt_user_info/get
+/api/app/seller/banner/list
+/api/app/seller/benefit/center/get
+/api/app/seller/c2b/qrcode/check
+/api/app/seller/c2b/trial_period/skip
+/api/app/seller/campaign/competition_rank/get
+/api/app/seller/campaign/competition/join
+/api/app/seller/campaign/seller_competition_info/get
+/api/app/seller/cancel_apply/submit
+/api/app/seller/cancel_conds/verify
+/api/app/seller/cancel_criteria/get
+/api/app/seller/cb/incentives/overview/get
+/api/app/seller/cb/incentives/tasks/get
+/api/app/seller/cb/incentives/unclaimed/get
+/api/app/seller/cb/tasks/overview/get
+/api/app/seller/common/get
+/api/app/seller/creator/agg/get
+/api/app/seller/creator/agg/verify/invite
+/api/app/seller/creator/availability/verify
+/api/app/seller/creator/info/get
+/api/app/seller/creator/official_creator/bind
+/api/app/seller/creator/official_creator/get
+/api/app/seller/creator/official_creator/upgrade
+/api/app/seller/creator/qrcode/status/check
+/api/app/seller/creator/remain/get
+/api/app/seller/creator/tip/report
+
+Total distinct hosts: 2205
+Total API-like path strings: 1075

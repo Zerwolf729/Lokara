@@ -1,0 +1,4 @@
+shopee-buyer: splits=3 union_total=568 activity=315 activity-alias=165 service=41 receiver=37 provider=10 problems=0
+shopee-seller: splits=4 union_total=395 activity=314 activity-alias=0 service=43 receiver=29 provider=9 problems=0
+tokopedia-buyer: splits=33 union_total=593 activity=466 activity-alias=1 service=74 receiver=36 provider=16 problems=0
+tokopedia-seller: splits=9 union_total=192 activity=141 activity-alias=3 service=26 receiver=9 provider=13 problems=0

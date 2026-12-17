@@ -1,0 +1,3781 @@
+{
+  "ref": "tokopedia-seller",
+  "packageName": "com.tiktokshop.seller",
+  "splitCount": 9,
+  "perSplit": [
+    {
+      "split": "com.tiktokshop.seller",
+      "counts": {
+        "activity": 141,
+        "activity-alias": 3,
+        "service": 26,
+        "receiver": 9,
+        "provider": 13
+      },
+      "bytes": 44834
+    },
+    {
+      "split": "config.arm64_v8a",
+      "counts": {
+        "activity": 0,
+        "activity-alias": 0,
+        "service": 0,
+        "receiver": 0,
+        "provider": 0
+      },
+      "bytes": 365
+    },
+    {
+      "split": "config.armeabi_v7a",
+      "counts": {
+        "activity": 0,
+        "activity-alias": 0,
+        "service": 0,
+        "receiver": 0,
+        "provider": 0
+      },
+      "bytes": 367
+    },
+    {
+      "split": "config.ldpi",
+      "counts": {
+        "activity": 0,
+        "activity-alias": 0,
+        "service": 0,
+        "receiver": 0,
+        "provider": 0
+      },
+      "bytes": 364
+    },
+    {
+      "split": "config.mdpi",
+      "counts": {
+        "activity": 0,
+        "activity-alias": 0,
+        "service": 0,
+        "receiver": 0,
+        "provider": 0
+      },
+      "bytes": 364
+    },
+    {
+      "split": "config.tvdpi",
+      "counts": {
+        "activity": 0,
+        "activity-alias": 0,
+        "service": 0,
+        "receiver": 0,
+        "provider": 0
+      },
+      "bytes": 365
+    },
+    {
+      "split": "config.xhdpi",
+      "counts": {
+        "activity": 0,
+        "activity-alias": 0,
+        "service": 0,
+        "receiver": 0,
+        "provider": 0
+      },
+      "bytes": 365
+    },
+    {
+      "split": "config.xxhdpi",
+      "counts": {
+        "activity": 0,
+        "activity-alias": 0,
+        "service": 0,
+        "receiver": 0,
+        "provider": 0
+      },
+      "bytes": 366
+    },
+    {
+      "split": "config.xxxhdpi",
+      "counts": {
+        "activity": 0,
+        "activity-alias": 0,
+        "service": 0,
+        "receiver": 0,
+        "provider": 0
+      },
+      "bytes": 367
+    }
+  ],
+  "unionCounts": {
+    "activity": 141,
+    "activity-alias": 3,
+    "service": 26,
+    "receiver": 9,
+    "provider": 13
+  },
+  "duplicateCounts": {
+    "activity": 0,
+    "activity-alias": 0,
+    "service": 0,
+    "receiver": 0,
+    "provider": 0
+  },
+  "problems": [],
+  "fused": {
+    "activity": [
+      {
+        "name": "com.bytedance.bdinstall.migrate.MigrateDetectorActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.bdinstall.migrate.MigrateDetectorActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 289,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 255,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.hybrid.spark.page.SparkActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.hybrid.spark.page.SparkActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 217,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.i18n.magellan.business.gallery.impl.capture.CustomCaptureActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.i18n.magellan.business.gallery.impl.capture.CustomCaptureActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 212,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.i18n.magellan.business.gallery.impl.chooser.ImageChooserActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.i18n.magellan.business.gallery.impl.chooser.ImageChooserActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 206,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.i18n.magellan.business.gallery.impl.cropper.ImageCropperActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.i18n.magellan.business.gallery.impl.cropper.ImageCropperActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 210,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.i18n.magellan.business.gallery.impl.edit.ImageEditActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.i18n.magellan.business.gallery.impl.edit.ImageEditActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 211,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.i18n.magellan.business.gallery.impl.utils.permission.GoPermissionSettingsActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.i18n.magellan.business.gallery.impl.utils.permission.GoPermissionSettingsActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 207,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.i18n.magellan.business.gallery.impl.video.VideoPlayActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.i18n.magellan.business.gallery.impl.video.VideoPlayActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 209,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.i18n.magellan.business.gallery.impl.viewer.ImageViewerActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.i18n.magellan.business.gallery.impl.viewer.ImageViewerActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 208,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.i18n.magellan.infra.stability.protector.SafeModeActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.i18n.magellan.infra.stability.protector.SafeModeActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 230,
+            "exported": null,
+            "permission": null,
+            "process": ":safe_mode",
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.ies.powerpermissions.FakeActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.ies.powerpermissions.FakeActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 258,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.ies.xbridge.base.activity.GetPermissionActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.ies.xbridge.base.activity.GetPermissionActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 247,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.ies.xbridge.system.activity.GetPermissionActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.ies.xbridge.system.activity.GetPermissionActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 246,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.pipo.kyc.singpass.PipoMiddleActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.pipo.kyc.singpass.PipoMiddleActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 245,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.pumbaa.offline.base.dialog.PumbaaOfflineDialog",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.pumbaa.offline.base.dialog.PumbaaOfflineDialog",
+            "split": "com.tiktokshop.seller",
+            "line": 250,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.pumbaa.offline.base.PumbaaOfflineEntry",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.pumbaa.offline.base.PumbaaOfflineEntry",
+            "split": "com.tiktokshop.seller",
+            "line": 249,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.push.notification.PushActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.push.notification.PushActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 299,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.scene.ui.SceneContainerActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.scene.ui.SceneContainerActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 248,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.sdk.account.platform.tiktok.TiktokEntryActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.bytedance.sdk.account.platform.tiktok.TiktokEntryActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 222,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.facebook.CustomTabActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.facebook.CustomTabActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 276,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.facebook.CustomTabMainActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.facebook.CustomTabMainActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 275,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.facebook.FacebookActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.facebook.FacebookActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 274,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 318,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.gms.common.api.GoogleApiActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.google.android.gms.common.api.GoogleApiActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 344,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 405,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.journeyapps.barcodescanner.CaptureActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.journeyapps.barcodescanner.CaptureActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 395,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.kakao.sdk.auth.AuthCodeHandlerActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.kakao.sdk.auth.AuthCodeHandlerActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 252,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.kakao.sdk.auth.TalkAuthCodeActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.kakao.sdk.auth.TalkAuthCodeActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 251,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.linecorp.linesdk.auth.internal.LineAuthenticationActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.linecorp.linesdk.auth.internal.LineAuthenticationActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 396,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 397,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.orbu.debug.ui.App2AppMockActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.orbu.debug.ui.App2AppMockActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 242,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.orbu.debug.ui.EntryActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.orbu.debug.ui.EntryActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 238,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.orbu.debug.ui.IllegalDFIDDetailActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.orbu.debug.ui.IllegalDFIDDetailActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 243,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.orbu.debug.ui.MockActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.orbu.debug.ui.MockActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 237,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.orbu.debug.ui.NetworkMockActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.orbu.debug.ui.NetworkMockActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 240,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.orbu.debug.ui.RecordReplayActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.orbu.debug.ui.RecordReplayActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 236,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.orbu.debug.ui.SystemAPIMockActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.orbu.debug.ui.SystemAPIMockActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 239,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.orbu.debug.ui.TestCostActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.orbu.debug.ui.TestCostActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 241,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.deviceregister.AActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.ss.android.deviceregister.AActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 291,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.ShowDialogActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.ss.android.ShowDialogActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 253,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account_delete.delete.first.AccountDeleteFirstVerifyStep",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account_delete.delete.first.AccountDeleteFirstVerifyStep",
+            "split": "com.tiktokshop.seller",
+            "line": 170,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account_delete.delete.second.AccountDeleteSecondCheckCriteriaStep",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account_delete.delete.second.AccountDeleteSecondCheckCriteriaStep",
+            "split": "com.tiktokshop.seller",
+            "line": 171,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account_delete.delete.third.AccountDeleteFinishedActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account_delete.delete.third.AccountDeleteFinishedActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 173,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account_delete.delete.third.AccountDeleteThirdSignAgreementStep",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account_delete.delete.third.AccountDeleteThirdSignAgreementStep",
+            "split": "com.tiktokshop.seller",
+            "line": 172,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account_delete.notice.AccountDeleteNoticeFirstStepActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account_delete.notice.AccountDeleteNoticeFirstStepActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 174,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account_delete.notice.AccountDeleteNoticeSecondStepActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account_delete.notice.AccountDeleteNoticeSecondStepActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 175,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.AccountLoginRegisterActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.AccountLoginRegisterActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 104,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.identity.VerifyActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.identity.VerifyActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 110,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.info_input.email.EditEmailActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.info_input.email.EditEmailActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 111,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.info_input.phone.EditPhoneActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.info_input.phone.EditPhoneActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 109,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.password.activity.CreatePasswordActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.password.activity.CreatePasswordActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 105,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.password.activity.ResetAccountPasswordActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.password.activity.ResetAccountPasswordActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 106,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.password.activity.ResetPinPasswordActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.password.activity.ResetPinPasswordActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 107,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.seller_plus.fast_onboarding.TokoFastOnboardingActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.seller_plus.fast_onboarding.TokoFastOnboardingActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 115,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.seller_plus.login.TokoBindingLoginRegisterActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.seller_plus.login.TokoBindingLoginRegisterActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 114,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.seller_plus.toko_binding.TokoBindingActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.seller_plus.toko_binding.TokoBindingActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 116,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.twosv.setting.totp.SetTotpActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.twosv.setting.totp.SetTotpActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 113,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.twosv.setting.TwoSVSettingActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.twosv.setting.TwoSVSettingActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 112,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.business.twosv.verify.TwoSVActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.business.twosv.verify.TwoSVActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 108,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.account.impl.v2.add_info.AddEmailOrPhoneForThirdPartyBindingActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.account.impl.v2.add_info.AddEmailOrPhoneForThirdPartyBindingActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 117,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.auto_generate.view.activities.AutoGeneratePreviewActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.auto_generate.view.activities.AutoGeneratePreviewActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 195,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.auto_generate.view.activities.AutoGenerateVideoPreviewActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.auto_generate.view.activities.AutoGenerateVideoPreviewActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 196,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.conversation_detail.ConversationDetailActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.conversation_detail.ConversationDetailActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 186,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.conversation_detail.customer.CustomerDetailActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.conversation_detail.customer.CustomerDetailActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 182,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.conversation_detail.report.SelectableMessageActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.conversation_detail.report.SelectableMessageActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 187,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.conversation_detail.translation.setting.ConversationTranslationSettingActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.conversation_detail.translation.setting.ConversationTranslationSettingActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 184,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.search_net.ConversationSearchListActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.search_net.ConversationSearchListActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 190,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.search_net.ConversationSearchNetActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.search_net.ConversationSearchNetActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 189,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.search.ConversationSearchActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.search.ConversationSearchActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 188,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.setting.ChatGreetingActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.setting.ChatGreetingActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 178,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 179,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyEditActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyEditActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 181,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyListActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyListActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 180,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.setting.ChatSettingActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.setting.ChatSettingActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 183,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.setting.PersonalInformationActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.setting.PersonalInformationActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 185,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 191,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.common_jsb.impl.gallery.SysCameraActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.common_jsb.impl.gallery.SysCameraActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 213,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.common_jsb.impl.pipo.jumio.PipoVerifyMiddleActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.common_jsb.impl.pipo.jumio.PipoVerifyMiddleActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 218,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.common_jsb.impl.pipo.singpass.SingpassVerifyMiddleActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.common_jsb.impl.pipo.singpass.SingpassVerifyMiddleActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 219,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.details.HashtagDetailActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.details.HashtagDetailActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 204,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.details.SongDetailActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.details.SongDetailActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 205,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.entry.ShopVideoEntryActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.entry.ShopVideoEntryActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 198,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.feed.VideoFeedActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.feed.VideoFeedActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 199,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.feedback.email_ticket.EmailTicketActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.feedback.email_ticket.EmailTicketActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 194,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.feedback.list.FAQListActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.feedback.list.FAQListActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 192,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.feedback.search.FAQSearchActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.feedback.search.FAQSearchActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 193,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.entrance_page.AccountEntranceActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.entrance_page.AccountEntranceActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 160,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.LinkedAccountActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.LinkedAccountActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 165,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.LinkedNewAccountResultActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.LinkedNewAccountResultActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 167,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.MarketingAccountDetailActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.MarketingAccountDetailActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 166,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_new_c2b_page.NewOfficialAccountActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_new_c2b_page.NewOfficialAccountActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 168,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page_v3.OfficialAccountPageV3Activity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page_v3.OfficialAccountPageV3Activity",
+            "split": "com.tiktokshop.seller",
+            "line": 169,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialAccountActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialAccountActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 161,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialRenameActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialRenameActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 164,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialUpdateActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialUpdateActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 163,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialVerifyActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialVerifyActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 162,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.main.MainActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.main.MainActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 85,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.message.view.MessageActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.message.view.MessageActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 232,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.message.view.MessageCategoryActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.message.view.MessageCategoryActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 231,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.missions.MissionsActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.missions.MissionsActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 119,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.onelink.EmptyActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.onelink.EmptyActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 197,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.ordertask.SellOnTikTokActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.ordertask.SellOnTikTokActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 120,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.ordertask.SellOnTikTokEntranceActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.ordertask.SellOnTikTokEntranceActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 121,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.player.VideoPlayerFeedActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.player.VideoPlayerFeedActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 200,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.push.PushActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.push.PushActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 233,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.reward.RewardActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.reward.RewardActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 118,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.scancode.impl.activity.ScanCodeActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.scancode.impl.activity.ScanCodeActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 234,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.scancode.impl.activity.ScanCodeTriggerActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.scancode.impl.activity.ScanCodeTriggerActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 235,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.sellerinfo.accountinfo.AccountInfoActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.sellerinfo.accountinfo.AccountInfoActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 98,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.sellerinfo.address.AddressActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.sellerinfo.address.AddressActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 99,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.sellerinfo.address.edit.NewAddressActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.sellerinfo.address.edit.NewAddressActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 100,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.sellerinfo.address.recommend.AddressRecommendActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.sellerinfo.address.recommend.AddressRecommendActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 102,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.sellerinfo.business_info.BusinessInfoActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.sellerinfo.business_info.BusinessInfoActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 101,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.sellerinfo.business_info.ConfirmAddressActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.sellerinfo.business_info.ConfirmAddressActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 103,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.about.AboutInformationActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.about.AboutInformationActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 93,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.delivery.DeliveryActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.delivery.DeliveryActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 88,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.delivery.provider.DeliveryProviderActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.delivery.provider.DeliveryProviderActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 89,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.errorpage.ExceptionPageActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.errorpage.ExceptionPageActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 94,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.holidaymode.HolidayModeActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.holidaymode.HolidayModeActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 97,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.language.LanguageActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.language.LanguageActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 90,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.notification.NotificationActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.notification.NotificationActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 87,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.setting.SettingsActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.setting.SettingsActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 86,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.shop.ShopActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.shop.ShopActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 91,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.timezone.TimeZoneActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.timezone.TimeZoneActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 95,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.timezone.TimeZoneNoPermissonActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.timezone.TimeZoneNoPermissonActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 96,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.setting.upgrade.AppUpgradeDialogActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.setting.upgrade.AppUpgradeDialogActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 92,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.user.impl.business.exception.ExceptionActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.user.impl.business.exception.ExceptionActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 177,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.business.user.impl.business.welcome.WelcomeActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.business.user.impl.business.welcome.WelcomeActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 176,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.SplashActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.SplashActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 122,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.view.NewVideoPlayerTemplateActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.view.NewVideoPlayerTemplateActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 203,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.view.TemplateActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.view.TemplateActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 201,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.view.VideoPlayerTemplateActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tiktokshop.seller.view.VideoPlayerTemplateActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 202,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tokopedia.loginkit.view.LoginLauncherActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tokopedia.loginkit.view.LoginLauncherActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 244,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tts.oecverify.twiceverify.TwiceVerifyWebActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.tts.oecverify.twiceverify.TwiceVerifyWebActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 256,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.twitter.sdk.android.core.identity.OAuthActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.twitter.sdk.android.core.identity.OAuthActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 389,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.vk.api.sdk.ui.VKCaptchaActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.vk.api.sdk.ui.VKCaptchaActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 366,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.vk.api.sdk.ui.VKConfirmationActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.vk.api.sdk.ui.VKConfirmationActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 367,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.vk.api.sdk.ui.VKWebViewAuthActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "com.vk.api.sdk.ui.VKWebViewAuthActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 365,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "net.openid.appauth.AuthorizationManagementActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "net.openid.appauth.AuthorizationManagementActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 265,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "net.openid.appauth.RedirectUriReceiverActivity",
+        "kind": "activity",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity",
+            "name": "net.openid.appauth.RedirectUriReceiverActivity",
+            "split": "com.tiktokshop.seller",
+            "line": 266,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      }
+    ],
+    "activity-alias": [
+      {
+        "name": "com.tiktokshop.seller.AppLauncher",
+        "kind": "activity-alias",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity-alias",
+            "name": "com.tiktokshop.seller.AppLauncher",
+            "split": "com.tiktokshop.seller",
+            "line": 142,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.AppLauncher.Default",
+        "kind": "activity-alias",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity-alias",
+            "name": "com.tiktokshop.seller.AppLauncher.Default",
+            "split": "com.tiktokshop.seller",
+            "line": 154,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.tiktokshop.seller.AppLauncher.ID",
+        "kind": "activity-alias",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "activity-alias",
+            "name": "com.tiktokshop.seller.AppLauncher.ID",
+            "split": "com.tiktokshop.seller",
+            "line": 148,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      }
+    ],
+    "service": [
+      {
+        "name": "androidx.camera.core.impl.MetadataHolderService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "androidx.camera.core.impl.MetadataHolderService",
+            "split": "com.tiktokshop.seller",
+            "line": 260,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "androidx.room.MultiInstanceInvalidationService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "androidx.room.MultiInstanceInvalidationService",
+            "split": "com.tiktokshop.seller",
+            "line": 383,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.apm6.traffic.TrafficTransportService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.bytedance.apm6.traffic.TrafficTransportService",
+            "split": "com.tiktokshop.seller",
+            "line": 263,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.common.wschannel.client.WsClientService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.bytedance.common.wschannel.client.WsClientService",
+            "split": "com.tiktokshop.seller",
+            "line": 314,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.common.wschannel.server.WsChannelService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.bytedance.common.wschannel.server.WsChannelService",
+            "split": "com.tiktokshop.seller",
+            "line": 313,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.ies.stark.framework.StarkService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.bytedance.ies.stark.framework.StarkService",
+            "split": "com.tiktokshop.seller",
+            "line": 221,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService",
+            "split": "com.tiktokshop.seller",
+            "line": 220,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.fcm.service.FcmRegistrationJobIntentService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.fcm.service.FcmRegistrationJobIntentService",
+            "split": "com.tiktokshop.seller",
+            "line": 325,
+            "exported": "false",
+            "permission": "android.permission.BIND_JOB_SERVICE",
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.fcm.service.SSGcmListenerService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.fcm.service.SSGcmListenerService",
+            "split": "com.tiktokshop.seller",
+            "line": 320,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+            "split": "com.tiktokshop.seller",
+            "line": 384,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+            "split": "com.tiktokshop.seller",
+            "line": 387,
+            "exported": "false",
+            "permission": "android.permission.BIND_JOB_SERVICE",
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+            "split": "com.tiktokshop.seller",
+            "line": 319,
+            "exported": "true",
+            "permission": "com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION",
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.gms.measurement.AppMeasurementJobService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.google.android.gms.measurement.AppMeasurementJobService",
+            "split": "com.tiktokshop.seller",
+            "line": 348,
+            "exported": "false",
+            "permission": "android.permission.BIND_JOB_SERVICE",
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.gms.measurement.AppMeasurementService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.google.android.gms.measurement.AppMeasurementService",
+            "split": "com.tiktokshop.seller",
+            "line": 347,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.firebase.components.ComponentDiscoveryService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.google.firebase.components.ComponentDiscoveryService",
+            "split": "com.tiktokshop.seller",
+            "line": 336,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.firebase.messaging.FirebaseMessagingService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.google.firebase.messaging.FirebaseMessagingService",
+            "split": "com.tiktokshop.seller",
+            "line": 331,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.message.log.LogService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.message.log.LogService",
+            "split": "com.tiktokshop.seller",
+            "line": 298,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.message.NotifyService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.message.NotifyService",
+            "split": "com.tiktokshop.seller",
+            "line": 293,
+            "exported": "true",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.newmedia.redbadge.RedbadgeHandler",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.newmedia.redbadge.RedbadgeHandler",
+            "split": "com.tiktokshop.seller",
+            "line": 307,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.newmedia.redbadge.RedBadgePushProcessService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.newmedia.redbadge.RedBadgePushProcessService",
+            "split": "com.tiktokshop.seller",
+            "line": 312,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.push.DefaultService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.push.DefaultService",
+            "split": "com.tiktokshop.seller",
+            "line": 306,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.socialbase.downloader.downloader.DownloadService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.socialbase.downloader.downloader.DownloadService",
+            "split": "com.tiktokshop.seller",
+            "line": 79,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService",
+            "split": "com.tiktokshop.seller",
+            "line": 80,
+            "exported": "false",
+            "permission": null,
+            "process": ":downloader",
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService",
+            "split": "com.tiktokshop.seller",
+            "line": 392,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.socialbase.downloader.impls.DownloadHandleService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.socialbase.downloader.impls.DownloadHandleService",
+            "split": "com.tiktokshop.seller",
+            "line": 391,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.socialbase.downloader.notification.DownloadNotificationService",
+        "kind": "service",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "service",
+            "name": "com.ss.android.socialbase.downloader.notification.DownloadNotificationService",
+            "split": "com.tiktokshop.seller",
+            "line": 390,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      }
+    ],
+    "receiver": [
+      {
+        "name": "androidx.profileinstaller.ProfileInstallReceiver",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "androidx.profileinstaller.ProfileInstallReceiver",
+            "split": "com.tiktokshop.seller",
+            "line": 369,
+            "exported": "true",
+            "permission": "android.permission.DUMP",
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.applog.collector.Collector",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "com.bytedance.applog.collector.Collector",
+            "split": "com.tiktokshop.seller",
+            "line": 292,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver",
+            "split": "com.tiktokshop.seller",
+            "line": 264,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+            "split": "com.tiktokshop.seller",
+            "line": 357,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+            "split": "com.tiktokshop.seller",
+            "line": 352,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+            "split": "com.tiktokshop.seller",
+            "line": 388,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.android.gms.measurement.AppMeasurementReceiver",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "com.google.android.gms.measurement.AppMeasurementReceiver",
+            "split": "com.tiktokshop.seller",
+            "line": 346,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+            "split": "com.tiktokshop.seller",
+            "line": 326,
+            "exported": "true",
+            "permission": "com.google.android.c2dm.permission.SEND",
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.push.DefaultReceiver",
+        "kind": "receiver",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "receiver",
+            "name": "com.ss.android.push.DefaultReceiver",
+            "split": "com.tiktokshop.seller",
+            "line": 305,
+            "exported": null,
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      }
+    ],
+    "provider": [
+      {
+        "name": "androidx.core.content.FileProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "androidx.core.content.FileProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 214,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "androidx.startup.InitializationProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "androidx.startup.InitializationProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 284,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.android.sdk.ticketguard.TicketGuardProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.bytedance.android.sdk.ticketguard.TicketGuardProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 394,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.apm.battery.dao.MonitorContentProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.bytedance.apm.battery.dao.MonitorContentProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 254,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.bdinstall.BDInstallProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.bytedance.bdinstall.BDInstallProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 290,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.common.wschannel.WsChannelMultiProcessSharedProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.bytedance.common.wschannel.WsChannelMultiProcessSharedProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 315,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.ies.powerpermissions.PermissionsProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.bytedance.ies.powerpermissions.PermissionsProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 257,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.bytedance.push.settings.storage.PushProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.bytedance.push.settings.storage.PushProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 317,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.facebook.internal.FacebookInitProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.facebook.internal.FacebookInitProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 351,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.google.firebase.provider.FirebaseInitProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.google.firebase.provider.FirebaseInitProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 349,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.pushmanager.setting.PushMultiProcessSharedProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.ss.android.pushmanager.setting.PushMultiProcessSharedProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 316,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.ss.android.token.AuthTokenMultiProcessSharedProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.ss.android.token.AuthTokenMultiProcessSharedProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 393,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      },
+      {
+        "name": "com.vk.api.sdk.internal.VKInitProvider",
+        "kind": "provider",
+        "declaredIn": [
+          "com.tiktokshop.seller"
+        ],
+        "records": [
+          {
+            "kind": "provider",
+            "name": "com.vk.api.sdk.internal.VKInitProvider",
+            "split": "com.tiktokshop.seller",
+            "line": 368,
+            "exported": "false",
+            "permission": null,
+            "process": null,
+            "directApplicationChild": true
+          }
+        ]
+      }
+    ]
+  }
+}

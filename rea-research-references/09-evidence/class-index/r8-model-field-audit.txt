@@ -1,0 +1,333 @@
+# R8 / model field audit — Tokopedia Seller
+
+Generated: 2026-12-16T14:01:21.760Z
+Generator: 09-evidence/tools/audit-r8-model-fields.mjs
+
+Purpose: test the ISS-005 claim that R8 obfuscation prevents semantic field
+recovery, against the decoded smali rather than assuming it.
+
+## Summary
+
+| Target class | Found | Fields | Short (1-3 char) | Readable (4+ char) | String constants |
+|---|---|---:|---:|---:|---:|
+| product/data/SKU.smali | yes | 8 | 7 | 1 | 14 |
+| product/data/Product.smali | yes | 35 | 34 | 1 | 54 |
+| product/data/Price.smali | yes | 9 | 8 | 1 | 15 |
+| trade/data/OrderDetailResponse.smali | yes | 4 | 3 | 1 | 5 |
+| fulfillment/data/Package.smali | yes | 18 | 17 | 1 | 25 |
+| fulfillment/data/LogisticDetail.smali | yes | 2 | 1 | 1 | 3 |
+| reverse/data/ReverseSubmitDetail.smali | yes | 16 | 15 | 1 | 19 |
+
+## Field detail
+
+### product/data/SKU.smali
+
+Source: `00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/SKU.smali` (29396 bytes)
+
+| Field | Type | Readable? |
+|---|---|---|
+| `CREATOR` | `Landroid/os/Parcelable$Creator;` | yes |
+| `a` | `Ljava/lang/String;` | no |
+| `b` | `Ljava/lang/String;` | no |
+| `c` | `Lproduct/data/Price;` | no |
+| `d` | `Ljava/util/List;` | no |
+| `e` | `Ljava/util/List;` | no |
+| `f` | `Ljava/util/List;` | no |
+| `g` | `Ljava/lang/Long;` | no |
+
+String constants in class (deserializer keys):
+
+```text
+id
+sellerSku
+regionPrices
+quantities
+properties
+
+SKU(id=
+, sellerSku=
+, basePrice=
+, regionPrices=
+, quantities=
+, properties=
+, createTime=
+out
+```
+
+### product/data/Product.smali
+
+Source: `00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/Product.smali` (111660 bytes)
+
+| Field | Type | Readable? |
+|---|---|---|
+| `CREATOR` | `Landroid/os/Parcelable$Creator;` | yes |
+| `A` | `Ljava/util/List;` | no |
+| `B` | `Lcommon/Image;` | no |
+| `C` | `Lk62/h;` | no |
+| `D` | `Ljava/lang/Boolean;` | no |
+| `E` | `Ljava/util/List;` | no |
+| `F` | `Lproduct/data/ProductSuspendReason;` | no |
+| `G` | `Lproduct/data/ProductShowcase;` | no |
+| `H` | `Lcommon/Warehouse;` | no |
+| `a` | `Ljava/lang/String;` | no |
+| `b` | `Ljava/util/List;` | no |
+| `c` | `Ljava/lang/String;` | no |
+| `d` | `Ljava/util/List;` | no |
+| `e` | `Lproduct/data/Brand;` | no |
+| `f` | `Ljava/lang/String;` | no |
+| `g` | `Ljava/util/List;` | no |
+| `h` | `Ljava/util/List;` | no |
+| `i` | `Ljava/util/List;` | no |
+| `j` | `Lcommon/Video;` | no |
+| `k` | `Ljava/lang/String;` | no |
+| `l` | `Lproduct/data/WarrantyPeriod;` | no |
+| `m` | `Ljava/lang/String;` | no |
+| `n` | `Ljava/lang/String;` | no |
+| `o` | `Ljava/lang/Integer;` | no |
+| `p` | `Ljava/lang/Integer;` | no |
+| `q` | `Ljava/lang/Integer;` | no |
+| `r` | `Ljava/lang/String;` | no |
+| `s` | `Ljava/util/List;` | no |
+| `t` | `Ljava/util/List;` | no |
+| `u` | `Ljava/util/List;` | no |
+| `v` | `Lk62/g;` | no |
+| `w` | `Lk62/a;` | no |
+| `x` | `Ljava/util/List;` | no |
+| `y` | `Ljava/util/List;` | no |
+| `z` | `Ljava/lang/Integer;` | no |
+
+String constants in class (deserializer keys):
+
+```text
+productId
+saleRegions
+productName
+categories
+brand
+model
+images
+qualificationCodeImages
+certificateImages
+description
+warrantyPeriod
+packageWeight
+keyProperties
+saleProperties
+skus
+salePriceRanges
+promotionInfos
+qualificationInfo
+productProperties
+Product(productId=
+, saleRegions=
+, productName=
+, categories=
+, brand=
+, model=
+, images=
+, qualificationCodeImages=
+, certificateImages=
+, video=
+, description=
+, warrantyPeriod=
+, warrantyPolicy=
+, packageWeight=
+, packageWidth=
+, packageHeight=
+, packageLength=
+, packingList=
+, keyProperties=
+, saleProperties=
+, skus=
+, productStatus=
+, auditStatus=
+, salePriceRanges=
+, promotionInfos=
+, showcaseBindCount=
+, qualificationInfo=
+, sizeChartImage=
+, saleType=
+, isCodOpen=
+, productProperties=
+, suspendReason=
+, productShowcase=
+, warehouse=
+out
+```
+
+### product/data/Price.smali
+
+Source: `00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/Price.smali` (26899 bytes)
+
+| Field | Type | Readable? |
+|---|---|---|
+| `CREATOR` | `Landroid/os/Parcelable$Creator;` | yes |
+| `a` | `Ljava/lang/String;` | no |
+| `b` | `Ljava/lang/String;` | no |
+| `c` | `Ljava/lang/String;` | no |
+| `d` | `Ljava/lang/String;` | no |
+| `e` | `Ljava/lang/String;` | no |
+| `f` | `Ljava/lang/String;` | no |
+| `g` | `Ljava/lang/String;` | no |
+| `h` | `Ljava/lang/String;` | no |
+
+String constants in class (deserializer keys):
+
+```text
+region
+currency
+listPrice
+listPriceDisplay
+salePrice
+salePriceDisplay
+
+Price(region=
+, currency=
+, listPrice=
+, listPriceDisplay=
+, salePrice=
+, salePriceDisplay=
+, localizedDutiablePrice=
+, localizedDutiablePriceDisplay=
+```
+
+### trade/data/OrderDetailResponse.smali
+
+Source: `00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/trade/data/OrderDetailResponse.smali` (13012 bytes)
+
+| Field | Type | Readable? |
+|---|---|---|
+| `CREATOR` | `Landroid/os/Parcelable$Creator;` | yes |
+| `a` | `I` | no |
+| `b` | `Ljava/lang/String;` | no |
+| `c` | `Ltrade/data/PackedOrder;` | no |
+
+String constants in class (deserializer keys):
+
+```text
+message
+OrderDetailResponse(code=
+, message=
+, data=
+out
+```
+
+### fulfillment/data/Package.smali
+
+Source: `00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes6/fulfillment/data/Package.smali` (57569 bytes)
+
+| Field | Type | Readable? |
+|---|---|---|
+| `CREATOR` | `Landroid/os/Parcelable$Creator;` | yes |
+| `a` | `Ljava/lang/String;` | no |
+| `b` | `Ljava/util/List;` | no |
+| `c` | `Ljava/lang/String;` | no |
+| `d` | `Ljava/lang/String;` | no |
+| `e` | `Ljava/lang/String;` | no |
+| `f` | `Lfulfillment/data/LogisticSupplier;` | no |
+| `g` | `Lfulfillment/data/LogisticDetail;` | no |
+| `h` | `Ljava/util/List;` | no |
+| `i` | `I` | no |
+| `j` | `Ljava/lang/String;` | no |
+| `k` | `Ljava/lang/String;` | no |
+| `l` | `Lfulfillment/data/PackageUpdateInfo;` | no |
+| `m` | `Lfulfillment/data/LatestAging;` | no |
+| `n` | `Lfulfillment/data/CollectMethodInfo;` | no |
+| `o` | `Ljava/lang/String;` | no |
+| `p` | `Ljava/util/List;` | no |
+| `q` | `Ljava/lang/String;` | no |
+
+String constants in class (deserializer keys):
+
+```text
+mainOrderId
+orderLineIds
+packageId
+trackingNo
+itemList
+mainOrderIds
+
+Package(mainOrderId=
+, orderLineIds=
+, packageId=
+, trackingNo=
+, invoiceNo=
+, logisticSupplier=
+, logisticDetail=
+, itemList=
+, orderLineAmount=
+, deliveryOption=
+, failReason=
+, updateInfo=
+, latestAging=
+, collectMethod=
+, fulfillUnitId=
+, mainOrderIds=
+, predictDeliveryTimeText=
+out
+```
+
+### fulfillment/data/LogisticDetail.smali
+
+Source: `00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes6/fulfillment/data/LogisticDetail.smali` (10130 bytes)
+
+| Field | Type | Readable? |
+|---|---|---|
+| `CREATOR` | `Landroid/os/Parcelable$Creator;` | yes |
+| `a` | `Ljava/util/List;` | no |
+
+String constants in class (deserializer keys):
+
+```text
+trackList
+LogisticDetail(trackList=
+out
+```
+
+### reverse/data/ReverseSubmitDetail.smali
+
+Source: `00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/reverse/data/ReverseSubmitDetail.smali` (55039 bytes)
+
+| Field | Type | Readable? |
+|---|---|---|
+| `CREATOR` | `Landroid/os/Parcelable$Creator;` | yes |
+| `a` | `Ljava/util/List;` | no |
+| `b` | `Lcommon/BillSummary;` | no |
+| `c` | `Lcommon/InfoForm;` | no |
+| `d` | `Ljava/lang/String;` | no |
+| `e` | `Ljava/lang/String;` | no |
+| `f` | `Ljava/util/List;` | no |
+| `g` | `Lcommon/Seller;` | no |
+| `h` | `Lreverse/data/ReverseOrderMetaInfo;` | no |
+| `i` | `Ljava/lang/Integer;` | no |
+| `j` | `Ljava/lang/String;` | no |
+| `k` | `Ljava/util/List;` | no |
+| `l` | `Ljava/lang/String;` | no |
+| `m` | `Ljava/lang/Integer;` | no |
+| `n` | `Ljava/lang/Boolean;` | no |
+| `o` | `Ljava/lang/Boolean;` | no |
+
+String constants in class (deserializer keys):
+
+```text
+skus
+cancelReasonList
+imageList
+ReverseSubmitDetail(skus=
+, price=
+, infoForm=
+, priceDescription=
+, phoneNumber=
+, cancelReasonList=
+, seller=
+, metaInfo=
+, quantity=
+, cancelReason=
+, imageList=
+, userNote=
+, reverseType=
+, quantityEditable=
+, imageEditable=
+out
+```
+

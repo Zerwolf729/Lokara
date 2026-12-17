@@ -1,0 +1,247 @@
+# Manifest comparison — four reference APKs
+# Generated: 2026-12-16T02:44:40.290Z
+# Source: 09-evidence/class-index/manifest-components-*.txt
+# Note: base APK manifests only; split APKs add their own components.
+
+## Component counts
+
+### shopee-buyer
+activity_total=315
+activity-alias_total=165
+service_total=41
+receiver_total=37
+provider_total=10
+activity_exported=16
+activity-alias_exported=5
+service_exported=5
+receiver_exported=12
+provider_exported=2
+activity_including_alias=480
+intent_filter_blocks=50
+
+### shopee-seller
+activity_total=314
+activity-alias_total=0
+service_total=43
+receiver_total=29
+provider_total=9
+activity_exported=12
+activity-alias_exported=0
+service_exported=6
+receiver_exported=9
+provider_exported=1
+activity_including_alias=314
+intent_filter_blocks=42
+
+### tokopedia-buyer
+activity_total=464
+activity-alias_total=1
+service_total=74
+receiver_total=36
+provider_total=16
+activity_exported=28
+activity-alias_exported=1
+service_exported=11
+receiver_exported=11
+provider_exported=7
+activity_including_alias=465
+intent_filter_blocks=91
+
+### tokopedia-seller
+activity_total=141
+activity-alias_total=3
+service_total=26
+receiver_total=9
+provider_total=13
+activity_exported=8
+activity-alias_exported=3
+service_exported=2
+receiver_exported=2
+provider_exported=0
+activity_including_alias=144
+intent_filter_blocks=23
+
+## Application classes
+
+### shopee-buyer
+application.name=com.shopee.app.application.ShopeeApplication_
+application.theme=@style/ShopeeTheme
+application.networkSecurityConfig=@xml/network_security_config
+application.allowBackup=false
+application.largeHeap=true
+application.extractNativeLibs=true
+
+### shopee-seller
+application.name=com.shopee.app.application.ShopeeApplication_
+application.theme=@style/ShopeeTheme
+application.networkSecurityConfig=@xml/network_security_config
+application.allowBackup=false
+application.largeHeap=true
+application.extractNativeLibs=true
+
+### tokopedia-buyer
+application.name=com.ss.android.ugc.aweme.app.host.AwemeHostApplication
+application.theme=@style/mw
+application.networkSecurityConfig=@xml/p
+application.allowBackup=true
+application.largeHeap=true
+application.extractNativeLibs=true
+
+### tokopedia-seller
+application.name=com.bytedance.i18n.magellan.infra.scaffold.BaseApplication
+application.theme=@style/MuxTheme.App.Light
+application.networkSecurityConfig=@xml/network_security_config_release
+application.allowBackup=false
+application.extractNativeLibs=true
+
+## Launcher activities
+
+### shopee-buyer
+LAUNCHER com.shopee.app.biz.home.ui.home.HomeActivity
+
+### shopee-seller
+LAUNCHER com.shopee.app.ui.home.HomeActivity_
+
+### tokopedia-buyer
+LAUNCHER com.ss.android.ugc.aweme.splash.SplashActivity
+
+### tokopedia-seller
+LAUNCHER com.tiktokshop.seller.AppLauncher
+
+## Deep link schemes and hosts
+
+### shopee-buyer
+schemes: @string/deep_link_schema, fbconnect, http, https, lineauth, shopeeauth, shopeebeeai, shopeemigooai, shopeesdk, tagmanager.c.com.shopee.id
+hosts: app.u.shopeepay.co.id, authenticate, cct.com.shopee.id, id.shp.ee, lite.shopee.co.id, s.shopee.co.id, shopee.co.id, shopeepay.co.id, spf.shopee.co.id, sv.shopee.co.id, u.shopee.co.id, www.shopee.co.id
+path_prefixes: /u/, /universal-link/
+
+### shopee-seller
+schemes: @string/deep_link_schema, @string/shopee_deeplink_scheme_for_third_party, fbconnect, http, https, tagmanager.c.com.shopee.shopeeseller
+hosts: banhang.shopee.vn, cct.com.shopee.shopeeseller, seller-risk.scrediario.com.br, seller.shopee.co.id, seller.shopee.co.th, seller.shopee.com.br, seller.shopee.com.my, seller.shopee.ph, seller.shopee.sg, seller.shopee.tw, seller.shopee.vn
+path_prefixes: /dlink/, /open-finance-web/transfer, /uls/, /universal-link/
+
+### tokopedia-buyer
+schemes: @string/l0w, com.googleusercontent.apps.34505824783-9dlepiek18aj1rjbt0phphmprga1avc7, com.googleusercontent.apps.417228529645-jdo9meeg0hj7ouonvqnd27euu73dekom, com.googleusercontent.apps.417228529645-qrk0ggdk3g2ns00ibp2qet3jvqdinr9k, com.tokopedia.tkpd.braintree, com.tokopedia.tkpd.braintree.deeplinkhandler, fbconnect, https, kakao462f5e1bc6e5e64e36f3a2b30908e2a9-com.tokopedia.tokopro, musicsdk, package, snssdk0, snssdk573733, snssdk921108, tokopedia
+hosts: @string/khz, @string/kid, @string/kj2, @string/kjb, @string/kjt, cct.com.tokopedia.tkpd, com.tokopedia.tkpd, oauth, pipopay, tk.tokopedia.com, tokopedia.onelink.me, www.tokopedia.com
+
+### tokopedia-seller
+schemes: @string/ss_scheme_snssdk, fbconnect, https, lineauth, neveruse, ttseller, ttselleroauth
+hosts: *, cct.com.tiktokshop.seller, response, tiktokseller.onelink.me
+
+## Exported activities (all references)
+
+### shopee-buyer (16)
+ACTIVITY com.shopee.app.biz.home.ui.home.HomeActivity
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.google.GooglePaymentProxyActivity
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.ProxyActivity
+ACTIVITY com.shopee.app.biz.deeplink.impl.proxy.WebAuthnProxyActivity
+ACTIVITY com.shopee.app.biz.sra.impl.imagesearch.RnImageSearchProxyActivity
+ACTIVITY com.facebook.CustomTabActivity
+ACTIVITY com.google.android.gms.tagmanager.TagManagerPreviewActivity
+ACTIVITY com.shopee.demoluban.portal.block.BlockTestActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.MoveTaskToBackActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivity12
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivityNew
+ACTIVITY com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity
+ACTIVITY com.shopee.datacollection.ui.settings.UserConsentSettingActivity
+ACTIVITY com.shopee.datacollection.ui.settings.RecommendationSettingsActivity
+ACTIVITY ai.migoo.embed.MigooDeepLinkActivity
+
+### shopee-seller (12)
+ACTIVITY com.shopee.app.ui.proxy.GooglePaymentProxyActivity
+ACTIVITY com.shopee.app.ui.home.HomeActivity_
+ACTIVITY com.shopee.app.ui.proxy.ProxyActivity
+ACTIVITY com.shopee.app.ui.home.native_home.template_fz.RemoteTagSelectionActivity
+ACTIVITY com.shopee.app.ui.search.RnImageSearchProxyActivity
+ACTIVITY com.shopee.demoluban.portal.block.BlockTestActivity
+ACTIVITY com.facebook.CustomTabActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.MoveTaskToBackActivity
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivity12
+ACTIVITY com.shopee.luban.module.focuswindow.server.LuBanActivityNew
+ACTIVITY com.google.android.gms.tagmanager.TagManagerPreviewActivity
+
+### tokopedia-buyer (28)
+ACTIVITY net.openid.appauth.RedirectUriReceiverActivity
+ACTIVITY com.ss.android.ugc.aweme.music.addtodsp.auth.RedirectUriReceiverActivity
+ACTIVITY com.ss.android.ugc.aweme.main.MainActivity
+ACTIVITY com.kakao.sdk.auth.AuthCodeHandlerActivity
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.TiktokLoginActivity
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.TiktokBindingActivity
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.benefit.bottomsheet.TiktokBindingBottomSheetActivity
+ACTIVITY com.ss.android.ugc.aweme.tkpd.arch.task.nfc.NFCHandlerActivity
+ACTIVITY com.ss.android.sdk.activity.BootstrapActivity
+ACTIVITY com.ss.android.ugc.aweme.deeplink.DeeplinkNewHookActivity
+ACTIVITY com.ss.android.ugc.tiktok.pns.privacy.setting.paprompt.ui.PaPromptContainerActivity
+ACTIVITY com.tokopedia.tokopro.openauthorize.AwemeAuthorizedActivity
+ACTIVITY com.aweme.account.login.OTLIntentHandlerActivity
+ACTIVITY com.ss.android.ugc.aweme.deeplink.DeepLinkActivityV2
+ACTIVITY com.ss.android.ugc.aweme.deeplink.AppLinkHandlerV2
+ACTIVITY com.tokopedia.loginkit.view.LoginLauncherActivity
+ACTIVITY com.ss.n_project.opensdk_tt.ui.Lemon8AuthActivity
+ACTIVITY com.ss.n_project.opensdk_tt.ui.WebAuthActivity
+ACTIVITY com.facebook.CustomTabActivity
+ACTIVITY com.airbnb.android.showkase.ui.ShowkaseBrowserActivity
+ACTIVITY com.bytedance.globalpayment.googlepayapi.PIPOPayActivity
+ACTIVITY androidx.compose.ui.tooling.PreviewActivity
+ACTIVITY com.ss.android.account.share.data.write.activity.ShareDataActivity
+ACTIVITY com.ss.android.ugc.aweme.pipo.payments.braintree.PayPalTransitionActivity
+ACTIVITY com.ss.android.ugc.aweme.pipo.payments.braintree.VenmoTransitionActivity
+ACTIVITY com.braintreepayments.api.BraintreeDeepLinkActivity
+ACTIVITY com.bytedance.pipo.checkout.sdk.internal.CheckoutActivity
+ACTIVITY com.bytedance.pipo.checkout.sdk.internal.PIManagementActivity
+
+### tokopedia-seller (8)
+ACTIVITY com.tiktokshop.seller.SplashActivity
+ACTIVITY com.bytedance.sdk.account.platform.tiktok.TiktokEntryActivity
+ACTIVITY com.tokopedia.loginkit.view.LoginLauncherActivity
+ACTIVITY com.bytedance.pumbaa.offline.base.PumbaaOfflineEntry
+ACTIVITY com.bytedance.pumbaa.offline.base.dialog.PumbaaOfflineDialog
+ACTIVITY net.openid.appauth.RedirectUriReceiverActivity
+ACTIVITY com.facebook.CustomTabActivity
+ACTIVITY com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity
+
+## Exported providers and services
+
+### shopee-buyer
+SERVICE androidx.work.impl.background.systemjob.SystemJobService permission=android.permission.BIND_JOB_SERVICE
+SERVICE com.shopee.app.biz.noti.impl.pushnotification.fcm.ShopeeFcmMessageService
+SERVICE com.google.android.play.core.assetpacks.AssetPackExtractionService
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+SERVICE com.shopee.inappcall.connectionservice.ShopeeConnectionService permission=android.permission.BIND_TELECOM_CONNECTION_SERVICE
+PROVIDER com.shopee.app.commonbiz.multiapps.api.InfoContentProvider
+PROVIDER com.facebook.FacebookContentProvider
+
+### shopee-seller
+SERVICE com.shopee.app.pushnotification.fcm.ShopeeFcmMessageService
+SERVICE com.heytap.msp.push.service.DataMessageCallbackService permission=com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+SERVICE com.heytap.msp.push.service.CompatibleDataMessageCallbackService permission=com.coloros.mcs.permission.SEND_MCS_MESSAGE
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+SERVICE androidx.work.impl.background.systemjob.SystemJobService permission=android.permission.BIND_JOB_SERVICE
+SERVICE com.google.android.play.core.assetpacks.AssetPackExtractionService
+PROVIDER com.facebook.FacebookContentProvider
+
+### tokopedia-buyer
+SERVICE com.ss.android.ugc.trill.account.TiktokAuthService
+SERVICE com.ss.android.ugc.aweme.tile.PublishTileService permission=android.permission.BIND_QUICK_SETTINGS_TILE
+SERVICE com.ss.android.ugc.aweme.tile.HotVideoTileService permission=android.permission.BIND_QUICK_SETTINGS_TILE
+SERVICE com.ss.android.message.NotifyService
+SERVICE com.ss.android.ugc.tiktok.samsungfinder.SamsungSearchTikTokBrowserService
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+SERVICE androidx.work.impl.background.systemjob.SystemJobService permission=android.permission.BIND_JOB_SERVICE
+SERVICE com.coloros.service.OppoMessageHandleService permission=com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+SERVICE com.coloros.service.CompatibleOppoMessageHandleService permission=com.coloros.mcs.permission.SEND_MCS_MESSAGE
+SERVICE com.heytap.msp.push.service.DataMessageReceivingService
+SERVICE com.ss.android.ugc.aweme.livewallpaper.AmeLiveWallpaper permission=android.permission.BIND_WALLPAPER
+PROVIDER com.ss.android.ugc.aweme.livewallpaper.WallPaperDataProvider permission=com.tokopedia.tkpd.permission.wallpaper
+PROVIDER com.ss.android.ugc.aweme.account.provider.OneTapLoginTokenProvider
+PROVIDER com.ss.android.ugc.aweme.account.provider.AccountInfoProvider
+PROVIDER com.ss.android.ugc.aweme.lemon.TTReferrerForLemon8Provider
+PROVIDER com.facebook.FacebookContentProvider
+PROVIDER com.bytedance.preinstall.attribution.provider.PreinstallAttributionProvider permission=com.tokopedia.tkpd.permission.ATTRIBUTION_INFO
+PROVIDER com.ss.android.account.share.data.write.provider.SecShareDataProvider
+
+### tokopedia-seller
+SERVICE com.ss.android.message.NotifyService
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION

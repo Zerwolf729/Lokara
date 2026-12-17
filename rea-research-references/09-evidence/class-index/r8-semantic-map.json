@@ -1,0 +1,674 @@
+[
+  {
+    "target": "product/data/SKU.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/SKU.smali",
+    "fieldCount": 8,
+    "mappedCount": 7,
+    "unmappedCount": 0,
+    "mapping": [
+      {
+        "semanticName": "id",
+        "obfuscatedName": "a",
+        "type": "Ljava/lang/String;",
+        "className": "SKU",
+        "source": "toString"
+      },
+      {
+        "semanticName": "sellerSku",
+        "obfuscatedName": "b",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "basePrice",
+        "obfuscatedName": "c",
+        "type": "Lproduct/data/Price;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "regionPrices",
+        "obfuscatedName": "d",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "quantities",
+        "obfuscatedName": "e",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "properties",
+        "obfuscatedName": "f",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "createTime",
+        "obfuscatedName": "g",
+        "type": "Ljava/lang/Long;",
+        "className": null,
+        "source": "toString"
+      }
+    ],
+    "unmapped": []
+  },
+  {
+    "target": "product/data/Product.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/Product.smali",
+    "fieldCount": 35,
+    "mappedCount": 34,
+    "unmappedCount": 0,
+    "mapping": [
+      {
+        "semanticName": "productId",
+        "obfuscatedName": "a",
+        "type": "Ljava/lang/String;",
+        "className": "Product",
+        "source": "toString"
+      },
+      {
+        "semanticName": "saleRegions",
+        "obfuscatedName": "b",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "productName",
+        "obfuscatedName": "c",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "categories",
+        "obfuscatedName": "d",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "brand",
+        "obfuscatedName": "e",
+        "type": "Lproduct/data/Brand;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "model",
+        "obfuscatedName": "f",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "images",
+        "obfuscatedName": "g",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "qualificationCodeImages",
+        "obfuscatedName": "h",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "certificateImages",
+        "obfuscatedName": "i",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "video",
+        "obfuscatedName": "j",
+        "type": "Lcommon/Video;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "description",
+        "obfuscatedName": "k",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "warrantyPeriod",
+        "obfuscatedName": "l",
+        "type": "Lproduct/data/WarrantyPeriod;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "warrantyPolicy",
+        "obfuscatedName": "m",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "packageWeight",
+        "obfuscatedName": "n",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "packageWidth",
+        "obfuscatedName": "o",
+        "type": "Ljava/lang/Integer;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "packageHeight",
+        "obfuscatedName": "p",
+        "type": "Ljava/lang/Integer;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "packageLength",
+        "obfuscatedName": "q",
+        "type": "Ljava/lang/Integer;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "packingList",
+        "obfuscatedName": "r",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "keyProperties",
+        "obfuscatedName": "s",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "saleProperties",
+        "obfuscatedName": "t",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "skus",
+        "obfuscatedName": "u",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "productStatus",
+        "obfuscatedName": "v",
+        "type": "Lk62/g;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "auditStatus",
+        "obfuscatedName": "w",
+        "type": "Lk62/a;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "salePriceRanges",
+        "obfuscatedName": "x",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "promotionInfos",
+        "obfuscatedName": "y",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "showcaseBindCount",
+        "obfuscatedName": "z",
+        "type": "Ljava/lang/Integer;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "qualificationInfo",
+        "obfuscatedName": "A",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "sizeChartImage",
+        "obfuscatedName": "B",
+        "type": "Lcommon/Image;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "saleType",
+        "obfuscatedName": "C",
+        "type": "Lk62/h;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "isCodOpen",
+        "obfuscatedName": "D",
+        "type": "Ljava/lang/Boolean;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "productProperties",
+        "obfuscatedName": "E",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "suspendReason",
+        "obfuscatedName": "F",
+        "type": "Lproduct/data/ProductSuspendReason;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "productShowcase",
+        "obfuscatedName": "G",
+        "type": "Lproduct/data/ProductShowcase;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "warehouse",
+        "obfuscatedName": "H",
+        "type": "Lcommon/Warehouse;",
+        "className": null,
+        "source": "toString"
+      }
+    ],
+    "unmapped": []
+  },
+  {
+    "target": "product/data/Price.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/product/data/Price.smali",
+    "fieldCount": 9,
+    "mappedCount": 8,
+    "unmappedCount": 0,
+    "mapping": [
+      {
+        "semanticName": "region",
+        "obfuscatedName": "a",
+        "type": "Ljava/lang/String;",
+        "className": "Price",
+        "source": "toString"
+      },
+      {
+        "semanticName": "currency",
+        "obfuscatedName": "b",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "listPrice",
+        "obfuscatedName": "c",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "listPriceDisplay",
+        "obfuscatedName": "d",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "salePrice",
+        "obfuscatedName": "e",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "salePriceDisplay",
+        "obfuscatedName": "f",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "localizedDutiablePrice",
+        "obfuscatedName": "g",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "localizedDutiablePriceDisplay",
+        "obfuscatedName": "h",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      }
+    ],
+    "unmapped": []
+  },
+  {
+    "target": "trade/data/OrderDetailResponse.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/trade/data/OrderDetailResponse.smali",
+    "fieldCount": 4,
+    "mappedCount": 3,
+    "unmappedCount": 0,
+    "mapping": [
+      {
+        "semanticName": "code",
+        "obfuscatedName": "a",
+        "type": "I",
+        "className": "OrderDetailResponse",
+        "source": "toString"
+      },
+      {
+        "semanticName": "message",
+        "obfuscatedName": "b",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "data",
+        "obfuscatedName": "c",
+        "type": "Ltrade/data/PackedOrder;",
+        "className": null,
+        "source": "toString"
+      }
+    ],
+    "unmapped": []
+  },
+  {
+    "target": "fulfillment/data/Package.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes6/fulfillment/data/Package.smali",
+    "fieldCount": 18,
+    "mappedCount": 17,
+    "unmappedCount": 0,
+    "mapping": [
+      {
+        "semanticName": "mainOrderId",
+        "obfuscatedName": "a",
+        "type": "Ljava/lang/String;",
+        "className": "Package",
+        "source": "toString"
+      },
+      {
+        "semanticName": "orderLineIds",
+        "obfuscatedName": "b",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "packageId",
+        "obfuscatedName": "c",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "trackingNo",
+        "obfuscatedName": "d",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "invoiceNo",
+        "obfuscatedName": "e",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "logisticSupplier",
+        "obfuscatedName": "f",
+        "type": "Lfulfillment/data/LogisticSupplier;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "logisticDetail",
+        "obfuscatedName": "g",
+        "type": "Lfulfillment/data/LogisticDetail;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "itemList",
+        "obfuscatedName": "h",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "orderLineAmount",
+        "obfuscatedName": "i",
+        "type": "I",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "deliveryOption",
+        "obfuscatedName": "j",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "failReason",
+        "obfuscatedName": "k",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "updateInfo",
+        "obfuscatedName": "l",
+        "type": "Lfulfillment/data/PackageUpdateInfo;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "latestAging",
+        "obfuscatedName": "m",
+        "type": "Lfulfillment/data/LatestAging;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "collectMethod",
+        "obfuscatedName": "n",
+        "type": "Lfulfillment/data/CollectMethodInfo;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "fulfillUnitId",
+        "obfuscatedName": "o",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "mainOrderIds",
+        "obfuscatedName": "p",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "predictDeliveryTimeText",
+        "obfuscatedName": "q",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      }
+    ],
+    "unmapped": []
+  },
+  {
+    "target": "fulfillment/data/LogisticDetail.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes6/fulfillment/data/LogisticDetail.smali",
+    "fieldCount": 2,
+    "mappedCount": 1,
+    "unmappedCount": 0,
+    "mapping": [
+      {
+        "semanticName": "trackList",
+        "obfuscatedName": "a",
+        "type": "Ljava/util/List;",
+        "className": "LogisticDetail",
+        "source": "toString"
+      }
+    ],
+    "unmapped": []
+  },
+  {
+    "target": "reverse/data/ReverseSubmitDetail.smali",
+    "found": true,
+    "file": "00-reference-apks/tokopedia-seller/decoded/com.tiktokshop.seller/smali_classes7/reverse/data/ReverseSubmitDetail.smali",
+    "fieldCount": 16,
+    "mappedCount": 15,
+    "unmappedCount": 0,
+    "mapping": [
+      {
+        "semanticName": "skus",
+        "obfuscatedName": "a",
+        "type": "Ljava/util/List;",
+        "className": "ReverseSubmitDetail",
+        "source": "toString"
+      },
+      {
+        "semanticName": "price",
+        "obfuscatedName": "b",
+        "type": "Lcommon/BillSummary;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "infoForm",
+        "obfuscatedName": "c",
+        "type": "Lcommon/InfoForm;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "priceDescription",
+        "obfuscatedName": "d",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "phoneNumber",
+        "obfuscatedName": "e",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "cancelReasonList",
+        "obfuscatedName": "f",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "seller",
+        "obfuscatedName": "g",
+        "type": "Lcommon/Seller;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "metaInfo",
+        "obfuscatedName": "h",
+        "type": "Lreverse/data/ReverseOrderMetaInfo;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "quantity",
+        "obfuscatedName": "i",
+        "type": "Ljava/lang/Integer;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "cancelReason",
+        "obfuscatedName": "j",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "imageList",
+        "obfuscatedName": "k",
+        "type": "Ljava/util/List;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "userNote",
+        "obfuscatedName": "l",
+        "type": "Ljava/lang/String;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "reverseType",
+        "obfuscatedName": "m",
+        "type": "Ljava/lang/Integer;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "quantityEditable",
+        "obfuscatedName": "n",
+        "type": "Ljava/lang/Boolean;",
+        "className": null,
+        "source": "toString"
+      },
+      {
+        "semanticName": "imageEditable",
+        "obfuscatedName": "o",
+        "type": "Ljava/lang/Boolean;",
+        "className": null,
+        "source": "toString"
+      }
+    ],
+    "unmapped": []
+  }
+]

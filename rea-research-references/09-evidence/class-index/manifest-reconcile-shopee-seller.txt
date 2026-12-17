@@ -1,0 +1,1253 @@
+# AndroidManifest component reconciliation — shopee-seller
+
+Generated: 2026-12-16T11:44:20.918Z
+Package: com.shopee.shopeeseller
+Generator: 09-evidence/tools/reconcile-manifest-components.mjs
+
+Scope: every decoded split manifest under `00-reference-apks/shopee-seller/decoded/*/AndroidManifest.xml`.
+This fuses base and configuration/dynamic-feature manifests, which the earlier
+base-only extraction did not do. Split provenance is retained for every component.
+
+## Per-split counts
+
+| Split | activity | activity-alias | service | receiver | provider | manifest bytes |
+|---|---:|---:|---:|---:|---:|---:|
+| base | 314 | 0 | 43 | 29 | 9 | 116976 |
+| com.shopee.shopeeseller | 314 | 0 | 43 | 29 | 9 | 116976 |
+| config.arm64_v8a | 0 | 0 | 0 | 0 | 0 | 400 |
+| config.mdpi | 0 | 0 | 0 | 0 | 0 | 399 |
+
+## Fused union counts
+
+| Kind | Union (unique names) | Names declared in more than one split |
+|---|---:|---:|
+| activity | 314 | 314 |
+| activity-alias | 0 | 0 |
+| service | 43 | 43 |
+| receiver | 29 | 29 |
+| provider | 9 | 9 |
+
+Total fused component declarations (unique): 395
+
+## Cross-split duplicates
+
+- activity `androidx.credentials.playservices.HiddenActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.facebook.CustomTabActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.facebook.CustomTabMainActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.facebook.FacebookActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.facebook.shopee.react.devsupport.DevSettingsActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.google.android.gms.auth.api.signin.internal.SignInHubActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.google.android.gms.common.api.GoogleApiActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.google.android.gms.tagmanager.TagManagerPreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.google.android.play.core.common.PlayCoreDialogWrapperActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.huawei.hms.hmsscankit.ScanKitActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.iap.android.mppclient.container.activity.ACContainerActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.iap.android.mppclient.container.activity.H5NetworkCheckActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.jakewharton.processphoenix.PhoenixActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.mk.eid.views.DialogActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.addon.commonerrorhandler.impl.ui.IssueReportActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.addon.commonerrorhandler.impl.ui.IssueReportSafeModeActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.addon.commonerrorhandler.impl.ui.network.NetworkTroubleShootingActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.addon.printer.impl.PrinterProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.addon.rnfloatingbubble.view.FloatingBubblePipHostActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.android.pluginchat.ui.product.ProductSelectionActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.android.pluginchat.ui.setting.chatpermission.ChatPermissionActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.android.pluginchat.ui.setting.chatsetting.ChatSettingActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.android.pluginchat.ui.setting.messageshortcut.MessageShortcutsActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.android.pluginchat.ui.setting.messageshortcut.MessageShortcutsEditActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.android.pluginchat.ui.setting.shopsetting.SetAutoReplyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.camera.MakePhotoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.dre.codepush.debug.CodePushDebugActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.dre.codepush.debug.CodePushFileOperationActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.dre.codepush.debug.CodePushMMKVOperationActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.dre.codepush.debug.CodePushPreferenceOperationActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.dre.codepush.task.SafeModeDREActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.dre.DREDebugActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.dre.DRESinglePageActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.dre.instantmodule.biometrics.DREBiometricPromptActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.instagram.InstagramAuthPage_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.line.LineAuthProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.maintenance.ui.MaintenanceModeActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.network.diagnosis.DiagnosisForbiddenZoneActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.opa.presentation.ui.OpalpActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.plugin.df.DynamicFeatureLoadingActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.NonConfigChangeReactTransparentActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.pagetrack.debug.RNTrackDebugActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.ReactActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.ReactActivityV2_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.ReactTabContainerActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.ReactTransparentActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.ReactTransparentActivityV2_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.util.image.MediaControllerProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.react.util.image.ReactPhotoProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.safemode.presentation.ui.SafeModeActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.safemode.presentation.ui.SafeModeRecoverActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.safemode.presentation.ui.SafeModeResetActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.alternativeauth.bind3rd.Bind3rdAccountProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.alternativeauth.entry.AlternativeAuthProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.apple.AppleAuthActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.biometric.BiometricPromptActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.biometric.EnableBiometricActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.biometric.enabledefault.EnableDefaultBioProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.biometric.enablepopup.EnableBiometricPopupProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.captcha.WebCaptchaPopupActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.continueauth.view.ContinueAuthActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.delink.PhoneDelinkLoginProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.guest.redirect.SignUpAddressFlowProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.guest.signup.GuestCartSignUpActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.ivs.IvsLoginProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.landing.AccountAuthLandingActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.login.dynamic.DynamicReloginActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.login.loginaccount.LoginAccountActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.login.origin.LoginActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.login.proxy.LoginProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.login.relogin.ReloginActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.otp.newui.VerifyOtp2Activity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.otp.VerifyOtpActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.password.reset.email.EmailPasswordSentActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.password.reset.forgot.ForgotPasswordActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.password.reset.ResetPasswordActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.password.reset.ResetPasswordProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.password.set.proxy.SetPasswordProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.password.set.v0.SetPasswordV0Activity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.password.set.v1.SetPasswordV1Activity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.seller.selectaccount.SelectAccountActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.seller.signuplogin.SellerSignUpLoginActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.seller.switchaccount.SwitchAccountActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signup.BindThirdPartyAccountActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signup.existeduser.accountrecovery.AccountRecoveryExistedUserActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signup.existeduser.ExistedUserActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signup.existeduser.reclaimfailed.ReclaimPhoneFailureActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signup.SignUpActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signup2.drawer.DrawerSignupProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signuplogin.email.SignupWithEmailActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signuplogin.firstlogin.LoginWithEmailUsernameActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signuplogin.loginchain.proxy.ChainProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signuplogin.phone.LoginWithPhoneActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signuplogin.removephone.SignupWithoutPhoneActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signuplogin.shared.cancel.CancelSignUpInitActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signuplogin.SignUpLoginActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.signuplogin.username.SignUpWithUsernameActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.thirdparty.page.VerifyThirdPartyProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.updatephone.UpdatePhoneProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.auth2.whatsapp.view.WhatsappLoginProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.bizchat.NewBizChatActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat.ChatActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat.minichat.MiniChatActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.block.BlockedUserActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.buy.BuyProductSelectActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.chathistory.ChatHistoryActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.livestream.ChatLivestreamSessionActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.mediabrowser.ChatMediaBrowserActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.order.OrderSelectActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.order.singletab.OrderSingleTabActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.rrorder.RREligibleOrdersActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.chat2.search2.ChatGenericSearchActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.cookie.view.v2.CookiePrefsPopupV2Activity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.customer.list.MyCustomerActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.customer.order.CustomerOrdersActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.drawer.DrawerActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.filepreview.FilePreviewActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.floatingbubble.StartNativeFloatingBubbleActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.follow.following.recommend.RecommendFriendsActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.gallery.GalleryActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.gallery.GalleryBrowserActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.gallery.instagram.InstagramGalleryActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.home.HomeActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.home.HomeActivity2_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.home.native_home.template_fz.RemoteTagSelectionActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.image.crop.CropActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.image.editor.ImageEditorActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.image.icimage.IcImagePreviewActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.image.ImageBrowserActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.image.SearchPreviewActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.income.MyIncomeActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.inspect.TranslationInspectActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.maps.BBMapLocationActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.myaccount.EmailSetActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.myaccount.logout.LogoutProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.myaccount.MyAccountActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.myaccount.PhoneSettings.PhoneSettingsActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.myaccount.SocialAccounts.SocialAccountsActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.notification.actionbox.ActionBoxActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.notification.actionbox.ActionBoxActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.notification.activity.ActivityActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.notification.setting.NotificationBatchActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.notification.setting.notificationsound.NotificationSoundsActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.photo.PhotoProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.product.add.FacebookPageActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.product.newsearch.SearchTabActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.product.twitter.TwitterAuthPage_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.proxy.CustomTabProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.proxy.GooglePaymentProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.proxy.ProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.scanner.ScannerActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.search.ImageSearchProxyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.search.RnImageSearchProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.about.AboutActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.about.dynamictranslation.DynamicTranslationResourceVersionsActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.about.pfb.DREAssetsInfoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.about.pfb.DREPFBInfoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.about.sharelog.ShareLogActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.deviceinfo.DeviceInfoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.emailnotification.EmailNotificationActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.FontSelectionActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.ForbiddenZone.aptlog.LogFileIntegratedShareActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.ForbiddenZone.aptlog.LogListActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.ForbiddenZone.chat.ChatForbiddenZoneActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.ForbiddenZone.chat.views.ChatCollectionActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.ForbiddenZone.network.view.CustomCookieManagerForbiddenZoneActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.setting.privacy.PrivacyActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.subaccount.ui.chatroom.order.SAOrderListActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.subaccount.ui.chatroom.product.SAProductSelectionActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.switchaccount.SwitchAccountActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.tutorial.LanguageInitActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.tutorial.TutorialActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.video.trim.VideoTrimActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.video.VideoViewerActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.webview.simpleweb.SimpleWebPageActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.ui.webview.WebPageActivity_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.util.youtube.OpenYouTubePlayerActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.app.web2.WebPageActivity2_` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.base.sdk.imagepicker.DBCompactImageCropActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.base.sdk.PreLoginActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.base.sdk.router.ProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.base.sdk.webview.SeabankWebActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.auth.videoauth.ekyc.AddressProofActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.auth.videoauth.ekyc.KtpCameraActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.rn.module.imagepicker.DBCompactImageCropActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.rn.module.qrcode.QRImageCropActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.rn.module.qrcode.QRImageGridActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.CustomerServiceBeginActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.CustomerServiceCallActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.FacialUserInfoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.FacialVerificationActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.LoginActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.PasswordActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.PdfActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.PhoneNumActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.RegisterActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.RiskDetectedActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.SetPwdActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.VerifyCodeActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.VerifyNikDobActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.biz.user.ui.VerifyPinCodeActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.lib.media.activity.CameraActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.lib.media.activity.ImageCropActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.bke.lib.media.activity.ImageGridActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.chat.sdk.ui.chatroom.minichat.MiniBizChatActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.chat.sdk.ui.image.ImageBrowserActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.demoluban.portal.block.BlockTestActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.demoluban.portal.oom.leakmaker.ActivityLeakMaker$LeakedActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.halfpdp.HalfPdpActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.internetcall.nativefloatingbubble.StartNativeFloatingBubbleActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.live.livestreaming.anchor.LiveStreamingAnchorActivityV2` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.live.livestreaming.anchor.voucher.vouchermanager.AddVoucherActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.live.livestreaming.audience.activity.LiveStreamingAudienceActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.live.livestreaming.audience.activity.LiveStreamingAudienceActivityV2` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.live.livestreaming.audience.activity.LiveStreamingReplayActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.live.livestreaming.feature.product.clip.ClipErrorPageActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.livechat.chatcore.view.ProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.luban.module.focuswindow.server.LuBanActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.luban.module.focuswindow.server.LuBanActivity12` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.luban.module.focuswindow.server.LuBanActivityNew` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.luban.module.focuswindow.server.MoveTaskToBackActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.network.monitor.NetworkMonitorActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.network.monitor.TcpMonitorActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.socialmedia.line.LineAuthProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.socialmedia.line.LineReAuthActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.changepassword.checkpassword.CheckPasswordActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.changepassword.IsAuthProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.changepassword.mailsetting.MailSettingActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.changepassword.phoneask.PhoneAskActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.changepassword.phoneverify.PhoneVerifyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.changepassword.setnewpassword.SetNewPasswordActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.editprofile.bio.EditProfileBioActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.editprofile.EditProfileActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.editprofile.identity.IdentityInformationActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.editprofile.nickname.EditNicknameActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.editprofile.username.EditUsernameActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.editprofile.username.EditUsernameProxyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.editprofile.username.v2.EditUsernameActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.setting.language.LanguageSettingActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.socialaccounts.facebookpartnership.FacebookPartnershipActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.pluginaccount.ui.socialaccounts.SocialAccountsActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.react.sdk.activity.ReactActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.react.sdk.activity.ReactTransparentActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.react.sdkv2.activity.ReactActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.react.sdkv2.activity.ReactTransparentActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.shopeepaysdk.auth.biometric.core.system.biometric.BiometricEmptyActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.shopeepaysdk.auth.password.ui.ExceptionActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.shopeepaysdk.auth.password.ui.forgetpp.ForgetPasswordActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.shopeepaysdk.auth.password.ui.updatepp.UpdatePasswordActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.shopeepaysdk.auth.shpssdk.ui.AntiScamActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.shopeepaysdk.auth.ui.BiometricGuideActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.log.ErrorInfoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.luckyvideo.importer.SyncInsActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.luckyvideo.interactivetext.mention.MentionActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.luckyvideo.mergepage.MergePageActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.luckyvideo.nativeplayer.activity.NativePlayerActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.luckyvideo.publishvideo.preview.PreviewVideoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.luckyvideo.publishvideo.PublishVideoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.aiposter.SSZMediaAiProductImageBackgroundActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.album.preview.activity.SSZBasePreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.album.preview.chat.SSZChatPreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.album.preview.template.oneclip.SSZTemplateOneClipPreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.album.preview.template.SSZTemplatePreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaChooseCoverActivity2` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaCoverEditActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.draftbox.ui.SSZDraftMultipleEditActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.draftbox.ui.SSZMediaDraftBoxActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.editpage.captions.SSZCaptionsEditActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.editpage.SSZMultipleEditActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.editpage.stickerduration.SSZMultipleStickerDurationActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerNewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.effects.multiple.SSZMultipleEffectActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.effects.SSZTransitionEffectsActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.fittingroom.crop.SSZMediaFittingRoomCropActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.fittingroom.view.SSZEditBodySizeActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.magic.SSZMagicEffectEditActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.magicedit.activity.SSZMagicEffectEditNewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.music.SSZMusicCategoryListActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.music.SSZMusicChooseActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.music.SSZMusicListActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.productclip.activity.SSZMediaProductClipAlbumActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.productclip.activity.SSZRemotePreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.productclip.SSZMediaChooseProductActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.sticker.crop.SSZMediaStickerCropActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.sticker.product.SSZMediaProductStickerAlbumActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.tryon.SSZMediaTryOnAlbumActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.tryon.SSZTryOnActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumAddClipActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumChoiceActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumLiveCoverChoiceActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumSingleChoiceActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.livecover.SSZMediaLiveCoverChoiceActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.livecover.SSZMeidaLiveCoverCropActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.preview.SSZMediaTemplateFullscreenPreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.preview.SSZNewMediaPreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZMediaActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZMediaChooseCoverActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZMediaEditActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZMediaStickerDurationActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateAlbumActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateOneClipAlbumActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateSwitchActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZMediaTrimmerActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.ui.activity.SSZSspTemplatePreviewActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.voiceover.SSZMediaVoiceOverActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.sz.mediasdk.watchdog.MediaSdkWatchDogActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopee.webpopup.WebPopupActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopeepay.nfc.kyc.NfcKycDemoActivity` — declared in: base, com.shopee.shopeeseller
+- activity `com.shopeepay.sppalipay.noti.AliPayNotificationProxyActivity` — declared in: base, com.shopee.shopeeseller
+- service `androidx.credentials.playservices.CredentialProviderMetadataHolder` — declared in: base, com.shopee.shopeeseller
+- service `androidx.room.MultiInstanceInvalidationService` — declared in: base, com.shopee.shopeeseller
+- service `androidx.work.impl.background.systemalarm.SystemAlarmService` — declared in: base, com.shopee.shopeeseller
+- service `androidx.work.impl.background.systemjob.SystemJobService` — declared in: base, com.shopee.shopeeseller
+- service `androidx.work.impl.foreground.SystemForegroundService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery` — declared in: base, com.shopee.shopeeseller
+- service `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.android.gms.auth.api.signin.RevocationBoundService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.android.gms.measurement.AppMeasurementJobService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.android.gms.measurement.AppMeasurementService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.android.gms.tagmanager.TagManagerService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.android.play.core.assetpacks.AssetPackExtractionService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.android.play.core.assetpacks.ExtractionForegroundService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.firebase.components.ComponentDiscoveryService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.firebase.messaging.FirebaseMessagingService` — declared in: base, com.shopee.shopeeseller
+- service `com.google.mlkit.common.internal.MlKitComponentDiscoveryService` — declared in: base, com.shopee.shopeeseller
+- service `com.heytap.msp.push.service.CompatibleDataMessageCallbackService` — declared in: base, com.shopee.shopeeseller
+- service `com.heytap.msp.push.service.DataMessageCallbackService` — declared in: base, com.shopee.shopeeseller
+- service `com.huawei.agconnect.core.ServiceDiscovery` — declared in: base, com.shopee.shopeeseller
+- service `com.jakewharton.processphoenix.PhoenixService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.app.pushnotification.fcm.ShopeeFcmMessageService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.app.react.sync.BundleSyncService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.app.react.sync.NewBundleSyncService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.app.react.sync.RNMainService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.app.safemode.presentation.service.SafeModeService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.app.ui.floatingbubble.ActivityFloatBubbleService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.app.ui.floatingbubble.SystemFloatBubbleService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.app.util.datapoint.DataPointService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.feniks.module.feniks.service.Supply` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.feniks.module.feniks.service.Survey` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.feniks.module.feniks.service.Switch` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.feniks.module.feniks.service.Symbol` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.feniks.module.feniks.service.Syntax` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.internetcall.nativefloatingbubble.ActivityFloatBubbleService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.internetcall.nativefloatingbubble.SystemFloatBubbleService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.internetcall.webrtc.service.RTCService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.live.livestreaming.feature.floatwindow.service.FloatVideoService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.liveimsdk.custom.CustomIMSingleService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.luban.module.focuswindow.server.CoreService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.shpssdk.wvvvuvww` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.shpssdkbank.wvvvuvww` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.sz.luckyvideo.common.utils.download.VideoDownloadService` — declared in: base, com.shopee.shopeeseller
+- service `com.shopee.video_player.cache.SSZDownloadService` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.profileinstaller.ProfileInstallReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.work.impl.background.systemalarm.RescheduleReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.work.impl.diagnostics.DiagnosticsReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.appsflyer.MultipleInstallBroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.dieam.reactnativepushnotification.modules.RNPushNotificationBootEventReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.dieam.reactnativepushnotification.modules.RNPushNotificationPublisher` — declared in: base, com.shopee.shopeeseller
+- receiver `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.google.android.gms.measurement.AppMeasurementReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.google.firebase.iid.FirebaseInstanceIdReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.addon.wacodelistener.impl.WhatsAppOtpReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationBootEventReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationPublisher` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.geofences.ShopeeGeofenceReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.ui.auth.phone.SmsOtpReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.ui.notification.NotificationDeleteReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.ui.subaccount.receivers.SAToAgentFailedChatMessageBroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.ui.subaccount.receivers.SAToBuyerFailedChatMessageBroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.util.FailedMessageBroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.app.util.ShopeeInstallReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.chat.sdk.data.job.FailedBizChatMessageBroadcastReceiver` — declared in: base, com.shopee.shopeeseller
+- receiver `com.shopee.live.livestreaming.util.NetworkStateReceiver` — declared in: base, com.shopee.shopeeseller
+- provider `androidx.core.content.FileProvider` — declared in: base, com.shopee.shopeeseller
+- provider `androidx.startup.InitializationProvider` — declared in: base, com.shopee.shopeeseller
+- provider `com.facebook.FacebookContentProvider` — declared in: base, com.shopee.shopeeseller
+- provider `com.huawei.hms.mlsdk.common.provider.MLInitializerProvider` — declared in: base, com.shopee.shopeeseller
+- provider `com.reactnativecommunity.webview.RNCWebViewFileProvider` — declared in: base, com.shopee.shopeeseller
+- provider `com.reactnativecommunity.webviewv2.RNCWebViewFileProvider` — declared in: base, com.shopee.shopeeseller
+- provider `com.shopee.app.startup.InitialProvider` — declared in: base, com.shopee.shopeeseller
+- provider `com.shopee.shopeetracker.data.ShopeeTrackerContentProvider` — declared in: base, com.shopee.shopeeseller
+- provider `ru.noties.jlatexmath.JLatexMathInitProvider` — declared in: base, com.shopee.shopeeseller
+
+## All components by split
+
+### base
+
+**activity** (314)
+
+- `androidx.credentials.playservices.HiddenActivity`
+- `com.facebook.CustomTabActivity` — exported
+- `com.facebook.CustomTabMainActivity`
+- `com.facebook.FacebookActivity`
+- `com.facebook.shopee.react.devsupport.DevSettingsActivity`
+- `com.google.android.gms.auth.api.signin.internal.SignInHubActivity`
+- `com.google.android.gms.common.api.GoogleApiActivity`
+- `com.google.android.gms.tagmanager.TagManagerPreviewActivity` — exported
+- `com.google.android.play.core.common.PlayCoreDialogWrapperActivity`
+- `com.huawei.hms.hmsscankit.ScanKitActivity`
+- `com.iap.android.mppclient.container.activity.ACContainerActivity`
+- `com.iap.android.mppclient.container.activity.H5NetworkCheckActivity`
+- `com.jakewharton.processphoenix.PhoenixActivity` — process=:phoenix
+- `com.mk.eid.views.DialogActivity`
+- `com.shopee.addon.commonerrorhandler.impl.ui.IssueReportActivity`
+- `com.shopee.addon.commonerrorhandler.impl.ui.IssueReportSafeModeActivity` — process=:safemode
+- `com.shopee.addon.commonerrorhandler.impl.ui.network.NetworkTroubleShootingActivity`
+- `com.shopee.addon.printer.impl.PrinterProxyActivity`
+- `com.shopee.addon.rnfloatingbubble.view.FloatingBubblePipHostActivity`
+- `com.shopee.android.pluginchat.ui.product.ProductSelectionActivity`
+- `com.shopee.android.pluginchat.ui.setting.chatpermission.ChatPermissionActivity`
+- `com.shopee.android.pluginchat.ui.setting.chatsetting.ChatSettingActivity`
+- `com.shopee.android.pluginchat.ui.setting.messageshortcut.MessageShortcutsActivity`
+- `com.shopee.android.pluginchat.ui.setting.messageshortcut.MessageShortcutsEditActivity`
+- `com.shopee.android.pluginchat.ui.setting.shopsetting.SetAutoReplyActivity`
+- `com.shopee.app.camera.MakePhotoActivity`
+- `com.shopee.app.dre.codepush.debug.CodePushDebugActivity`
+- `com.shopee.app.dre.codepush.debug.CodePushFileOperationActivity`
+- `com.shopee.app.dre.codepush.debug.CodePushMMKVOperationActivity`
+- `com.shopee.app.dre.codepush.debug.CodePushPreferenceOperationActivity`
+- `com.shopee.app.dre.codepush.task.SafeModeDREActivity` — process=:safemode
+- `com.shopee.app.dre.DREDebugActivity`
+- `com.shopee.app.dre.DRESinglePageActivity`
+- `com.shopee.app.dre.instantmodule.biometrics.DREBiometricPromptActivity`
+- `com.shopee.app.instagram.InstagramAuthPage_`
+- `com.shopee.app.line.LineAuthProxyActivity`
+- `com.shopee.app.maintenance.ui.MaintenanceModeActivity`
+- `com.shopee.app.network.diagnosis.DiagnosisForbiddenZoneActivity`
+- `com.shopee.app.opa.presentation.ui.OpalpActivity`
+- `com.shopee.app.plugin.df.DynamicFeatureLoadingActivity_`
+- `com.shopee.app.react.NonConfigChangeReactTransparentActivity_`
+- `com.shopee.app.react.pagetrack.debug.RNTrackDebugActivity`
+- `com.shopee.app.react.ReactActivity_`
+- `com.shopee.app.react.ReactActivityV2_`
+- `com.shopee.app.react.ReactTabContainerActivity_`
+- `com.shopee.app.react.ReactTransparentActivity_`
+- `com.shopee.app.react.ReactTransparentActivityV2_`
+- `com.shopee.app.react.util.image.MediaControllerProxyActivity_`
+- `com.shopee.app.react.util.image.ReactPhotoProxyActivity_`
+- `com.shopee.app.safemode.presentation.ui.SafeModeActivity` — process=:safemode
+- `com.shopee.app.safemode.presentation.ui.SafeModeRecoverActivity` — process=:safemode
+- `com.shopee.app.safemode.presentation.ui.SafeModeResetActivity` — process=:safemode
+- `com.shopee.app.ui.auth2.alternativeauth.bind3rd.Bind3rdAccountProxyActivity_`
+- `com.shopee.app.ui.auth2.alternativeauth.entry.AlternativeAuthProxyActivity_`
+- `com.shopee.app.ui.auth2.apple.AppleAuthActivity_`
+- `com.shopee.app.ui.auth2.biometric.BiometricPromptActivity`
+- `com.shopee.app.ui.auth2.biometric.EnableBiometricActivity_`
+- `com.shopee.app.ui.auth2.biometric.enabledefault.EnableDefaultBioProxyActivity_`
+- `com.shopee.app.ui.auth2.biometric.enablepopup.EnableBiometricPopupProxyActivity_`
+- `com.shopee.app.ui.auth2.captcha.WebCaptchaPopupActivity`
+- `com.shopee.app.ui.auth2.continueauth.view.ContinueAuthActivity_`
+- `com.shopee.app.ui.auth2.delink.PhoneDelinkLoginProxyActivity_`
+- `com.shopee.app.ui.auth2.guest.redirect.SignUpAddressFlowProxyActivity_`
+- `com.shopee.app.ui.auth2.guest.signup.GuestCartSignUpActivity_`
+- `com.shopee.app.ui.auth2.ivs.IvsLoginProxyActivity_`
+- `com.shopee.app.ui.auth2.landing.AccountAuthLandingActivity_`
+- `com.shopee.app.ui.auth2.login.dynamic.DynamicReloginActivity_`
+- `com.shopee.app.ui.auth2.login.loginaccount.LoginAccountActivity_`
+- `com.shopee.app.ui.auth2.login.origin.LoginActivity_`
+- `com.shopee.app.ui.auth2.login.proxy.LoginProxyActivity`
+- `com.shopee.app.ui.auth2.login.relogin.ReloginActivity_`
+- `com.shopee.app.ui.auth2.otp.newui.VerifyOtp2Activity_`
+- `com.shopee.app.ui.auth2.otp.VerifyOtpActivity_`
+- `com.shopee.app.ui.auth2.password.reset.email.EmailPasswordSentActivity_`
+- `com.shopee.app.ui.auth2.password.reset.forgot.ForgotPasswordActivity_`
+- `com.shopee.app.ui.auth2.password.reset.ResetPasswordActivity_`
+- `com.shopee.app.ui.auth2.password.reset.ResetPasswordProxyActivity_`
+- `com.shopee.app.ui.auth2.password.set.proxy.SetPasswordProxyActivity_`
+- `com.shopee.app.ui.auth2.password.set.v0.SetPasswordV0Activity_`
+- `com.shopee.app.ui.auth2.password.set.v1.SetPasswordV1Activity_`
+- `com.shopee.app.ui.auth2.seller.selectaccount.SelectAccountActivity_`
+- `com.shopee.app.ui.auth2.seller.signuplogin.SellerSignUpLoginActivity_`
+- `com.shopee.app.ui.auth2.seller.switchaccount.SwitchAccountActivity_`
+- `com.shopee.app.ui.auth2.signup.BindThirdPartyAccountActivity_`
+- `com.shopee.app.ui.auth2.signup.existeduser.accountrecovery.AccountRecoveryExistedUserActivity_`
+- `com.shopee.app.ui.auth2.signup.existeduser.ExistedUserActivity_`
+- `com.shopee.app.ui.auth2.signup.existeduser.reclaimfailed.ReclaimPhoneFailureActivity_`
+- `com.shopee.app.ui.auth2.signup.SignUpActivity_`
+- `com.shopee.app.ui.auth2.signup2.drawer.DrawerSignupProxyActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.email.SignupWithEmailActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.firstlogin.LoginWithEmailUsernameActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.loginchain.proxy.ChainProxyActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.phone.LoginWithPhoneActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.removephone.SignupWithoutPhoneActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.shared.cancel.CancelSignUpInitActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.SignUpLoginActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.username.SignUpWithUsernameActivity_`
+- `com.shopee.app.ui.auth2.thirdparty.page.VerifyThirdPartyProxyActivity_`
+- `com.shopee.app.ui.auth2.updatephone.UpdatePhoneProxyActivity_`
+- `com.shopee.app.ui.auth2.whatsapp.view.WhatsappLoginProxyActivity_`
+- `com.shopee.app.ui.bizchat.NewBizChatActivity`
+- `com.shopee.app.ui.chat.ChatActivity_`
+- `com.shopee.app.ui.chat.minichat.MiniChatActivity_`
+- `com.shopee.app.ui.chat2.block.BlockedUserActivity_`
+- `com.shopee.app.ui.chat2.buy.BuyProductSelectActivity_`
+- `com.shopee.app.ui.chat2.chathistory.ChatHistoryActivity_`
+- `com.shopee.app.ui.chat2.livestream.ChatLivestreamSessionActivity_`
+- `com.shopee.app.ui.chat2.mediabrowser.ChatMediaBrowserActivity_`
+- `com.shopee.app.ui.chat2.order.OrderSelectActivity_`
+- `com.shopee.app.ui.chat2.order.singletab.OrderSingleTabActivity_`
+- `com.shopee.app.ui.chat2.rrorder.RREligibleOrdersActivity_`
+- `com.shopee.app.ui.chat2.search2.ChatGenericSearchActivity_`
+- `com.shopee.app.ui.cookie.view.v2.CookiePrefsPopupV2Activity_`
+- `com.shopee.app.ui.customer.list.MyCustomerActivity_`
+- `com.shopee.app.ui.customer.order.CustomerOrdersActivity_`
+- `com.shopee.app.ui.drawer.DrawerActivity`
+- `com.shopee.app.ui.filepreview.FilePreviewActivity_`
+- `com.shopee.app.ui.floatingbubble.StartNativeFloatingBubbleActivity`
+- `com.shopee.app.ui.follow.following.recommend.RecommendFriendsActivity_`
+- `com.shopee.app.ui.gallery.GalleryActivity_`
+- `com.shopee.app.ui.gallery.GalleryBrowserActivity_`
+- `com.shopee.app.ui.gallery.instagram.InstagramGalleryActivity_`
+- `com.shopee.app.ui.home.HomeActivity_` — exported
+- `com.shopee.app.ui.home.HomeActivity2_`
+- `com.shopee.app.ui.home.native_home.template_fz.RemoteTagSelectionActivity` — exported
+- `com.shopee.app.ui.image.crop.CropActivity_`
+- `com.shopee.app.ui.image.editor.ImageEditorActivity_`
+- `com.shopee.app.ui.image.icimage.IcImagePreviewActivity_`
+- `com.shopee.app.ui.image.ImageBrowserActivity_`
+- `com.shopee.app.ui.image.SearchPreviewActivity_`
+- `com.shopee.app.ui.income.MyIncomeActivity_`
+- `com.shopee.app.ui.inspect.TranslationInspectActivity`
+- `com.shopee.app.ui.maps.BBMapLocationActivity`
+- `com.shopee.app.ui.myaccount.EmailSetActivity_`
+- `com.shopee.app.ui.myaccount.logout.LogoutProxyActivity`
+- `com.shopee.app.ui.myaccount.MyAccountActivity_`
+- `com.shopee.app.ui.myaccount.PhoneSettings.PhoneSettingsActivity_`
+- `com.shopee.app.ui.myaccount.SocialAccounts.SocialAccountsActivity_`
+- `com.shopee.app.ui.notification.actionbox.ActionBoxActivity`
+- `com.shopee.app.ui.notification.actionbox.ActionBoxActivity_`
+- `com.shopee.app.ui.notification.activity.ActivityActivity_`
+- `com.shopee.app.ui.notification.setting.NotificationBatchActivity_`
+- `com.shopee.app.ui.notification.setting.notificationsound.NotificationSoundsActivity_`
+- `com.shopee.app.ui.photo.PhotoProxyActivity_`
+- `com.shopee.app.ui.product.add.FacebookPageActivity_`
+- `com.shopee.app.ui.product.newsearch.SearchTabActivity_`
+- `com.shopee.app.ui.product.twitter.TwitterAuthPage_`
+- `com.shopee.app.ui.proxy.CustomTabProxyActivity`
+- `com.shopee.app.ui.proxy.GooglePaymentProxyActivity` — exported
+- `com.shopee.app.ui.proxy.ProxyActivity` — exported
+- `com.shopee.app.ui.scanner.ScannerActivity_`
+- `com.shopee.app.ui.search.ImageSearchProxyActivity_`
+- `com.shopee.app.ui.search.RnImageSearchProxyActivity` — exported
+- `com.shopee.app.ui.setting.about.AboutActivity`
+- `com.shopee.app.ui.setting.about.dynamictranslation.DynamicTranslationResourceVersionsActivity_`
+- `com.shopee.app.ui.setting.about.pfb.DREAssetsInfoActivity`
+- `com.shopee.app.ui.setting.about.pfb.DREPFBInfoActivity`
+- `com.shopee.app.ui.setting.about.sharelog.ShareLogActivity`
+- `com.shopee.app.ui.setting.deviceinfo.DeviceInfoActivity`
+- `com.shopee.app.ui.setting.emailnotification.EmailNotificationActivity_`
+- `com.shopee.app.ui.setting.FontSelectionActivity_`
+- `com.shopee.app.ui.setting.ForbiddenZone.aptlog.LogFileIntegratedShareActivity`
+- `com.shopee.app.ui.setting.ForbiddenZone.aptlog.LogListActivity_`
+- `com.shopee.app.ui.setting.ForbiddenZone.chat.ChatForbiddenZoneActivity`
+- `com.shopee.app.ui.setting.ForbiddenZone.chat.views.ChatCollectionActivity`
+- `com.shopee.app.ui.setting.ForbiddenZone.network.view.CustomCookieManagerForbiddenZoneActivity_`
+- `com.shopee.app.ui.setting.privacy.PrivacyActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.order.SAOrderListActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.product.SAProductSelectionActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity_`
+- `com.shopee.app.ui.switchaccount.SwitchAccountActivity_`
+- `com.shopee.app.ui.tutorial.LanguageInitActivity_`
+- `com.shopee.app.ui.tutorial.TutorialActivity_`
+- `com.shopee.app.ui.video.trim.VideoTrimActivity_`
+- `com.shopee.app.ui.video.VideoViewerActivity_`
+- `com.shopee.app.ui.webview.simpleweb.SimpleWebPageActivity_`
+- `com.shopee.app.ui.webview.WebPageActivity_`
+- `com.shopee.app.util.youtube.OpenYouTubePlayerActivity`
+- `com.shopee.app.web2.WebPageActivity2_`
+- `com.shopee.bke.base.sdk.imagepicker.DBCompactImageCropActivity`
+- `com.shopee.bke.base.sdk.PreLoginActivity`
+- `com.shopee.bke.base.sdk.router.ProxyActivity`
+- `com.shopee.bke.base.sdk.webview.SeabankWebActivity`
+- `com.shopee.bke.biz.auth.videoauth.ekyc.AddressProofActivity`
+- `com.shopee.bke.biz.auth.videoauth.ekyc.KtpCameraActivity`
+- `com.shopee.bke.biz.user.rn.module.imagepicker.DBCompactImageCropActivity`
+- `com.shopee.bke.biz.user.rn.module.qrcode.QRImageCropActivity`
+- `com.shopee.bke.biz.user.rn.module.qrcode.QRImageGridActivity`
+- `com.shopee.bke.biz.user.ui.CustomerServiceBeginActivity`
+- `com.shopee.bke.biz.user.ui.CustomerServiceCallActivity`
+- `com.shopee.bke.biz.user.ui.FacialUserInfoActivity`
+- `com.shopee.bke.biz.user.ui.FacialVerificationActivity`
+- `com.shopee.bke.biz.user.ui.LoginActivity`
+- `com.shopee.bke.biz.user.ui.PasswordActivity`
+- `com.shopee.bke.biz.user.ui.PdfActivity`
+- `com.shopee.bke.biz.user.ui.PhoneNumActivity`
+- `com.shopee.bke.biz.user.ui.RegisterActivity`
+- `com.shopee.bke.biz.user.ui.RiskDetectedActivity`
+- `com.shopee.bke.biz.user.ui.SetPwdActivity`
+- `com.shopee.bke.biz.user.ui.VerifyCodeActivity`
+- `com.shopee.bke.biz.user.ui.VerifyNikDobActivity`
+- `com.shopee.bke.biz.user.ui.VerifyPinCodeActivity`
+- `com.shopee.bke.lib.media.activity.CameraActivity`
+- `com.shopee.bke.lib.media.activity.ImageCropActivity`
+- `com.shopee.bke.lib.media.activity.ImageGridActivity`
+- `com.shopee.chat.sdk.ui.chatroom.minichat.MiniBizChatActivity`
+- `com.shopee.chat.sdk.ui.image.ImageBrowserActivity`
+- `com.shopee.demoluban.portal.block.BlockTestActivity` — exported
+- `com.shopee.demoluban.portal.oom.leakmaker.ActivityLeakMaker$LeakedActivity`
+- `com.shopee.halfpdp.HalfPdpActivity`
+- `com.shopee.internetcall.nativefloatingbubble.StartNativeFloatingBubbleActivity`
+- `com.shopee.live.livestreaming.anchor.LiveStreamingAnchorActivityV2`
+- `com.shopee.live.livestreaming.anchor.voucher.vouchermanager.AddVoucherActivity`
+- `com.shopee.live.livestreaming.audience.activity.LiveStreamingAudienceActivity`
+- `com.shopee.live.livestreaming.audience.activity.LiveStreamingAudienceActivityV2`
+- `com.shopee.live.livestreaming.audience.activity.LiveStreamingReplayActivity`
+- `com.shopee.live.livestreaming.feature.product.clip.ClipErrorPageActivity`
+- `com.shopee.livechat.chatcore.view.ProxyActivity`
+- `com.shopee.luban.module.focuswindow.server.LuBanActivity` — exported, process=@string/core
+- `com.shopee.luban.module.focuswindow.server.LuBanActivity12` — exported, process=@string/core
+- `com.shopee.luban.module.focuswindow.server.LuBanActivityNew` — exported, process=@string/core
+- `com.shopee.luban.module.focuswindow.server.MoveTaskToBackActivity` — exported, process=@string/core
+- `com.shopee.network.monitor.NetworkMonitorActivity`
+- `com.shopee.network.monitor.TcpMonitorActivity`
+- `com.shopee.pluginaccount.socialmedia.line.LineAuthProxyActivity`
+- `com.shopee.pluginaccount.socialmedia.line.LineReAuthActivity`
+- `com.shopee.pluginaccount.ui.changepassword.checkpassword.CheckPasswordActivity`
+- `com.shopee.pluginaccount.ui.changepassword.IsAuthProxyActivity`
+- `com.shopee.pluginaccount.ui.changepassword.mailsetting.MailSettingActivity`
+- `com.shopee.pluginaccount.ui.changepassword.phoneask.PhoneAskActivity`
+- `com.shopee.pluginaccount.ui.changepassword.phoneverify.PhoneVerifyActivity`
+- `com.shopee.pluginaccount.ui.changepassword.setnewpassword.SetNewPasswordActivity`
+- `com.shopee.pluginaccount.ui.editprofile.bio.EditProfileBioActivity`
+- `com.shopee.pluginaccount.ui.editprofile.EditProfileActivity`
+- `com.shopee.pluginaccount.ui.editprofile.identity.IdentityInformationActivity`
+- `com.shopee.pluginaccount.ui.editprofile.nickname.EditNicknameActivity`
+- `com.shopee.pluginaccount.ui.editprofile.username.EditUsernameActivity`
+- `com.shopee.pluginaccount.ui.editprofile.username.EditUsernameProxyActivity`
+- `com.shopee.pluginaccount.ui.editprofile.username.v2.EditUsernameActivity`
+- `com.shopee.pluginaccount.ui.setting.language.LanguageSettingActivity`
+- `com.shopee.pluginaccount.ui.socialaccounts.facebookpartnership.FacebookPartnershipActivity`
+- `com.shopee.pluginaccount.ui.socialaccounts.SocialAccountsActivity`
+- `com.shopee.react.sdk.activity.ReactActivity`
+- `com.shopee.react.sdk.activity.ReactTransparentActivity`
+- `com.shopee.react.sdkv2.activity.ReactActivity`
+- `com.shopee.react.sdkv2.activity.ReactTransparentActivity`
+- `com.shopee.shopeepaysdk.auth.biometric.core.system.biometric.BiometricEmptyActivity`
+- `com.shopee.shopeepaysdk.auth.password.ui.ExceptionActivity`
+- `com.shopee.shopeepaysdk.auth.password.ui.forgetpp.ForgetPasswordActivity`
+- `com.shopee.shopeepaysdk.auth.password.ui.updatepp.UpdatePasswordActivity`
+- `com.shopee.shopeepaysdk.auth.shpssdk.ui.AntiScamActivity`
+- `com.shopee.shopeepaysdk.auth.ui.BiometricGuideActivity`
+- `com.shopee.sz.log.ErrorInfoActivity`
+- `com.shopee.sz.luckyvideo.importer.SyncInsActivity`
+- `com.shopee.sz.luckyvideo.interactivetext.mention.MentionActivity`
+- `com.shopee.sz.luckyvideo.mergepage.MergePageActivity`
+- `com.shopee.sz.luckyvideo.nativeplayer.activity.NativePlayerActivity`
+- `com.shopee.sz.luckyvideo.publishvideo.preview.PreviewVideoActivity`
+- `com.shopee.sz.luckyvideo.publishvideo.PublishVideoActivity`
+- `com.shopee.sz.mediasdk.aiposter.SSZMediaAiProductImageBackgroundActivity`
+- `com.shopee.sz.mediasdk.album.preview.activity.SSZBasePreviewActivity`
+- `com.shopee.sz.mediasdk.album.preview.chat.SSZChatPreviewActivity`
+- `com.shopee.sz.mediasdk.album.preview.template.oneclip.SSZTemplateOneClipPreviewActivity`
+- `com.shopee.sz.mediasdk.album.preview.template.SSZTemplatePreviewActivity`
+- `com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaChooseCoverActivity2`
+- `com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaCoverEditActivity`
+- `com.shopee.sz.mediasdk.draftbox.ui.SSZDraftMultipleEditActivity`
+- `com.shopee.sz.mediasdk.draftbox.ui.SSZMediaDraftBoxActivity`
+- `com.shopee.sz.mediasdk.editpage.captions.SSZCaptionsEditActivity`
+- `com.shopee.sz.mediasdk.editpage.SSZMultipleEditActivity`
+- `com.shopee.sz.mediasdk.editpage.stickerduration.SSZMultipleStickerDurationActivity`
+- `com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerActivity`
+- `com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerNewActivity`
+- `com.shopee.sz.mediasdk.effects.multiple.SSZMultipleEffectActivity`
+- `com.shopee.sz.mediasdk.effects.SSZTransitionEffectsActivity`
+- `com.shopee.sz.mediasdk.fittingroom.crop.SSZMediaFittingRoomCropActivity`
+- `com.shopee.sz.mediasdk.fittingroom.view.SSZEditBodySizeActivity`
+- `com.shopee.sz.mediasdk.magic.SSZMagicEffectEditActivity`
+- `com.shopee.sz.mediasdk.magicedit.activity.SSZMagicEffectEditNewActivity`
+- `com.shopee.sz.mediasdk.music.SSZMusicCategoryListActivity`
+- `com.shopee.sz.mediasdk.music.SSZMusicChooseActivity`
+- `com.shopee.sz.mediasdk.music.SSZMusicListActivity`
+- `com.shopee.sz.mediasdk.productclip.activity.SSZMediaProductClipAlbumActivity`
+- `com.shopee.sz.mediasdk.productclip.activity.SSZRemotePreviewActivity`
+- `com.shopee.sz.mediasdk.productclip.SSZMediaChooseProductActivity`
+- `com.shopee.sz.mediasdk.sticker.crop.SSZMediaStickerCropActivity`
+- `com.shopee.sz.mediasdk.sticker.product.SSZMediaProductStickerAlbumActivity`
+- `com.shopee.sz.mediasdk.tryon.SSZMediaTryOnAlbumActivity`
+- `com.shopee.sz.mediasdk.tryon.SSZTryOnActivity`
+- `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumAddClipActivity`
+- `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumChoiceActivity`
+- `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumLiveCoverChoiceActivity`
+- `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumSingleChoiceActivity`
+- `com.shopee.sz.mediasdk.ui.activity.livecover.SSZMediaLiveCoverChoiceActivity`
+- `com.shopee.sz.mediasdk.ui.activity.livecover.SSZMeidaLiveCoverCropActivity`
+- `com.shopee.sz.mediasdk.ui.activity.preview.SSZMediaTemplateFullscreenPreviewActivity`
+- `com.shopee.sz.mediasdk.ui.activity.preview.SSZNewMediaPreviewActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaChooseCoverActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaEditActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaStickerDurationActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateAlbumActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateOneClipAlbumActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateSwitchActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaTrimmerActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZSspTemplatePreviewActivity`
+- `com.shopee.sz.mediasdk.voiceover.SSZMediaVoiceOverActivity`
+- `com.shopee.sz.mediasdk.watchdog.MediaSdkWatchDogActivity`
+- `com.shopee.webpopup.WebPopupActivity`
+- `com.shopeepay.nfc.kyc.NfcKycDemoActivity`
+- `com.shopeepay.sppalipay.noti.AliPayNotificationProxyActivity`
+
+**service** (43)
+
+- `androidx.credentials.playservices.CredentialProviderMetadataHolder`
+- `androidx.room.MultiInstanceInvalidationService`
+- `androidx.work.impl.background.systemalarm.SystemAlarmService`
+- `androidx.work.impl.background.systemjob.SystemJobService` — exported, permission=android.permission.BIND_JOB_SERVICE
+- `androidx.work.impl.foreground.SystemForegroundService`
+- `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.auth.api.signin.RevocationBoundService` — exported, permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+- `com.google.android.gms.measurement.AppMeasurementJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.measurement.AppMeasurementService`
+- `com.google.android.gms.tagmanager.TagManagerService`
+- `com.google.android.play.core.assetpacks.AssetPackExtractionService` — exported
+- `com.google.android.play.core.assetpacks.ExtractionForegroundService`
+- `com.google.firebase.components.ComponentDiscoveryService`
+- `com.google.firebase.messaging.FirebaseMessagingService`
+- `com.google.mlkit.common.internal.MlKitComponentDiscoveryService`
+- `com.heytap.msp.push.service.CompatibleDataMessageCallbackService` — exported, permission=com.coloros.mcs.permission.SEND_MCS_MESSAGE
+- `com.heytap.msp.push.service.DataMessageCallbackService` — exported, permission=com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+- `com.huawei.agconnect.core.ServiceDiscovery`
+- `com.jakewharton.processphoenix.PhoenixService` — process=:phoenix
+- `com.shopee.app.pushnotification.fcm.ShopeeFcmMessageService` — exported
+- `com.shopee.app.react.sync.BundleSyncService`
+- `com.shopee.app.react.sync.NewBundleSyncService` — process=:sync
+- `com.shopee.app.react.sync.RNMainService`
+- `com.shopee.app.safemode.presentation.service.SafeModeService` — process=:safemode
+- `com.shopee.app.ui.floatingbubble.ActivityFloatBubbleService`
+- `com.shopee.app.ui.floatingbubble.SystemFloatBubbleService`
+- `com.shopee.app.util.datapoint.DataPointService`
+- `com.shopee.feniks.module.feniks.service.Supply` — process=@string/Supply
+- `com.shopee.feniks.module.feniks.service.Survey` — process=@string/Survey
+- `com.shopee.feniks.module.feniks.service.Switch` — process=@string/Switch
+- `com.shopee.feniks.module.feniks.service.Symbol` — process=@string/Symbol
+- `com.shopee.feniks.module.feniks.service.Syntax` — process=@string/Syntax
+- `com.shopee.internetcall.nativefloatingbubble.ActivityFloatBubbleService`
+- `com.shopee.internetcall.nativefloatingbubble.SystemFloatBubbleService`
+- `com.shopee.internetcall.webrtc.service.RTCService`
+- `com.shopee.live.livestreaming.feature.floatwindow.service.FloatVideoService`
+- `com.shopee.liveimsdk.custom.CustomIMSingleService`
+- `com.shopee.luban.module.focuswindow.server.CoreService` — process=@string/core
+- `com.shopee.shpssdk.wvvvuvww` — process=:wvvvuvww
+- `com.shopee.shpssdkbank.wvvvuvww` — process=:wvvvuvww_bank
+- `com.shopee.sz.luckyvideo.common.utils.download.VideoDownloadService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.shopee.video_player.cache.SSZDownloadService`
+
+**receiver** (29)
+
+- `androidx.profileinstaller.ProfileInstallReceiver` — exported, permission=android.permission.DUMP
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver`
+- `androidx.work.impl.background.systemalarm.RescheduleReceiver`
+- `androidx.work.impl.diagnostics.DiagnosticsReceiver` — exported, permission=android.permission.DUMP
+- `androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver`
+- `com.appsflyer.MultipleInstallBroadcastReceiver` — exported
+- `com.dieam.reactnativepushnotification.modules.RNPushNotificationBootEventReceiver` — exported
+- `com.dieam.reactnativepushnotification.modules.RNPushNotificationPublisher`
+- `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver`
+- `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver`
+- `com.google.android.gms.measurement.AppMeasurementReceiver`
+- `com.google.firebase.iid.FirebaseInstanceIdReceiver` — exported, permission=com.google.android.c2dm.permission.SEND
+- `com.shopee.addon.wacodelistener.impl.WhatsAppOtpReceiver` — exported
+- `com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationBootEventReceiver` — exported
+- `com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationPublisher`
+- `com.shopee.app.geofences.ShopeeGeofenceReceiver`
+- `com.shopee.app.ui.auth.phone.SmsOtpReceiver` — exported
+- `com.shopee.app.ui.notification.NotificationDeleteReceiver`
+- `com.shopee.app.ui.subaccount.receivers.SAToAgentFailedChatMessageBroadcastReceiver`
+- `com.shopee.app.ui.subaccount.receivers.SAToBuyerFailedChatMessageBroadcastReceiver`
+- `com.shopee.app.util.FailedMessageBroadcastReceiver`
+- `com.shopee.app.util.ShopeeInstallReceiver` — exported
+- `com.shopee.chat.sdk.data.job.FailedBizChatMessageBroadcastReceiver`
+- `com.shopee.live.livestreaming.util.NetworkStateReceiver`
+
+**provider** (9)
+
+- `androidx.core.content.FileProvider`
+- `androidx.startup.InitializationProvider`
+- `com.facebook.FacebookContentProvider` — exported
+- `com.huawei.hms.mlsdk.common.provider.MLInitializerProvider`
+- `com.reactnativecommunity.webview.RNCWebViewFileProvider`
+- `com.reactnativecommunity.webviewv2.RNCWebViewFileProvider`
+- `com.shopee.app.startup.InitialProvider`
+- `com.shopee.shopeetracker.data.ShopeeTrackerContentProvider`
+- `ru.noties.jlatexmath.JLatexMathInitProvider`
+
+### com.shopee.shopeeseller
+
+**activity** (314)
+
+- `androidx.credentials.playservices.HiddenActivity`
+- `com.facebook.CustomTabActivity` — exported
+- `com.facebook.CustomTabMainActivity`
+- `com.facebook.FacebookActivity`
+- `com.facebook.shopee.react.devsupport.DevSettingsActivity`
+- `com.google.android.gms.auth.api.signin.internal.SignInHubActivity`
+- `com.google.android.gms.common.api.GoogleApiActivity`
+- `com.google.android.gms.tagmanager.TagManagerPreviewActivity` — exported
+- `com.google.android.play.core.common.PlayCoreDialogWrapperActivity`
+- `com.huawei.hms.hmsscankit.ScanKitActivity`
+- `com.iap.android.mppclient.container.activity.ACContainerActivity`
+- `com.iap.android.mppclient.container.activity.H5NetworkCheckActivity`
+- `com.jakewharton.processphoenix.PhoenixActivity` — process=:phoenix
+- `com.mk.eid.views.DialogActivity`
+- `com.shopee.addon.commonerrorhandler.impl.ui.IssueReportActivity`
+- `com.shopee.addon.commonerrorhandler.impl.ui.IssueReportSafeModeActivity` — process=:safemode
+- `com.shopee.addon.commonerrorhandler.impl.ui.network.NetworkTroubleShootingActivity`
+- `com.shopee.addon.printer.impl.PrinterProxyActivity`
+- `com.shopee.addon.rnfloatingbubble.view.FloatingBubblePipHostActivity`
+- `com.shopee.android.pluginchat.ui.product.ProductSelectionActivity`
+- `com.shopee.android.pluginchat.ui.setting.chatpermission.ChatPermissionActivity`
+- `com.shopee.android.pluginchat.ui.setting.chatsetting.ChatSettingActivity`
+- `com.shopee.android.pluginchat.ui.setting.messageshortcut.MessageShortcutsActivity`
+- `com.shopee.android.pluginchat.ui.setting.messageshortcut.MessageShortcutsEditActivity`
+- `com.shopee.android.pluginchat.ui.setting.shopsetting.SetAutoReplyActivity`
+- `com.shopee.app.camera.MakePhotoActivity`
+- `com.shopee.app.dre.codepush.debug.CodePushDebugActivity`
+- `com.shopee.app.dre.codepush.debug.CodePushFileOperationActivity`
+- `com.shopee.app.dre.codepush.debug.CodePushMMKVOperationActivity`
+- `com.shopee.app.dre.codepush.debug.CodePushPreferenceOperationActivity`
+- `com.shopee.app.dre.codepush.task.SafeModeDREActivity` — process=:safemode
+- `com.shopee.app.dre.DREDebugActivity`
+- `com.shopee.app.dre.DRESinglePageActivity`
+- `com.shopee.app.dre.instantmodule.biometrics.DREBiometricPromptActivity`
+- `com.shopee.app.instagram.InstagramAuthPage_`
+- `com.shopee.app.line.LineAuthProxyActivity`
+- `com.shopee.app.maintenance.ui.MaintenanceModeActivity`
+- `com.shopee.app.network.diagnosis.DiagnosisForbiddenZoneActivity`
+- `com.shopee.app.opa.presentation.ui.OpalpActivity`
+- `com.shopee.app.plugin.df.DynamicFeatureLoadingActivity_`
+- `com.shopee.app.react.NonConfigChangeReactTransparentActivity_`
+- `com.shopee.app.react.pagetrack.debug.RNTrackDebugActivity`
+- `com.shopee.app.react.ReactActivity_`
+- `com.shopee.app.react.ReactActivityV2_`
+- `com.shopee.app.react.ReactTabContainerActivity_`
+- `com.shopee.app.react.ReactTransparentActivity_`
+- `com.shopee.app.react.ReactTransparentActivityV2_`
+- `com.shopee.app.react.util.image.MediaControllerProxyActivity_`
+- `com.shopee.app.react.util.image.ReactPhotoProxyActivity_`
+- `com.shopee.app.safemode.presentation.ui.SafeModeActivity` — process=:safemode
+- `com.shopee.app.safemode.presentation.ui.SafeModeRecoverActivity` — process=:safemode
+- `com.shopee.app.safemode.presentation.ui.SafeModeResetActivity` — process=:safemode
+- `com.shopee.app.ui.auth2.alternativeauth.bind3rd.Bind3rdAccountProxyActivity_`
+- `com.shopee.app.ui.auth2.alternativeauth.entry.AlternativeAuthProxyActivity_`
+- `com.shopee.app.ui.auth2.apple.AppleAuthActivity_`
+- `com.shopee.app.ui.auth2.biometric.BiometricPromptActivity`
+- `com.shopee.app.ui.auth2.biometric.EnableBiometricActivity_`
+- `com.shopee.app.ui.auth2.biometric.enabledefault.EnableDefaultBioProxyActivity_`
+- `com.shopee.app.ui.auth2.biometric.enablepopup.EnableBiometricPopupProxyActivity_`
+- `com.shopee.app.ui.auth2.captcha.WebCaptchaPopupActivity`
+- `com.shopee.app.ui.auth2.continueauth.view.ContinueAuthActivity_`
+- `com.shopee.app.ui.auth2.delink.PhoneDelinkLoginProxyActivity_`
+- `com.shopee.app.ui.auth2.guest.redirect.SignUpAddressFlowProxyActivity_`
+- `com.shopee.app.ui.auth2.guest.signup.GuestCartSignUpActivity_`
+- `com.shopee.app.ui.auth2.ivs.IvsLoginProxyActivity_`
+- `com.shopee.app.ui.auth2.landing.AccountAuthLandingActivity_`
+- `com.shopee.app.ui.auth2.login.dynamic.DynamicReloginActivity_`
+- `com.shopee.app.ui.auth2.login.loginaccount.LoginAccountActivity_`
+- `com.shopee.app.ui.auth2.login.origin.LoginActivity_`
+- `com.shopee.app.ui.auth2.login.proxy.LoginProxyActivity`
+- `com.shopee.app.ui.auth2.login.relogin.ReloginActivity_`
+- `com.shopee.app.ui.auth2.otp.newui.VerifyOtp2Activity_`
+- `com.shopee.app.ui.auth2.otp.VerifyOtpActivity_`
+- `com.shopee.app.ui.auth2.password.reset.email.EmailPasswordSentActivity_`
+- `com.shopee.app.ui.auth2.password.reset.forgot.ForgotPasswordActivity_`
+- `com.shopee.app.ui.auth2.password.reset.ResetPasswordActivity_`
+- `com.shopee.app.ui.auth2.password.reset.ResetPasswordProxyActivity_`
+- `com.shopee.app.ui.auth2.password.set.proxy.SetPasswordProxyActivity_`
+- `com.shopee.app.ui.auth2.password.set.v0.SetPasswordV0Activity_`
+- `com.shopee.app.ui.auth2.password.set.v1.SetPasswordV1Activity_`
+- `com.shopee.app.ui.auth2.seller.selectaccount.SelectAccountActivity_`
+- `com.shopee.app.ui.auth2.seller.signuplogin.SellerSignUpLoginActivity_`
+- `com.shopee.app.ui.auth2.seller.switchaccount.SwitchAccountActivity_`
+- `com.shopee.app.ui.auth2.signup.BindThirdPartyAccountActivity_`
+- `com.shopee.app.ui.auth2.signup.existeduser.accountrecovery.AccountRecoveryExistedUserActivity_`
+- `com.shopee.app.ui.auth2.signup.existeduser.ExistedUserActivity_`
+- `com.shopee.app.ui.auth2.signup.existeduser.reclaimfailed.ReclaimPhoneFailureActivity_`
+- `com.shopee.app.ui.auth2.signup.SignUpActivity_`
+- `com.shopee.app.ui.auth2.signup2.drawer.DrawerSignupProxyActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.email.SignupWithEmailActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.firstlogin.LoginWithEmailUsernameActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.loginchain.proxy.ChainProxyActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.phone.LoginWithPhoneActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.removephone.SignupWithoutPhoneActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.shared.cancel.CancelSignUpInitActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.SignUpLoginActivity_`
+- `com.shopee.app.ui.auth2.signuplogin.username.SignUpWithUsernameActivity_`
+- `com.shopee.app.ui.auth2.thirdparty.page.VerifyThirdPartyProxyActivity_`
+- `com.shopee.app.ui.auth2.updatephone.UpdatePhoneProxyActivity_`
+- `com.shopee.app.ui.auth2.whatsapp.view.WhatsappLoginProxyActivity_`
+- `com.shopee.app.ui.bizchat.NewBizChatActivity`
+- `com.shopee.app.ui.chat.ChatActivity_`
+- `com.shopee.app.ui.chat.minichat.MiniChatActivity_`
+- `com.shopee.app.ui.chat2.block.BlockedUserActivity_`
+- `com.shopee.app.ui.chat2.buy.BuyProductSelectActivity_`
+- `com.shopee.app.ui.chat2.chathistory.ChatHistoryActivity_`
+- `com.shopee.app.ui.chat2.livestream.ChatLivestreamSessionActivity_`
+- `com.shopee.app.ui.chat2.mediabrowser.ChatMediaBrowserActivity_`
+- `com.shopee.app.ui.chat2.order.OrderSelectActivity_`
+- `com.shopee.app.ui.chat2.order.singletab.OrderSingleTabActivity_`
+- `com.shopee.app.ui.chat2.rrorder.RREligibleOrdersActivity_`
+- `com.shopee.app.ui.chat2.search2.ChatGenericSearchActivity_`
+- `com.shopee.app.ui.cookie.view.v2.CookiePrefsPopupV2Activity_`
+- `com.shopee.app.ui.customer.list.MyCustomerActivity_`
+- `com.shopee.app.ui.customer.order.CustomerOrdersActivity_`
+- `com.shopee.app.ui.drawer.DrawerActivity`
+- `com.shopee.app.ui.filepreview.FilePreviewActivity_`
+- `com.shopee.app.ui.floatingbubble.StartNativeFloatingBubbleActivity`
+- `com.shopee.app.ui.follow.following.recommend.RecommendFriendsActivity_`
+- `com.shopee.app.ui.gallery.GalleryActivity_`
+- `com.shopee.app.ui.gallery.GalleryBrowserActivity_`
+- `com.shopee.app.ui.gallery.instagram.InstagramGalleryActivity_`
+- `com.shopee.app.ui.home.HomeActivity_` — exported
+- `com.shopee.app.ui.home.HomeActivity2_`
+- `com.shopee.app.ui.home.native_home.template_fz.RemoteTagSelectionActivity` — exported
+- `com.shopee.app.ui.image.crop.CropActivity_`
+- `com.shopee.app.ui.image.editor.ImageEditorActivity_`
+- `com.shopee.app.ui.image.icimage.IcImagePreviewActivity_`
+- `com.shopee.app.ui.image.ImageBrowserActivity_`
+- `com.shopee.app.ui.image.SearchPreviewActivity_`
+- `com.shopee.app.ui.income.MyIncomeActivity_`
+- `com.shopee.app.ui.inspect.TranslationInspectActivity`
+- `com.shopee.app.ui.maps.BBMapLocationActivity`
+- `com.shopee.app.ui.myaccount.EmailSetActivity_`
+- `com.shopee.app.ui.myaccount.logout.LogoutProxyActivity`
+- `com.shopee.app.ui.myaccount.MyAccountActivity_`
+- `com.shopee.app.ui.myaccount.PhoneSettings.PhoneSettingsActivity_`
+- `com.shopee.app.ui.myaccount.SocialAccounts.SocialAccountsActivity_`
+- `com.shopee.app.ui.notification.actionbox.ActionBoxActivity`
+- `com.shopee.app.ui.notification.actionbox.ActionBoxActivity_`
+- `com.shopee.app.ui.notification.activity.ActivityActivity_`
+- `com.shopee.app.ui.notification.setting.NotificationBatchActivity_`
+- `com.shopee.app.ui.notification.setting.notificationsound.NotificationSoundsActivity_`
+- `com.shopee.app.ui.photo.PhotoProxyActivity_`
+- `com.shopee.app.ui.product.add.FacebookPageActivity_`
+- `com.shopee.app.ui.product.newsearch.SearchTabActivity_`
+- `com.shopee.app.ui.product.twitter.TwitterAuthPage_`
+- `com.shopee.app.ui.proxy.CustomTabProxyActivity`
+- `com.shopee.app.ui.proxy.GooglePaymentProxyActivity` — exported
+- `com.shopee.app.ui.proxy.ProxyActivity` — exported
+- `com.shopee.app.ui.scanner.ScannerActivity_`
+- `com.shopee.app.ui.search.ImageSearchProxyActivity_`
+- `com.shopee.app.ui.search.RnImageSearchProxyActivity` — exported
+- `com.shopee.app.ui.setting.about.AboutActivity`
+- `com.shopee.app.ui.setting.about.dynamictranslation.DynamicTranslationResourceVersionsActivity_`
+- `com.shopee.app.ui.setting.about.pfb.DREAssetsInfoActivity`
+- `com.shopee.app.ui.setting.about.pfb.DREPFBInfoActivity`
+- `com.shopee.app.ui.setting.about.sharelog.ShareLogActivity`
+- `com.shopee.app.ui.setting.deviceinfo.DeviceInfoActivity`
+- `com.shopee.app.ui.setting.emailnotification.EmailNotificationActivity_`
+- `com.shopee.app.ui.setting.FontSelectionActivity_`
+- `com.shopee.app.ui.setting.ForbiddenZone.aptlog.LogFileIntegratedShareActivity`
+- `com.shopee.app.ui.setting.ForbiddenZone.aptlog.LogListActivity_`
+- `com.shopee.app.ui.setting.ForbiddenZone.chat.ChatForbiddenZoneActivity`
+- `com.shopee.app.ui.setting.ForbiddenZone.chat.views.ChatCollectionActivity`
+- `com.shopee.app.ui.setting.ForbiddenZone.network.view.CustomCookieManagerForbiddenZoneActivity_`
+- `com.shopee.app.ui.setting.privacy.PrivacyActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.order.SAOrderListActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.product.SAProductSelectionActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity_`
+- `com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity_`
+- `com.shopee.app.ui.switchaccount.SwitchAccountActivity_`
+- `com.shopee.app.ui.tutorial.LanguageInitActivity_`
+- `com.shopee.app.ui.tutorial.TutorialActivity_`
+- `com.shopee.app.ui.video.trim.VideoTrimActivity_`
+- `com.shopee.app.ui.video.VideoViewerActivity_`
+- `com.shopee.app.ui.webview.simpleweb.SimpleWebPageActivity_`
+- `com.shopee.app.ui.webview.WebPageActivity_`
+- `com.shopee.app.util.youtube.OpenYouTubePlayerActivity`
+- `com.shopee.app.web2.WebPageActivity2_`
+- `com.shopee.bke.base.sdk.imagepicker.DBCompactImageCropActivity`
+- `com.shopee.bke.base.sdk.PreLoginActivity`
+- `com.shopee.bke.base.sdk.router.ProxyActivity`
+- `com.shopee.bke.base.sdk.webview.SeabankWebActivity`
+- `com.shopee.bke.biz.auth.videoauth.ekyc.AddressProofActivity`
+- `com.shopee.bke.biz.auth.videoauth.ekyc.KtpCameraActivity`
+- `com.shopee.bke.biz.user.rn.module.imagepicker.DBCompactImageCropActivity`
+- `com.shopee.bke.biz.user.rn.module.qrcode.QRImageCropActivity`
+- `com.shopee.bke.biz.user.rn.module.qrcode.QRImageGridActivity`
+- `com.shopee.bke.biz.user.ui.CustomerServiceBeginActivity`
+- `com.shopee.bke.biz.user.ui.CustomerServiceCallActivity`
+- `com.shopee.bke.biz.user.ui.FacialUserInfoActivity`
+- `com.shopee.bke.biz.user.ui.FacialVerificationActivity`
+- `com.shopee.bke.biz.user.ui.LoginActivity`
+- `com.shopee.bke.biz.user.ui.PasswordActivity`
+- `com.shopee.bke.biz.user.ui.PdfActivity`
+- `com.shopee.bke.biz.user.ui.PhoneNumActivity`
+- `com.shopee.bke.biz.user.ui.RegisterActivity`
+- `com.shopee.bke.biz.user.ui.RiskDetectedActivity`
+- `com.shopee.bke.biz.user.ui.SetPwdActivity`
+- `com.shopee.bke.biz.user.ui.VerifyCodeActivity`
+- `com.shopee.bke.biz.user.ui.VerifyNikDobActivity`
+- `com.shopee.bke.biz.user.ui.VerifyPinCodeActivity`
+- `com.shopee.bke.lib.media.activity.CameraActivity`
+- `com.shopee.bke.lib.media.activity.ImageCropActivity`
+- `com.shopee.bke.lib.media.activity.ImageGridActivity`
+- `com.shopee.chat.sdk.ui.chatroom.minichat.MiniBizChatActivity`
+- `com.shopee.chat.sdk.ui.image.ImageBrowserActivity`
+- `com.shopee.demoluban.portal.block.BlockTestActivity` — exported
+- `com.shopee.demoluban.portal.oom.leakmaker.ActivityLeakMaker$LeakedActivity`
+- `com.shopee.halfpdp.HalfPdpActivity`
+- `com.shopee.internetcall.nativefloatingbubble.StartNativeFloatingBubbleActivity`
+- `com.shopee.live.livestreaming.anchor.LiveStreamingAnchorActivityV2`
+- `com.shopee.live.livestreaming.anchor.voucher.vouchermanager.AddVoucherActivity`
+- `com.shopee.live.livestreaming.audience.activity.LiveStreamingAudienceActivity`
+- `com.shopee.live.livestreaming.audience.activity.LiveStreamingAudienceActivityV2`
+- `com.shopee.live.livestreaming.audience.activity.LiveStreamingReplayActivity`
+- `com.shopee.live.livestreaming.feature.product.clip.ClipErrorPageActivity`
+- `com.shopee.livechat.chatcore.view.ProxyActivity`
+- `com.shopee.luban.module.focuswindow.server.LuBanActivity` — exported, process=@string/core
+- `com.shopee.luban.module.focuswindow.server.LuBanActivity12` — exported, process=@string/core
+- `com.shopee.luban.module.focuswindow.server.LuBanActivityNew` — exported, process=@string/core
+- `com.shopee.luban.module.focuswindow.server.MoveTaskToBackActivity` — exported, process=@string/core
+- `com.shopee.network.monitor.NetworkMonitorActivity`
+- `com.shopee.network.monitor.TcpMonitorActivity`
+- `com.shopee.pluginaccount.socialmedia.line.LineAuthProxyActivity`
+- `com.shopee.pluginaccount.socialmedia.line.LineReAuthActivity`
+- `com.shopee.pluginaccount.ui.changepassword.checkpassword.CheckPasswordActivity`
+- `com.shopee.pluginaccount.ui.changepassword.IsAuthProxyActivity`
+- `com.shopee.pluginaccount.ui.changepassword.mailsetting.MailSettingActivity`
+- `com.shopee.pluginaccount.ui.changepassword.phoneask.PhoneAskActivity`
+- `com.shopee.pluginaccount.ui.changepassword.phoneverify.PhoneVerifyActivity`
+- `com.shopee.pluginaccount.ui.changepassword.setnewpassword.SetNewPasswordActivity`
+- `com.shopee.pluginaccount.ui.editprofile.bio.EditProfileBioActivity`
+- `com.shopee.pluginaccount.ui.editprofile.EditProfileActivity`
+- `com.shopee.pluginaccount.ui.editprofile.identity.IdentityInformationActivity`
+- `com.shopee.pluginaccount.ui.editprofile.nickname.EditNicknameActivity`
+- `com.shopee.pluginaccount.ui.editprofile.username.EditUsernameActivity`
+- `com.shopee.pluginaccount.ui.editprofile.username.EditUsernameProxyActivity`
+- `com.shopee.pluginaccount.ui.editprofile.username.v2.EditUsernameActivity`
+- `com.shopee.pluginaccount.ui.setting.language.LanguageSettingActivity`
+- `com.shopee.pluginaccount.ui.socialaccounts.facebookpartnership.FacebookPartnershipActivity`
+- `com.shopee.pluginaccount.ui.socialaccounts.SocialAccountsActivity`
+- `com.shopee.react.sdk.activity.ReactActivity`
+- `com.shopee.react.sdk.activity.ReactTransparentActivity`
+- `com.shopee.react.sdkv2.activity.ReactActivity`
+- `com.shopee.react.sdkv2.activity.ReactTransparentActivity`
+- `com.shopee.shopeepaysdk.auth.biometric.core.system.biometric.BiometricEmptyActivity`
+- `com.shopee.shopeepaysdk.auth.password.ui.ExceptionActivity`
+- `com.shopee.shopeepaysdk.auth.password.ui.forgetpp.ForgetPasswordActivity`
+- `com.shopee.shopeepaysdk.auth.password.ui.updatepp.UpdatePasswordActivity`
+- `com.shopee.shopeepaysdk.auth.shpssdk.ui.AntiScamActivity`
+- `com.shopee.shopeepaysdk.auth.ui.BiometricGuideActivity`
+- `com.shopee.sz.log.ErrorInfoActivity`
+- `com.shopee.sz.luckyvideo.importer.SyncInsActivity`
+- `com.shopee.sz.luckyvideo.interactivetext.mention.MentionActivity`
+- `com.shopee.sz.luckyvideo.mergepage.MergePageActivity`
+- `com.shopee.sz.luckyvideo.nativeplayer.activity.NativePlayerActivity`
+- `com.shopee.sz.luckyvideo.publishvideo.preview.PreviewVideoActivity`
+- `com.shopee.sz.luckyvideo.publishvideo.PublishVideoActivity`
+- `com.shopee.sz.mediasdk.aiposter.SSZMediaAiProductImageBackgroundActivity`
+- `com.shopee.sz.mediasdk.album.preview.activity.SSZBasePreviewActivity`
+- `com.shopee.sz.mediasdk.album.preview.chat.SSZChatPreviewActivity`
+- `com.shopee.sz.mediasdk.album.preview.template.oneclip.SSZTemplateOneClipPreviewActivity`
+- `com.shopee.sz.mediasdk.album.preview.template.SSZTemplatePreviewActivity`
+- `com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaChooseCoverActivity2`
+- `com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaCoverEditActivity`
+- `com.shopee.sz.mediasdk.draftbox.ui.SSZDraftMultipleEditActivity`
+- `com.shopee.sz.mediasdk.draftbox.ui.SSZMediaDraftBoxActivity`
+- `com.shopee.sz.mediasdk.editpage.captions.SSZCaptionsEditActivity`
+- `com.shopee.sz.mediasdk.editpage.SSZMultipleEditActivity`
+- `com.shopee.sz.mediasdk.editpage.stickerduration.SSZMultipleStickerDurationActivity`
+- `com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerActivity`
+- `com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerNewActivity`
+- `com.shopee.sz.mediasdk.effects.multiple.SSZMultipleEffectActivity`
+- `com.shopee.sz.mediasdk.effects.SSZTransitionEffectsActivity`
+- `com.shopee.sz.mediasdk.fittingroom.crop.SSZMediaFittingRoomCropActivity`
+- `com.shopee.sz.mediasdk.fittingroom.view.SSZEditBodySizeActivity`
+- `com.shopee.sz.mediasdk.magic.SSZMagicEffectEditActivity`
+- `com.shopee.sz.mediasdk.magicedit.activity.SSZMagicEffectEditNewActivity`
+- `com.shopee.sz.mediasdk.music.SSZMusicCategoryListActivity`
+- `com.shopee.sz.mediasdk.music.SSZMusicChooseActivity`
+- `com.shopee.sz.mediasdk.music.SSZMusicListActivity`
+- `com.shopee.sz.mediasdk.productclip.activity.SSZMediaProductClipAlbumActivity`
+- `com.shopee.sz.mediasdk.productclip.activity.SSZRemotePreviewActivity`
+- `com.shopee.sz.mediasdk.productclip.SSZMediaChooseProductActivity`
+- `com.shopee.sz.mediasdk.sticker.crop.SSZMediaStickerCropActivity`
+- `com.shopee.sz.mediasdk.sticker.product.SSZMediaProductStickerAlbumActivity`
+- `com.shopee.sz.mediasdk.tryon.SSZMediaTryOnAlbumActivity`
+- `com.shopee.sz.mediasdk.tryon.SSZTryOnActivity`
+- `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumAddClipActivity`
+- `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumChoiceActivity`
+- `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumLiveCoverChoiceActivity`
+- `com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumSingleChoiceActivity`
+- `com.shopee.sz.mediasdk.ui.activity.livecover.SSZMediaLiveCoverChoiceActivity`
+- `com.shopee.sz.mediasdk.ui.activity.livecover.SSZMeidaLiveCoverCropActivity`
+- `com.shopee.sz.mediasdk.ui.activity.preview.SSZMediaTemplateFullscreenPreviewActivity`
+- `com.shopee.sz.mediasdk.ui.activity.preview.SSZNewMediaPreviewActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaChooseCoverActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaEditActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaStickerDurationActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateAlbumActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateOneClipAlbumActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateSwitchActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZMediaTrimmerActivity`
+- `com.shopee.sz.mediasdk.ui.activity.SSZSspTemplatePreviewActivity`
+- `com.shopee.sz.mediasdk.voiceover.SSZMediaVoiceOverActivity`
+- `com.shopee.sz.mediasdk.watchdog.MediaSdkWatchDogActivity`
+- `com.shopee.webpopup.WebPopupActivity`
+- `com.shopeepay.nfc.kyc.NfcKycDemoActivity`
+- `com.shopeepay.sppalipay.noti.AliPayNotificationProxyActivity`
+
+**service** (43)
+
+- `androidx.credentials.playservices.CredentialProviderMetadataHolder`
+- `androidx.room.MultiInstanceInvalidationService`
+- `androidx.work.impl.background.systemalarm.SystemAlarmService`
+- `androidx.work.impl.background.systemjob.SystemJobService` — exported, permission=android.permission.BIND_JOB_SERVICE
+- `androidx.work.impl.foreground.SystemForegroundService`
+- `com.google.android.datatransport.runtime.backends.TransportBackendDiscovery`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.auth.api.signin.RevocationBoundService` — exported, permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+- `com.google.android.gms.measurement.AppMeasurementJobService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.google.android.gms.measurement.AppMeasurementService`
+- `com.google.android.gms.tagmanager.TagManagerService`
+- `com.google.android.play.core.assetpacks.AssetPackExtractionService` — exported
+- `com.google.android.play.core.assetpacks.ExtractionForegroundService`
+- `com.google.firebase.components.ComponentDiscoveryService`
+- `com.google.firebase.messaging.FirebaseMessagingService`
+- `com.google.mlkit.common.internal.MlKitComponentDiscoveryService`
+- `com.heytap.msp.push.service.CompatibleDataMessageCallbackService` — exported, permission=com.coloros.mcs.permission.SEND_MCS_MESSAGE
+- `com.heytap.msp.push.service.DataMessageCallbackService` — exported, permission=com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+- `com.huawei.agconnect.core.ServiceDiscovery`
+- `com.jakewharton.processphoenix.PhoenixService` — process=:phoenix
+- `com.shopee.app.pushnotification.fcm.ShopeeFcmMessageService` — exported
+- `com.shopee.app.react.sync.BundleSyncService`
+- `com.shopee.app.react.sync.NewBundleSyncService` — process=:sync
+- `com.shopee.app.react.sync.RNMainService`
+- `com.shopee.app.safemode.presentation.service.SafeModeService` — process=:safemode
+- `com.shopee.app.ui.floatingbubble.ActivityFloatBubbleService`
+- `com.shopee.app.ui.floatingbubble.SystemFloatBubbleService`
+- `com.shopee.app.util.datapoint.DataPointService`
+- `com.shopee.feniks.module.feniks.service.Supply` — process=@string/Supply
+- `com.shopee.feniks.module.feniks.service.Survey` — process=@string/Survey
+- `com.shopee.feniks.module.feniks.service.Switch` — process=@string/Switch
+- `com.shopee.feniks.module.feniks.service.Symbol` — process=@string/Symbol
+- `com.shopee.feniks.module.feniks.service.Syntax` — process=@string/Syntax
+- `com.shopee.internetcall.nativefloatingbubble.ActivityFloatBubbleService`
+- `com.shopee.internetcall.nativefloatingbubble.SystemFloatBubbleService`
+- `com.shopee.internetcall.webrtc.service.RTCService`
+- `com.shopee.live.livestreaming.feature.floatwindow.service.FloatVideoService`
+- `com.shopee.liveimsdk.custom.CustomIMSingleService`
+- `com.shopee.luban.module.focuswindow.server.CoreService` — process=@string/core
+- `com.shopee.shpssdk.wvvvuvww` — process=:wvvvuvww
+- `com.shopee.shpssdkbank.wvvvuvww` — process=:wvvvuvww_bank
+- `com.shopee.sz.luckyvideo.common.utils.download.VideoDownloadService` — permission=android.permission.BIND_JOB_SERVICE
+- `com.shopee.video_player.cache.SSZDownloadService`
+
+**receiver** (29)
+
+- `androidx.profileinstaller.ProfileInstallReceiver` — exported, permission=android.permission.DUMP
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy`
+- `androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver`
+- `androidx.work.impl.background.systemalarm.RescheduleReceiver`
+- `androidx.work.impl.diagnostics.DiagnosticsReceiver` — exported, permission=android.permission.DUMP
+- `androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver`
+- `com.appsflyer.MultipleInstallBroadcastReceiver` — exported
+- `com.dieam.reactnativepushnotification.modules.RNPushNotificationBootEventReceiver` — exported
+- `com.dieam.reactnativepushnotification.modules.RNPushNotificationPublisher`
+- `com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver`
+- `com.facebook.CurrentAccessTokenExpirationBroadcastReceiver`
+- `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver`
+- `com.google.android.gms.measurement.AppMeasurementReceiver`
+- `com.google.firebase.iid.FirebaseInstanceIdReceiver` — exported, permission=com.google.android.c2dm.permission.SEND
+- `com.shopee.addon.wacodelistener.impl.WhatsAppOtpReceiver` — exported
+- `com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationBootEventReceiver` — exported
+- `com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationPublisher`
+- `com.shopee.app.geofences.ShopeeGeofenceReceiver`
+- `com.shopee.app.ui.auth.phone.SmsOtpReceiver` — exported
+- `com.shopee.app.ui.notification.NotificationDeleteReceiver`
+- `com.shopee.app.ui.subaccount.receivers.SAToAgentFailedChatMessageBroadcastReceiver`
+- `com.shopee.app.ui.subaccount.receivers.SAToBuyerFailedChatMessageBroadcastReceiver`
+- `com.shopee.app.util.FailedMessageBroadcastReceiver`
+- `com.shopee.app.util.ShopeeInstallReceiver` — exported
+- `com.shopee.chat.sdk.data.job.FailedBizChatMessageBroadcastReceiver`
+- `com.shopee.live.livestreaming.util.NetworkStateReceiver`
+
+**provider** (9)
+
+- `androidx.core.content.FileProvider`
+- `androidx.startup.InitializationProvider`
+- `com.facebook.FacebookContentProvider` — exported
+- `com.huawei.hms.mlsdk.common.provider.MLInitializerProvider`
+- `com.reactnativecommunity.webview.RNCWebViewFileProvider`
+- `com.reactnativecommunity.webviewv2.RNCWebViewFileProvider`
+- `com.shopee.app.startup.InitialProvider`
+- `com.shopee.shopeetracker.data.ShopeeTrackerContentProvider`
+- `ru.noties.jlatexmath.JLatexMathInitProvider`
+
+### config.arm64_v8a
+
+### config.mdpi
+

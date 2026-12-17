@@ -1,0 +1,928 @@
+# AndroidManifest component inventory — tokopedia-buyer
+# Generated: 2026-12-16T02:44:40.165Z
+# Source: 09-evidence/raw/tokopedia-buyer/android-package.json
+# Generator: 09-evidence/tools/extract-manifest-components.mjs
+# Package: com.tokopedia.tkpd 45.4.5
+# Scope: base APK manifest only; split APKs carry separate manifests.
+
+## Counts
+activity_total=464
+activity-alias_total=1
+service_total=74
+receiver_total=36
+provider_total=16
+activity_exported=28
+activity-alias_exported=1
+service_exported=11
+receiver_exported=11
+provider_exported=7
+activity_including_alias=465
+intent_filter_blocks=91
+
+## Application
+application.name=com.ss.android.ugc.aweme.app.host.AwemeHostApplication
+application.theme=@style/mw
+application.label=@string/kkl
+application.networkSecurityConfig=@xml/p
+application.allowBackup=true
+application.usesCleartextTraffic=true
+application.largeHeap=true
+application.extractNativeLibs=true
+application.appComponentFactory=com.ss.android.ugc.aweme.app.host.AwemeAppComponentFactory
+application.requestLegacyExternalStorage=true
+
+## Launcher activities (MAIN + LAUNCHER)
+LAUNCHER com.ss.android.ugc.aweme.splash.SplashActivity
+
+## Exported components
+ACTIVITY net.openid.appauth.RedirectUriReceiverActivity
+ACTIVITY com.ss.android.ugc.aweme.music.addtodsp.auth.RedirectUriReceiverActivity
+ACTIVITY com.ss.android.ugc.aweme.main.MainActivity
+ACTIVITY com.kakao.sdk.auth.AuthCodeHandlerActivity
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.TiktokLoginActivity
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.TiktokBindingActivity
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.benefit.bottomsheet.TiktokBindingBottomSheetActivity
+ACTIVITY com.ss.android.ugc.aweme.tkpd.arch.task.nfc.NFCHandlerActivity
+ACTIVITY com.ss.android.sdk.activity.BootstrapActivity
+ACTIVITY com.ss.android.ugc.aweme.deeplink.DeeplinkNewHookActivity
+ACTIVITY com.ss.android.ugc.tiktok.pns.privacy.setting.paprompt.ui.PaPromptContainerActivity
+ACTIVITY com.tokopedia.tokopro.openauthorize.AwemeAuthorizedActivity
+ACTIVITY com.aweme.account.login.OTLIntentHandlerActivity
+ACTIVITY com.ss.android.ugc.aweme.deeplink.DeepLinkActivityV2
+ACTIVITY com.ss.android.ugc.aweme.deeplink.AppLinkHandlerV2
+ACTIVITY com.tokopedia.loginkit.view.LoginLauncherActivity
+ACTIVITY com.ss.n_project.opensdk_tt.ui.Lemon8AuthActivity
+ACTIVITY com.ss.n_project.opensdk_tt.ui.WebAuthActivity
+ACTIVITY com.facebook.CustomTabActivity
+ACTIVITY com.airbnb.android.showkase.ui.ShowkaseBrowserActivity
+ACTIVITY com.bytedance.globalpayment.googlepayapi.PIPOPayActivity
+ACTIVITY androidx.compose.ui.tooling.PreviewActivity
+ACTIVITY com.ss.android.account.share.data.write.activity.ShareDataActivity
+ACTIVITY com.ss.android.ugc.aweme.pipo.payments.braintree.PayPalTransitionActivity
+ACTIVITY com.ss.android.ugc.aweme.pipo.payments.braintree.VenmoTransitionActivity
+ACTIVITY com.braintreepayments.api.BraintreeDeepLinkActivity
+ACTIVITY com.bytedance.pipo.checkout.sdk.internal.CheckoutActivity
+ACTIVITY com.bytedance.pipo.checkout.sdk.internal.PIManagementActivity
+ACTIVITY-ALIAS com.ss.android.ugc.aweme.splash.SplashActivity
+SERVICE com.ss.android.ugc.trill.account.TiktokAuthService
+SERVICE com.ss.android.ugc.aweme.tile.PublishTileService permission=android.permission.BIND_QUICK_SETTINGS_TILE
+SERVICE com.ss.android.ugc.aweme.tile.HotVideoTileService permission=android.permission.BIND_QUICK_SETTINGS_TILE
+SERVICE com.ss.android.message.NotifyService
+SERVICE com.ss.android.ugc.tiktok.samsungfinder.SamsungSearchTikTokBrowserService
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+SERVICE androidx.work.impl.background.systemjob.SystemJobService permission=android.permission.BIND_JOB_SERVICE
+SERVICE com.coloros.service.OppoMessageHandleService permission=com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+SERVICE com.coloros.service.CompatibleOppoMessageHandleService permission=com.coloros.mcs.permission.SEND_MCS_MESSAGE
+SERVICE com.heytap.msp.push.service.DataMessageReceivingService
+SERVICE com.ss.android.ugc.aweme.livewallpaper.AmeLiveWallpaper permission=android.permission.BIND_WALLPAPER
+RECEIVER com.tokopedia.webview.verification.util.SmsBroadcastReceiver
+RECEIVER com.ss.android.ugc.aweme.common.net.NetworkReceiver
+RECEIVER com.appsflyer.MultipleInstallBroadcastReceiver
+RECEIVER com.appsflyer.SingleInstallBroadcastReceiver
+RECEIVER com.ss.android.ugc.trill.abtest.impl.NotificationBroadcastReceiver
+RECEIVER com.ss.android.ugc.aweme.common.net.NetWorkStateReceiver
+RECEIVER com.ss.android.ugc.aweme.cubes.engage.EngageBroadcastReceiver
+RECEIVER com.ss.android.push.window.oppo.ScreenReceiver
+RECEIVER com.google.firebase.iid.FirebaseInstanceIdReceiver permission=com.google.android.c2dm.permission.SEND
+RECEIVER androidx.work.impl.diagnostics.DiagnosticsReceiver permission=android.permission.DUMP
+RECEIVER com.adm.push.ADMMessageHandler$Receiver permission=com.amazon.device.messaging.permission.SEND
+PROVIDER com.ss.android.ugc.aweme.livewallpaper.WallPaperDataProvider permission=com.tokopedia.tkpd.permission.wallpaper
+PROVIDER com.ss.android.ugc.aweme.account.provider.OneTapLoginTokenProvider
+PROVIDER com.ss.android.ugc.aweme.account.provider.AccountInfoProvider
+PROVIDER com.ss.android.ugc.aweme.lemon.TTReferrerForLemon8Provider
+PROVIDER com.facebook.FacebookContentProvider
+PROVIDER com.bytedance.preinstall.attribution.provider.PreinstallAttributionProvider permission=com.tokopedia.tkpd.permission.ATTRIBUTION_INFO
+PROVIDER com.ss.android.account.share.data.write.provider.SecShareDataProvider
+
+## Activity-alias entries
+ALIAS com.ss.android.ugc.aweme.splash.SplashActivity target=com.ss.android.ugc.aweme.main.MainActivity exported=true
+
+## All components
+ACTIVITY com.ss.android.ugc.profile.business.ur.cut.AvatarChooseActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.cut.AvatarCutActivity exported=unspecified
+ACTIVITY com.bytedance.sdk.account.OneTapLoginActivity exported=false
+ACTIVITY net.openid.appauth.RedirectUriReceiverActivity exported=true
+ACTIVITY com.ss.android.ugc.aweme.music.addtodsp.auth.RedirectUriReceiverActivity exported=true
+ACTIVITY com.ss.android.ugc.aweme.amazon.service.BwaRedirectUriReceiverActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.detail.ui.DetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.journey.NewUserJourneyActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.NewUserJourneyContainerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.main.MainActivity exported=true
+ACTIVITY com.bytedance.hybrid.spark.page.SparkActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.hybrid.impl.web.service.impl.AdWebSparkActivity exported=unspecified
+ACTIVITY com.kakao.sdk.auth.AuthCodeHandlerActivity exported=true
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.TiktokLoginActivity exported=true
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.TiktokBindingActivity exported=true
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.benefit.bottomsheet.TiktokBindingBottomSheetActivity exported=true
+ACTIVITY com.tokopedia.loginregister.tt_account_binding.view.registerphonenumber.BindingRegisterPhoneNumberActivity exported=false
+ACTIVITY com.tokopedia.loginregister.login.view.activity.LoginEmailActivity exported=false
+ACTIVITY com.tokopedia.loginregister.login.view.activity.LoginActivity exported=false
+ACTIVITY com.tokopedia.loginregister.registerinitial.view.activity.RegisterInitialActivity exported=false
+ACTIVITY com.tokopedia.loginregister.registerinitial.view.activity.RegisterEmailActivity exported=false
+ACTIVITY com.tokopedia.loginregister.redefineregisteremail.view.RedefineRegisterEmailActivity exported=false
+ACTIVITY com.tokopedia.loginregister.termprivacy.TermPrivacyActivity exported=false
+ACTIVITY com.tokopedia.loginregister.forbidden.ForbiddenActivity exported=unspecified
+ACTIVITY com.tokopedia.loginregister.managename.view.activity.AddNameActivity exported=false
+ACTIVITY com.tokopedia.loginregister.ug.diversion.view.TikTokRedirectLoginActivity exported=false
+ACTIVITY com.tokopedia.securitysetting.addphone.view.activity.AddPhoneActivity exported=false
+ACTIVITY com.tokopedia.securitysetting.addphone.view.activity.NewAddPhoneActivity exported=false
+ACTIVITY com.tokopedia.securitysetting.addpin.view.activity.PinOnboardingActivity exported=false
+ACTIVITY com.tokopedia.securitysetting.addpin.view.activity.AddPinActivity exported=false
+ACTIVITY com.tokopedia.securitysetting.addpin.view.activity.AddPinFrom2FAActivity exported=false
+ACTIVITY com.tokopedia.securitysetting.addpin.view.activity.PinCompleteActivity exported=false
+ACTIVITY com.tokopedia.securitysetting.changepin.view.activity.ChangePinActivity exported=false
+ACTIVITY com.tokopedia.managepassword.haspassword.view.activity.HasPasswordActivity exported=false
+ACTIVITY com.tokopedia.managepassword.addpassword.view.activity.AddPasswordActivity exported=false
+ACTIVITY com.tokopedia.managepassword.forgotpassword.view.activity.ForgotPasswordActivity exported=false
+ACTIVITY com.tokopedia.managepassword.ManagePasswordWebViewActivity exported=unspecified
+ACTIVITY com.tokopedia.digitalcheckout.presentation.activity.DigitalCartActivity exported=false
+ACTIVITY com.tokopedia.payment.activity.TopPayActivity exported=false
+ACTIVITY com.tokopedia.buyerorder.detail.revamp.activity.SeeInvoiceActivity exported=false
+ACTIVITY com.tokopedia.buyerorder.recharge.presentation.activity.RechargeOrderDetailActivity exported=false
+ACTIVITY com.tokopedia.webview.BaseSimpleWebViewActivity exported=false
+ACTIVITY com.tokopedia.webview.download.BaseDownloadAppLinkActivity exported=false
+ACTIVITY com.tokopedia.webview.download.BaseDownloadHtmlActivity exported=false
+ACTIVITY com.tokopedia.webview.BrowserRedirectActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.tkpd.arch.task.nfc.NFCHandlerActivity exported=true
+ACTIVITY com.tokopedia.digitalproductdetail.presentation.activity.DigitalPDPDataPlanActivity exported=false
+ACTIVITY com.tokopedia.digitalproductdetail.presentation.activity.DigitalPDPPulsaActivity exported=false
+ACTIVITY com.tokopedia.topupbills.telco.postpaid.activity.TelcoPostpaidActivity exported=false
+ACTIVITY com.tokopedia.topupbills.postpaid.TelcoPostpaidActivityStub exported=false
+ACTIVITY com.tokopedia.emoney.view.activity.EmoneyCheckBalanceActivity exported=false
+ACTIVITY com.tokopedia.rechargegeneral.presentation.activity.RechargeGeneralActivity exported=false
+ACTIVITY com.tokopedia.rechargepdpemoney.presentation.activity.EmoneyPdpActivity exported=false
+ACTIVITY com.tokopedia.vouchergame.list.view.activity.VoucherGameListActivity exported=false
+ACTIVITY com.tokopedia.vouchergame.detail.view.activity.VoucherGameDetailActivity exported=unspecified
+ACTIVITY com.tokopedia.rechargecreditcard.RechargeCCActivity exported=false
+ACTIVITY com.tokopedia.digital.home.presentation.activity.RechargeHomepageActivity exported=false
+ACTIVITY com.tokopedia.digital.home.presentation.activity.DigitalHomePageSearchActivity exported=false
+ACTIVITY com.tokopedia.digitaldynamicproductdetail.DigitalDynamicProductDetailActivity exported=false
+ACTIVITY com.tokopedia.common.topupbills.view.activity.TopupBillsSearchNumberActivity exported=unspecified
+ACTIVITY com.tokopedia.common.topupbills.favoritepage.view.activity.TopupBillsPersoSavedNumberActivity exported=unspecified
+ACTIVITY com.tokopedia.common.topupbills.favoritepage.view.activity.TopupBillsPersoFavoriteNumberActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.showcase.showcase.ShowcaseActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.showcase.mix.view.StoreMixActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.showcase.innerflow.InnerFlowActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommercelive.audience.common.playback.ECLivePlaybackActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommercelive.audience.common.videoreplay.ECLiveVideoReplayActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.anchor.fragment.EcCommentAnchorPanelActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.anchor.fragment.EcVideoAnchorPanelActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.osp.page.OrderSubmitActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.osp.payment.polling.PaymentFinishPollingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.osp.page.CombinedSkuOrderSubmitActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.osp.page.MiniOspActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.osp.payment.subpayment.SubPaymentListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.osp.page.TransparentLoadingOSPActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.pdp.ui.PdpActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.selector.EcChoosePhotoActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.pdp.sea.ui.SeaPdpActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.tokopro.pdp.TokoPdpActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.tokopro.blackpage.TokoBlackPageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.pdp.sea.blacklight.SeaPdpBlackLightActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.pdpv2.PdpV2Activity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.address.edit.AddressEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.address.edit.detail.AddressEditDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.address.map.AddressMapDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.widget.regionpicker.activity.DistrictActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.address.list.AddressListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.messagecenter.MessageCenterActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.review.gallery.ReviewGalleryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.osp.payment.bnpl.BnplMiddleActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.base.osp.payment.view.PaymentTransitionActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.tokopro.address.list.TokoAddressListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.tokopro.address.map.TokoAddressMapActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.tokopro.address.edit.TokoAddressEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.ug.trending.page.ECTrendingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.ug.trending.page.ECAuctionActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.ug.popup.view.ShopTabOverlayActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.challenge.ui.ChallengeDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.question.QuestionDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.ui.HeaderDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.ui.CropActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.ui.ProfileEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.ui.ProfileEditBioUrlActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.music.search.SearchMusicActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.music.ui.MusicDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.choosemusic.activity.ChooseMusicActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.choosemusic.activity.MusicDetailListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.music.ui.EditOriginMusicTitleActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.livewallpaper.ui.LocalLiveWallPaperActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.livewallpaper.ui.LiveWallPaperPreviewActivity exported=unspecified
+ACTIVITY com.facebook.FacebookActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.qrcode.TextQRCodeActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.notification.UserListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.trill.main.shortcut.ShortcutShootingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.trill.main.shortcut.ShortcutMessageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.trill.setting.PushSettingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.wiki.AddWikiActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.general.AnchorGeneralHybridActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.serviceplugin.AddServicePluginAnchorActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.donation.webpage.DonationWebPageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.donation.webpage.DonationWebPageDialogActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.anchor.liveevent.LiveEventSelectionActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.app.PushCameraBlurActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.setting.ui.AdSettingsActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.setting.ui.VideoAuthorizationActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.creatoredit.CreatorCaptionEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.newcreatoredit.NewCreatorCaptionEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.creatortools.videogift.VideoGiftSettingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.creatortools.videogift.VideoGiftEligibilityActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.ui.I18nHeaderDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.notification.MusNotificationDetailActivity exported=unspecified
+ACTIVITY com.tt.appbrandimpl.bdp.View.BdpTransferActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.anchor.AnchorBaseActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.app.PushLoginActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.fe.method.upload.PreviewUploadActivity exported=unspecified
+ACTIVITY com.ss.android.sdk.activity.BootstrapActivity exported=true
+ACTIVITY com.ss.android.ugc.aweme.fe.method.upload.ImageChooseUploadActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.fe.method.ImageChooseActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.bullet.BulletContainerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.bullet.SingleTaskBulletContainerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.crossplatform.activity.CrossPlatformActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.autofill.settings.AdBrowserSettingsActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.child.ChildEmptyFinishActivity exported=unspecified
+ACTIVITY com.ss.android.sdk.activity.LiveDummyActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.following.ui.FollowRelationTabActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.miniapp.RecentlyUsedMicroAppActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.miniapp.appgroup.MicroAppGroupActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.login.ui.LogoutDialogActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.im.ChatCheckLoginActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.setting.ui.BusinessAccountActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.favorites.ui.UserFavoritesActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.setting.I18nSettingManageMyAccountActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.setting.ui.PushSettingNotificationChoiceActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.setting.page.accessibility.DynamicFontSizeActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.nows.feed.caption.NowCaptionEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.profile.info.identifier.page.ProfileIdentifierActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.social.creation.mediapicker.SocialMediaPickerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.ui.TakoChatActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.otherpage.image.detail.TakoImageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.otherpage.waiting.TakoWaitingListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.otherpage.share.ui.TakoSharePageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.otherpage.languagestyle.ui.TakoLanguageStyleSettingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.otherpage.image.edit.TakoImageEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.otherpage.image.create.TakoImageCreateActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.otherpage.image.backstop.TakoImageBackstopActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.otherpage.video.TakoVideoDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.aivideo.detail.page.TakoAiVideoDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.multipletemplate.TakoTemplateActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.camera.base.TakoCameraRecordActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.tako.multipletemplate.gallery.picker.TakoGalleryPickerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.search.pages.visualsearch.landingpage.VisualSearchDetailSingleActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.homepage.msadapt.DoubleFragmentMainActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.theater.profile.AITheaterProfileActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.theater.asset.clouddraft.CameoCloudDraftListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.theater.asset.clouddraft.CameoPreviewActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.aigc.ProfileAigcIntroHostActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.aigc.ProfileAigcMainActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.utils.ProfileAvatarChoosePhotoActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.user.creator.product.hybrid.activity.AuthTransitActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.enlarge.EnlargeAvatarActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.enlarge.EnlargeAvatarOptActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.ur.camera.LiveCoverCameraActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.profile.background.ProfileBgVideoListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.profile.background.ProfileBgVideoPreviewActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.profile.business.profile.background.ProfileBgImagePreviewActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaAutoReplyEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaAutoReplyListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaMessageSettingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ba.impl.automessage.ui.activity.BaWelcomeMessageEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.creatortools.CreatorToolsActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.setting.ui.SettingContainerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.setting.verification.BlueVerificationActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.audiomode.vopclone.instantclone.InstantCloneVoiceActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.series.payment.activity.SeriesRefundConfirmationActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.series.innerfeed.activity.SeriesInnerFeedActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.feed.landscape.LandscapeFeedActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.feed.landscape.Landscape270FeedActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.search.vision.PhotoSearchActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.search.page.EcSearchActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.search.vision.record.EcTakePhotoActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.search.page.ai.EcAISearchActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.search.pages.core.ui.activity.SearchResultActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.search.pages.result.topsearch.minis.core.SearchMinisAllResultsActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.search.pages.result.livelist.core.ui.SearchLiveListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.search.pages.result.effectlist.core.ui.SearchEffectListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.mix.videodetail.MixVideoDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.mix.mixdetail.MixFeedManagerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.mix.createmix.CreatePlaylistActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.mix.editname.ChangePlaylistNameActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.mix.manageplaylist.ManagePlaylistActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.mix.editplaylist.EditPlaylistActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.feed.ui.VideoPlayActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.coverpreview.activity.NewCoverPreviewActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.lemon.postmode.ui.activity.Lemon8PostDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.shoutouts.player.ShoutoutsPlayActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.comment.photocomment.PhotoDetailActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.comment.photocomment.PhotoDetailActivityV2 exported=false
+ACTIVITY com.ss.android.ugc.aweme.comment.image.CommentImageEditActivity exported=false
+ACTIVITY com.bytedance.push.notification.PushActivity exported=false
+ACTIVITY com.ss.android.ugc.awemepushlib.ui.NotificationSettingPageAuthGuideActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.shortcut.ShortcutProxyActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.share.gif.ui.VideoShare2GifEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.share.gif.ui.VideoShare2GifPreviewActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.compliance.protection.timelock.ui.activity.TimeUnlockActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ailivephoto.AILivePhotoMiddleActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ailivephoto.AILivePhotoCreateActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.im.sdk.chat.ui.powerpage.SelectChatMsgHostActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.im.sdk.chat.ui.singleactivity.ChatShellActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.compliance.business.phl.PhlActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.compliance.business.kidsmode.KidsRelaunchPopup exported=unspecified
+ACTIVITY com.bytedance.ies.ugc.aweme.commercialize.compliance.topics.AdTopicsActivity exported=unspecified
+ACTIVITY com.bytedance.ies.ugc.aweme.commercialize.compliance.personalization.AdPersonalizationActivity exported=unspecified
+ACTIVITY com.bytedance.ies.ugc.aweme.commercialize.compliance.advertiser.AdvertiserSettingsActivity exported=unspecified
+ACTIVITY com.bytedance.ies.ugc.aweme.commercialize.compliance.subscription.SubscriptionAdPageActivity exported=unspecified
+ACTIVITY com.bytedance.ies.ugc.aweme.commercialize.compliance.subscription.adfreeuk.ui.activity.AdFreeSubscriptionContainerActivity exported=unspecified
+ACTIVITY com.bytedance.ies.ugc.aweme.commercialize.compliance.thirdparty.InteractedAdvertisersActivity exported=unspecified
+ACTIVITY com.bytedance.ies.ugc.aweme.commercialize.compliance.thirdparty.DisconnectAdvertisersActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.airemix.impl.fragment.AIRemixContainerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.interest.UpdateInterestActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.poi.uiwidget.gallery.PoiGalleryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.poi.detail.gallery.PoiGalleryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.poi.detail.dishes.PoiRecommendDishesDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.poi.uiwidget.gallery.PoiGalleryActivityForReviews exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.poi.uiwidget.gallery.reviews.PoiReviewsGalleryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.poi.uiwidget.gallery.dishes.PoiDishesGalleryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.trill.setting.VideoLanguageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.im.chatlist.impl.feature.messagerequest.ui.MessageRequestActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.im.sharepanel.impl.relations.ui.activity.RelationSelectActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.specact.mesentra.LoadingWebPageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ui.RewardAdActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.qrcode.view.ScanQRCodeActivityV2 exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.qrcode.view.QRCodePermissionActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.loginapproval.ConfirmLoginPageHostActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.org.create.OrgAccountsListHostActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.auth.ui.login.QRCodeLoginVerifyHostActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.ui.EmailConsentPageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.ui.SmsConsentPageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.reactive.ReactiveAccountActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.authorize.AuthorizeActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.authorize.AuthorizeNewActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.agegate.activity.FtcActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.agegate.activity.AccountDeletedActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.ui.MusCountryListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.auth.I18nSignUpActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.auth.I18nSignUpActivityWithNoAnimation exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.otl.BaseOTLIntentHandlerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.twostep.TwoStepAuthActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.agegate.activity.OperatorCompleteActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.v2.ui.SignUpOrLoginActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.ui.BindOrModifyPhoneActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.recover.RecoverAccountActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.v2.base.CommonFlowActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.twostep.TwoStepVerificationManagementActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.security.SecurityCheckUpActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.passkey.management.PasskeyManagementActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.passwordless.GoPasswordlessActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.verify.TransparentCodeVerificationActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.org.permissions.ManageOrgPermissionsActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.risk.notification.RiskNotificationActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.passwordless.leaked.LeakedGoPasswordlessActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.leaked.password.LeakedPasswordInboxDialogActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.login.twostep.TwoStep2046AuthActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.unbind.UnbindPhoneOrEmailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.account.pin.CreateOrManagePINActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.deeplink.RequireLoginActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.deeplink.DeeplinkNewHookActivity exported=true
+ACTIVITY com.ss.android.ugc.aweme.deeplink.UpdateTipActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ug.shortcut.ShortcutInnerPageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.tiktok.tkpdinbox.ui.inbox.InboxActivity exported=false
+ACTIVITY com.ss.android.ugc.tiktok.tkpdinbox.ui.notifi.NotificationActivity exported=false
+ACTIVITY com.ss.android.ugc.tiktok.tkpdinbox.ui.debug.TkpdInboxNetworkDebugActivity exported=false
+ACTIVITY com.ss.android.ugc.tiktok.tkpdinbox.ui.debug.TkpdInboxNetworkDebugDetailActivity exported=false
+ACTIVITY com.ss.android.ugc.tiktok.pns.ui.ScheduleDowntimeServerDrivenActivity exported=false
+ACTIVITY com.bytedance.pipo.ttpay.onboarding.TTPayOnBoardingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.utils.AppWidgetLinkProxyActivity exported=unspecified
+ACTIVITY com.bytedance.ies.ugc.aweme.commercialize.splash.show.NormalSplashAdActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.compliance.consent.termsconditions.existing.KRExistingUserTermsConsentDialog exported=unspecified
+ACTIVITY com.tokopedia.settings.homesetting.UserSettingActivity exported=false
+ACTIVITY com.tokopedia.settings.darkmode.ui.DarkModeConfigActivity exported=false
+ACTIVITY com.tokopedia.settings.accountsecurity.AccountSecurityActivity exported=false
+ACTIVITY com.tokopedia.settings.privacycenter.PrivacyCenterActivity exported=false
+ACTIVITY com.tokopedia.settings.privacycenter.ConsentWithdrawalActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.mediauploader.camera.view.activity.MediaUploaderCameraActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.mediauploader.photopreview.view.activity.MediaUploaderPhotoPreviewActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.mediauploader.gallery.view.activity.MediaUploaderGalleryActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.mediauploader.photoviewer.view.activity.MediaUploaderPhotoViewerActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.main.view.activity.EditProfileMainActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.changename.view.activity.EditProfileChangeNameActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.changebiousername.view.activity.EditProfileChangeBioUsernameActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.changegender.view.activity.EditProfileChangeGenderActivity exported=false
+ACTIVITY com.tokopedia.settings.editprofile.changebirthdate.view.activity.EditProfileChangeBirthDateActivity exported=false
+ACTIVITY com.tokopedia.settings.kyd.KydRouterActivity exported=false
+ACTIVITY com.tokopedia.settings.kyd.KydActivity exported=false
+ACTIVITY com.tokopedia.settings.kyd.addemail.KydAddEmailActivity exported=false
+ACTIVITY com.tokopedia.settings.kyd.success.KydSuccessActivity exported=false
+ACTIVITY com.tokopedia.settings.kyd.onprogress.KydOnProgressActivity exported=false
+ACTIVITY com.tokopedia.settings.notification.main.view.activity.NotificationMainActivity exported=false
+ACTIVITY com.tokopedia.settings.notification.push.view.activity.NotificationPushActivity exported=false
+ACTIVITY com.tokopedia.settings.notification.email.view.activity.NotificationEmailActivity exported=false
+ACTIVITY com.tokopedia.settings.notification.sms.view.activity.NotificationSmsActivity exported=false
+ACTIVITY com.tokopedia.settings.applanguage.TkpdAppLanguageActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.landpage.popup.AdLandingPageFullScreenActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.history.AdWebHistoryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.passkey.AdActTransitionActivity exported=unspecified
+ACTIVITY com.tokopedia.additional_check.view.activity.TwoFactorActivity exported=false
+ACTIVITY com.tokopedia.additional_check.view.activity.LinkAccountReminderActivity exported=false
+ACTIVITY com.tokopedia.additional_check.view.activity.BiometricOfferingActivity exported=false
+ACTIVITY com.tokopedia.logout.LogoutActivity exported=false
+ACTIVITY com.tokopedia.logout.ocl.OclLogoutEmptyActivity exported=false
+ACTIVITY com.tokopedia.logout.ForceLogoutDialogActivity exported=false
+ACTIVITY com.tokopedia.updateinactivephone.features.InactivePhoneActivity exported=false
+ACTIVITY com.tokopedia.updateinactivephone.features.imagepicker.InactivePhoneImagePickerActivity exported=unspecified
+ACTIVITY com.tokopedia.updateinactivephone.features.accountlist.InactivePhoneAccountListActivity exported=unspecified
+ACTIVITY com.tokopedia.updateinactivephone.features.submitnewphone.InactivePhoneSubmitDataActivity exported=unspecified
+ACTIVITY com.tokopedia.updateinactivephone.features.onboarding.regular.InactivePhoneRegularActivity exported=unspecified
+ACTIVITY com.tokopedia.updateinactivephone.features.onboarding.withpin.InactivePhoneWithPinActivity exported=unspecified
+ACTIVITY com.tokopedia.updateinactivephone.features.successpage.InactivePhoneSuccessPageActivity exported=unspecified
+ACTIVITY com.tokopedia.updateinactivephone.features.inputoldphonenumber.activity.InputOldPhoneNumberActivity exported=false
+ACTIVITY com.tokopedia.loginfingerprint.view.activity.SettingFingerprintActivity exported=false
+ACTIVITY com.tokopedia.loginfingerprint.view.activity.VerifyFingerprintActivity exported=false
+ACTIVITY com.tokopedia.loginfingerprint.view.activity.RegisterFingerprintActivity exported=false
+ACTIVITY com.tokopedia.loginfingerprint.view.activity.MainLoginFingerprintActivity exported=false
+ACTIVITY com.tokopedia.verification.otp.view.activity.VerificationActivity exported=false
+ACTIVITY com.tokopedia.verification.qrcode.view.activity.LoginByQrActivity exported=false
+ACTIVITY com.tokopedia.verification.qrcode.view.activity.LoginByQrResultActivity exported=false
+ACTIVITY com.tokopedia.chooseaccount.view.general.ChooseAccountActivity exported=false
+ACTIVITY com.tokopedia.chooseaccount.view.fingerprint.ChooseAccountFingerprintActivity exported=false
+ACTIVITY com.tokopedia.chooseaccount.view.ocl.OclChooseAccountActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.view.ProfileNaviActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.tools.chat.demo.AiChatDemoActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.pdp.PdpActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.thankyou.ThankYouActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.checkout.CheckoutActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.ordersv2.OrdersV2Activity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.ordersv2.OrdersV2OrderDetailsActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.shop.ShopActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.commercialize.ucp.impl.ui.pages.onestep.OnestepCheckoutActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.paidseries.broadcaster.before.activity.PaidSeriesAddActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.activity.AnalyticsDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.tiktok.pns.ui.ManageByParentIntermediateActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.aabplugin.core.base.view.DFInstallBlankActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.tiktok.tkpd.code.offline.creative.imagepicker.TKPDSysImagePickerActivity exported=false
+ACTIVITY com.ss.android.ugc.tiktok.tkpd.code.offline.creative.tools.TKPDDisabledCreativeActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.hybridkit.spark.TranslucentActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.download.component_api.activity.DownloadDelegateActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.CQRCodeFailActivity exported=unspecified
+ACTIVITY com.bytedance.ies.foundation.saf.shell.SafTikTokShellActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.host.TikTokHostActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.singpass.RedirectUriReceiverActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.singpass.TransparentSingPassHandleActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.epharmacy.router.EpharmacyEntryActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.ecommerce.compliance.utils.ComplianceDialogActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.pipo.auth.PipoAuthActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.verify.bio.BioVerifyTransparentActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.component.base.ui.PipoTransparentActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.foundation.activity.CommonTransparentActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.tiktok.pns.privacy.setting.paprompt.ui.PaPromptContainerActivity exported=true
+ACTIVITY com.ss.android.ugc.aweme.changeregion.ui.MusCountryListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.tiktok.report.ReportWebContainer exported=unspecified
+ACTIVITY androidx.activity.ComponentActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.rich.reward.ui.RewardAdActivity exported=false
+ACTIVITY com.tokopedia.tokopro.openauthorize.AwemeAuthorizedActivity exported=true
+ACTIVITY com.aweme.account.login.OTLIntentHandlerActivity exported=true
+ACTIVITY com.ss.android.ugc.aweme.deeplink.DeepLinkActivityV2 exported=true
+ACTIVITY com.ss.android.ugc.aweme.deeplink.AppLinkHandlerV2 exported=true
+ACTIVITY com.bytedance.android.ecommerce.ocr.view.OcrActivity exported=unspecified
+ACTIVITY com.bytedance.ies.xbridge.system.activity.GetPermissionActivity exported=unspecified
+ACTIVITY com.bytedance.ies.xbridge.base.activity.GetPermissionActivity exported=unspecified
+ACTIVITY com.bytedance.scene.ui.SceneContainerActivity exported=unspecified
+ACTIVITY com.bytedance.hybrid.spark.third.container.SparkThirdActivity exported=unspecified
+ACTIVITY com.bytedance.pipo.kyc.singpass.PipoMiddleActivity exported=unspecified
+ACTIVITY com.tokopedia.loginkit.view.LoginLauncherActivity exported=true
+ACTIVITY com.ss.n_project.opensdk_tt.ui.Lemon8AuthActivity exported=true
+ACTIVITY com.ss.n_project.opensdk_tt.ui.WebAuthActivity exported=true
+ACTIVITY com.bytedance.pipo.ocr.view.CardOcrActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.pns.universalpopup.core.ui.UniversalPopupActivity exported=unspecified
+ACTIVITY com.ss.android.ShowDialogActivity exported=unspecified
+ACTIVITY com.bytedance.ies.powerpermissions.FakeActivity exported=unspecified
+ACTIVITY com.bytedance.lobby.internal.LobbyInvisibleActivity exported=unspecified
+ACTIVITY com.bytedance.ies.safemode.SafeModeActivity exported=unspecified
+ACTIVITY com.bytedance.ies.safemode.SafeModeBlankActivity exported=unspecified
+ACTIVITY com.bytedance.ies.safemode.SmartProtected.fastboot.FastBootBlankActivity exported=unspecified
+ACTIVITY com.bytedance.ies.safemode.SmartProtected.fastboot.FastBootRedirectActivity exported=unspecified
+ACTIVITY com.bytedance.ies.safemode.SmartProtected.fastboot.DownloadApkActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.pns.agegate.view.PNSAgeGateContainerActivity exported=unspecified
+ACTIVITY com.zhihu.matisse.ui.MatisseActivity exported=unspecified
+ACTIVITY com.zhihu.matisse.internal.ui.AlbumPreviewActivity exported=unspecified
+ACTIVITY com.zhihu.matisse.internal.ui.SelectedPreviewActivity exported=unspecified
+ACTIVITY com.tts.oecverify.twiceverify.TwiceVerifyWebActivity exported=unspecified
+ACTIVITY com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity exported=unspecified
+ACTIVITY com.facebook.CustomTabMainActivity exported=unspecified
+ACTIVITY com.facebook.CustomTabActivity exported=true
+ACTIVITY com.airbnb.android.showkase.ui.ShowkaseBrowserActivity exported=true
+ACTIVITY com.ss.android.deviceregister.AActivity exported=unspecified
+ACTIVITY com.bytedance.globalpayment.googlepayapi.PIPOPayActivity exported=true
+ACTIVITY com.bytedance.bdinstall.migrate.MigrateDetectorActivity exported=unspecified
+ACTIVITY androidx.credentials.playservices.HiddenActivity exported=false
+ACTIVITY com.google.android.gms.auth.api.signin.internal.SignInHubActivity exported=false
+ACTIVITY com.stripe.android.pushProvisioning.PushProvisioningActivity exported=unspecified
+ACTIVITY com.google.android.gms.common.api.GoogleApiActivity exported=false
+ACTIVITY androidx.compose.ui.tooling.PreviewActivity exported=true
+ACTIVITY net.openid.appauth.AuthorizationManagementActivity exported=false
+ACTIVITY com.ss.android.account.share.data.write.activity.ShareDataActivity exported=true
+ACTIVITY com.ss.android.account.share.data.read.ReadTempActivity exported=unspecified
+ACTIVITY com.cyberfend.cyfsecurity.CCADialogActivity exported=unspecified
+ACTIVITY com.google.android.play.core.common.PlayCoreDialogWrapperActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.interactive.task.minigames.GamesCenterViewAllActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.im.creative.common.impl.framework.IMCreativeContainerActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.im.creative.common.impl.framework.IMCreativeTransparentBgContainerActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.shortvideo.video2sticker.ui.Video2StickerEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.shortvideo.photo2sticker.ui.Photo2StickerEditActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.shortvideo.photo2sticker.ui.IMCustomStickerCreationActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.homepage.ui.KidsMainActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.discovery.detail.DiscoveryFeedActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.discovery.gallery.GalleryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.liked.detail.FavoriteFeedActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.profile.HeaderDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.setting.KidsSettingActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.setting.items.language.KidsLanguageActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.setting.items.clearcache.KidsDiskClearActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.choosemusic.activity.ChooseMusicActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.kids.choosemusic.activity.MusicDetailListActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.pipo.ccdc.ocr.MicroblinkCCDCOcrActivity exported=unspecified
+ACTIVITY com.microblink.blinkcard.activity.BlinkCardActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.pipo.payments.braintree.PayPalTransitionActivity exported=true
+ACTIVITY com.ss.android.ugc.aweme.pipo.payments.braintree.VenmoTransitionActivity exported=true
+ACTIVITY com.braintreepayments.api.BraintreeDeepLinkActivity exported=true
+ACTIVITY com.ss.android.ugc.aweme.dsp.main.MusicDspActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.dsp.main.MusicDspPlayerActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.dsp.main.MusicDspLibraryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.dsp.journey.MusicDspJourneyActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.music.mymusic.main.MyMusicActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.music.mymusic.detail.MyMusicDetailActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.music.fanspotlight.FanSpotlightActivity exported=unspecified
+ACTIVITY com.apple.android.sdk.authentication.StartAuthenticationActivity exported=unspecified
+ACTIVITY com.apple.android.sdk.authentication.SDKUriHandlerActivity exported=false
+ACTIVITY com.spotify.sdk.android.auth.LoginActivity exported=false
+ACTIVITY com.google.ar.core.InstallActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.aime.navigation.AimeActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.aime.hub.view.AIMEHubActivity exported=false
+ACTIVITY com.ss.android.ugc.aweme.biz.bnpl.biz.entry.BNPLTransparentEntryActivity exported=unspecified
+ACTIVITY com.ss.android.ugc.aweme.nfc.KycNfcScanningActivity exported=unspecified
+ACTIVITY com.bytedance.pipo.checkout.sdk.internal.CheckoutActivity exported=true
+ACTIVITY com.bytedance.pipo.checkout.sdk.internal.PIManagementActivity exported=true
+ACTIVITY-ALIAS com.ss.android.ugc.aweme.splash.SplashActivity exported=true
+SERVICE com.ss.android.push.DefaultService exported=unspecified
+SERVICE com.bytedance.ies.telecom.RequestMobileService exported=unspecified
+SERVICE com.ss.android.ugc.trill.account.TiktokAuthService exported=true
+SERVICE com.bytedance.ttnet.hostmonitor.HostMonitor exported=unspecified
+SERVICE com.ss.android.ugc.aweme.tile.PublishTileService exported=true
+SERVICE com.ss.android.ugc.aweme.tile.HotVideoTileService exported=true
+SERVICE com.benchmark.BenchmarkService exported=unspecified
+SERVICE com.ss.android.ugc.aweme.effect.EffectJobService exported=false
+SERVICE com.ss.android.ugc.aweme.effect.EffectCompatJobService exported=false
+SERVICE com.ss.android.ugc.aweme.live.livehostimpl.BgBroadcastService exported=unspecified
+SERVICE com.ss.android.ugc.awemepushlib.di.ies.MessageHandler exported=false
+SERVICE com.ss.android.message.NotifyService exported=true
+SERVICE com.ss.android.http.OpenUrlService exported=false
+SERVICE com.ss.android.ugc.aweme.app.crash.LaunchProtectService exported=unspecified
+SERVICE com.ss.android.ugc.aweme.memory.kill.RestartApplicationService exported=false
+SERVICE com.ss.android.ugc.aweme.lancet.jobscheduler.SubJobInfoSchedulerService exported=false
+SERVICE com.ss.android.ugc.aweme.feed.background.BackgroundAudioBrowserService exported=false
+SERVICE com.ss.android.ugc.aweme.feed.background.AudioMediaSessionService exported=false
+SERVICE com.ss.android.ugc.aweme.widget.AppWidgetSchedulerService exported=unspecified
+SERVICE com.ss.android.ugc.aweme.account.otl.LoginSyncService exported=false
+SERVICE com.ss.android.ugc.aweme.push.downgrade.notice.MainProcessWsChannelService exported=unspecified
+SERVICE com.ss.android.ugc.aweme.lifecycle.task.TaskLifecycleProbeService exported=false
+SERVICE com.ss.android.ugc.aweme.lifecycle.task.ForegroundShortService exported=false
+SERVICE com.ss.android.ugc.aweme.lifecycle.task.KeepWarmJobService exported=false
+SERVICE com.ss.android.ugc.tiktok.samsungfinder.SamsungSearchTikTokBrowserService exported=true
+SERVICE com.aweme.storage.JobService exported=false
+SERVICE com.aweme.storage.CompatJobService exported=false
+SERVICE com.ss.android.ugc.mediabox.bgplay.notification.BgPlayService exported=false
+SERVICE com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService exported=unspecified
+SERVICE com.bytedance.memdump.upload.HprofUploadJobService exported=unspecified
+SERVICE com.bytedance.apm6.traffic.TrafficTransportService exported=false
+SERVICE com.bytedance.common.wschannel.server.WsChannelService exported=false
+SERVICE com.bytedance.common.wschannel.client.WsClientService exported=false
+SERVICE com.ss.android.newmedia.redbadge.RedbadgeHandler exported=false
+SERVICE com.ss.android.newmedia.redbadge.RedBadgePushProcessService exported=unspecified
+SERVICE com.ss.android.message.log.LogService exported=false
+SERVICE com.fcm.service.SSGcmListenerService exported=false
+SERVICE com.fcm.service.FcmRegistrationJobIntentService exported=false
+SERVICE com.google.firebase.messaging.FirebaseMessagingService exported=false
+SERVICE com.google.firebase.components.ComponentDiscoveryService exported=false
+SERVICE androidx.credentials.playservices.CredentialProviderMetadataHolder exported=false
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService exported=true
+SERVICE com.google.android.gms.measurement.AppMeasurementService exported=false
+SERVICE com.google.android.gms.measurement.AppMeasurementJobService exported=false
+SERVICE androidx.work.impl.background.systemalarm.SystemAlarmService exported=false
+SERVICE androidx.work.impl.background.systemjob.SystemJobService exported=true
+SERVICE androidx.work.impl.foreground.SystemForegroundService exported=false
+SERVICE androidx.room.MultiInstanceInvalidationService exported=false
+SERVICE com.coloros.service.OppoMessageHandleService exported=true
+SERVICE com.coloros.service.CompatibleOppoMessageHandleService exported=true
+SERVICE com.google.android.datatransport.runtime.backends.TransportBackendDiscovery exported=false
+SERVICE com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService exported=false
+SERVICE com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService exported=false
+SERVICE com.ss.android.socialbase.downloader.notification.DownloadNotificationService exported=unspecified
+SERVICE com.ss.android.socialbase.downloader.downloader.DownloadService exported=unspecified
+SERVICE com.ss.android.socialbase.downloader.impls.DownloadHandleService exported=unspecified
+SERVICE com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService exported=unspecified
+SERVICE com.adm.push.ADMMessageHandler exported=false
+SERVICE com.adm.push.ADMMessageHandlerJob exported=false
+SERVICE com.heytap.msp.push.service.DataMessageReceivingService exported=true
+SERVICE org.chromium.content.app.SandboxedProcessService0 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService1 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService2 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService3 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService4 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService5 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService6 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService7 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService8 exported=false
+SERVICE org.chromium.content.app.SandboxedProcessService9 exported=false
+SERVICE com.ss.android.ugc.aweme.dsp.playerservice.plugin.mediasession.common.MediaSessionService exported=false
+SERVICE com.ss.android.ugc.aweme.livewallpaper.AmeLiveWallpaper exported=true
+SERVICE com.benchmark.collection.service.ByteBenchService exported=unspecified
+SERVICE com.google.mlkit.common.internal.MlKitComponentDiscoveryService exported=false
+RECEIVER com.tokopedia.webview.verification.util.SmsBroadcastReceiver exported=true
+RECEIVER com.ss.android.ugc.aweme.common.net.NetworkReceiver exported=true
+RECEIVER com.ss.android.push.DefaultReceiver exported=unspecified
+RECEIVER com.ss.android.common.applog.HotsoonReceiver exported=false
+RECEIVER com.appsflyer.MultipleInstallBroadcastReceiver exported=true
+RECEIVER com.appsflyer.SingleInstallBroadcastReceiver exported=true
+RECEIVER com.ss.android.ugc.trill.abtest.impl.NotificationBroadcastReceiver exported=true
+RECEIVER com.ss.android.ugc.aweme.common.net.NetWorkStateReceiver exported=true
+RECEIVER com.ss.android.message.MessageReceiver exported=false
+RECEIVER com.ss.android.ugc.aweme.share.systemshare.SystemShareTargetChosenReceiver exported=false
+RECEIVER com.ss.android.ugc.aweme.push.CustomActionPushReceiver exported=false
+RECEIVER com.ss.android.ugc.aweme.search.widget.core.ui.SearchMiddleWidget exported=false
+RECEIVER com.ss.android.ugc.awemepushlib.os.receiver.NotificationBroadcastReceiver exported=false
+RECEIVER com.ss.android.ugc.awemepushlib.PushDislikeActionReceiver exported=false
+RECEIVER com.ss.android.ugc.awemepushlib.PushDirectReplyReceiver exported=false
+RECEIVER com.ss.android.ugc.aweme.im.sdk.notification.PushQuickActionReceiver exported=false
+RECEIVER com.ss.android.ugc.aweme.push.am.CrossProcReceiver exported=unspecified
+RECEIVER com.ss.android.ugc.aweme.lifecycle.LifecycleActiveReceiver exported=false
+RECEIVER com.ss.android.ugc.aweme.cubes.engage.EngageBroadcastReceiver exported=true
+RECEIVER com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver exported=false
+RECEIVER com.bytedance.applog.collector.Collector exported=false
+RECEIVER com.ss.android.push.window.oppo.ScreenReceiver exported=true
+RECEIVER com.google.firebase.iid.FirebaseInstanceIdReceiver exported=true
+RECEIVER com.google.android.gms.measurement.AppMeasurementReceiver exported=false
+RECEIVER androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy exported=false
+RECEIVER androidx.work.impl.background.systemalarm.RescheduleReceiver exported=false
+RECEIVER androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver exported=false
+RECEIVER androidx.work.impl.diagnostics.DiagnosticsReceiver exported=true
+RECEIVER com.facebook.CurrentAccessTokenExpirationBroadcastReceiver exported=false
+RECEIVER com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver exported=false
+RECEIVER com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver exported=false
+RECEIVER com.adm.push.ADMMessageHandler$Receiver exported=true
+PROVIDER androidx.startup.InitializationProvider exported=false
+PROVIDER com.ss.android.ugc.aweme.crash.cp.ShellProvider exported=false
+PROVIDER com.ss.android.ugc.aweme.livewallpaper.WallPaperDataProvider exported=true
+PROVIDER com.ss.android.ugc.aweme.account.provider.OneTapLoginTokenProvider exported=true
+PROVIDER com.ss.android.ugc.aweme.account.provider.AccountInfoProvider exported=true
+PROVIDER com.ss.android.ugc.aweme.lemon.TTReferrerForLemon8Provider exported=true
+PROVIDER androidx.core.content.FileProvider exported=false
+PROVIDER com.google.firebase.provider.FirebaseInitProvider exported=false
+PROVIDER com.ss.android.ugc.aweme.memory.kill.RestartContentProvider exported=false
+PROVIDER com.facebook.FacebookContentProvider exported=true
+PROVIDER com.bytedance.preinstall.attribution.provider.PreinstallAttributionProvider exported=true
+PROVIDER com.bytedance.apm.battery.dao.MonitorContentProvider exported=false
+PROVIDER org.jetbrains.compose.resources.AndroidContextProvider exported=false
+PROVIDER com.facebook.internal.FacebookInitProvider exported=false
+PROVIDER com.ss.android.account.share.data.write.provider.SecShareDataProvider exported=true
+PROVIDER com.google.mlkit.common.internal.MlKitInitProvider exported=false
+
+## Intent filter schemes
+SCHEME @string/l0w
+SCHEME com.googleusercontent.apps.34505824783-9dlepiek18aj1rjbt0phphmprga1avc7
+SCHEME com.googleusercontent.apps.417228529645-jdo9meeg0hj7ouonvqnd27euu73dekom
+SCHEME com.googleusercontent.apps.417228529645-qrk0ggdk3g2ns00ibp2qet3jvqdinr9k
+SCHEME com.tokopedia.tkpd.braintree
+SCHEME com.tokopedia.tkpd.braintree.deeplinkhandler
+SCHEME fbconnect
+SCHEME https
+SCHEME kakao462f5e1bc6e5e64e36f3a2b30908e2a9-com.tokopedia.tokopro
+SCHEME musicsdk
+SCHEME package
+SCHEME snssdk0
+SCHEME snssdk573733
+SCHEME snssdk921108
+SCHEME tokopedia
+
+## Intent filter hosts
+HOST @string/khz
+HOST @string/kid
+HOST @string/kj2
+HOST @string/kjb
+HOST @string/kjt
+HOST cct.com.tokopedia.tkpd
+HOST com.tokopedia.tkpd
+HOST oauth
+HOST pipopay
+HOST tk.tokopedia.com
+HOST tokopedia.onelink.me
+HOST www.tokopedia.com
+
+## Intent filter path prefixes
+
+## Intent filter exact paths
+PATH_EXACT /payin_checkout
+PATH_EXACT /payin_checkout_bind
+PATH_EXACT /payin_pi_management
+PATH_EXACT @string/n5y
+PATH_EXACT @string/n7d
+PATH_EXACT @string/n8g
+PATH_EXACT @string/n8u
+PATH_EXACT @string/n9a
+PATH_EXACT @string/n9c
+PATH_EXACT @string/n9i
+PATH_EXACT @string/n9j
+PATH_EXACT @string/n_a
+PATH_EXACT @string/nc0
+PATH_EXACT @string/nfp
+PATH_EXACT @string/nhd
+PATH_EXACT @string/njx
+
+## Intent filter actions
+ACTION android.intent.action.ACTION_POWER_CONNECTED
+ACTION android.intent.action.ACTION_POWER_DISCONNECTED
+ACTION android.intent.action.BATTERY_LOW
+ACTION android.intent.action.BATTERY_OKAY
+ACTION android.intent.action.BOOT_COMPLETED
+ACTION android.intent.action.DEVICE_STORAGE_LOW
+ACTION android.intent.action.DEVICE_STORAGE_OK
+ACTION android.intent.action.MAIN
+ACTION android.intent.action.MEDIA_BUTTON
+ACTION android.intent.action.MEDIA_MOUNTED
+ACTION android.intent.action.MEDIA_UNMOUNTED
+ACTION android.intent.action.PACKAGE_ADDED
+ACTION android.intent.action.PACKAGE_INSTALL
+ACTION android.intent.action.SCREEN_OFF
+ACTION android.intent.action.SCREEN_ON
+ACTION android.intent.action.TIMEZONE_CHANGED
+ACTION android.intent.action.TIME_SET
+ACTION android.intent.action.USER_PRESENT
+ACTION android.intent.action.VIEW
+
+## Permissions
+USES_PERMISSION android.permission.ACCESS_ADSERVICES_AD_ID
+USES_PERMISSION android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+USES_PERMISSION android.permission.ACCESS_COARSE_LOCATION
+USES_PERMISSION android.permission.ACCESS_FINE_LOCATION
+USES_PERMISSION android.permission.ACCESS_LOCAL_NETWORK
+USES_PERMISSION android.permission.ACCESS_NETWORK_STATE
+USES_PERMISSION android.permission.ACCESS_WIFI_STATE
+USES_PERMISSION android.permission.BLUETOOTH
+USES_PERMISSION android.permission.CALL_PHONE
+USES_PERMISSION android.permission.CAMERA
+USES_PERMISSION android.permission.CHANGE_NETWORK_STATE
+USES_PERMISSION android.permission.DETECT_SCREEN_CAPTURE
+USES_PERMISSION android.permission.FOREGROUND_SERVICE
+USES_PERMISSION android.permission.INTERNET
+USES_PERMISSION android.permission.MODIFY_AUDIO_SETTINGS
+USES_PERMISSION android.permission.NFC
+USES_PERMISSION android.permission.POST_NOTIFICATIONS
+USES_PERMISSION android.permission.READ_CONTACTS
+USES_PERMISSION android.permission.READ_EXTERNAL_STORAGE
+USES_PERMISSION android.permission.READ_MEDIA_AUDIO
+USES_PERMISSION android.permission.READ_MEDIA_IMAGES
+USES_PERMISSION android.permission.READ_MEDIA_VIDEO
+USES_PERMISSION android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+USES_PERMISSION android.permission.RECORD_AUDIO
+USES_PERMISSION android.permission.REORDER_TASKS
+USES_PERMISSION android.permission.SET_WALLPAPER
+USES_PERMISSION android.permission.SYSTEM_ALERT_WINDOW
+USES_PERMISSION android.permission.USE_BIOMETRIC
+USES_PERMISSION android.permission.USE_FINGERPRINT
+USES_PERMISSION android.permission.VIBRATE
+USES_PERMISSION android.permission.WAKE_LOCK
+USES_PERMISSION android.permission.WRITE_EXTERNAL_STORAGE
+USES_PERMISSION com.amazon.device.messaging.permission.RECEIVE
+USES_PERMISSION com.android.launcher.permission.READ_SETTINGS
+USES_PERMISSION com.google.android.apps.aicore.service.BIND_SERVICE
+USES_PERMISSION com.google.android.c2dm.permission.RECEIVE
+USES_PERMISSION com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+USES_PERMISSION com.google.android.gms.permission.AD_ID
+USES_PERMISSION com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA
+USES_PERMISSION com.orange.update.permission.READ_ATTRIBUTION
+USES_PERMISSION com.samsung.android.mapsagent.permission.READ_APP_INFO
+USES_PERMISSION com.sec.android.provider.badge.permission.READ
+USES_PERMISSION com.sec.android.provider.badge.permission.WRITE
+USES_PERMISSION com.tiktok.manager.SYS_START_PERMISSION
+USES_PERMISSION com.tiktok.preload.permission.IDENTIFY
+USES_PERMISSION com.tokopedia.tkpd.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+USES_PERMISSION com.tokopedia.tkpd.permission.RECEIVE_ADM_MESSAGE
+USES_PERMISSION com.zhiliao.musically.livewallpaper.permission.wallpaperplugin
+
+## Declared permissions
+DECLARED_PERMISSION com.tokopedia.tkpd.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+DECLARED_PERMISSION com.tokopedia.tkpd.permission.ATTRIBUTION_INFO
+DECLARED_PERMISSION com.tokopedia.tkpd.permission.RECEIVE_ADM_MESSAGE
+DECLARED_PERMISSION com.tokopedia.tkpd.permission.WRITE_OTL_TOKEN
+DECLARED_PERMISSION com.tokopedia.tkpd.permission.wallpaper
+
+## Required hardware features
+USES_FEATURE android.hardware.camera
+USES_FEATURE android.hardware.camera.autofocus
+USES_FEATURE android.hardware.camera.flash
+USES_FEATURE android.hardware.faketouch
+USES_FEATURE android.hardware.fingerprint
+USES_FEATURE android.hardware.location.gps
+USES_FEATURE android.hardware.microphone
+USES_FEATURE android.hardware.screen.landscape
+USES_FEATURE android.hardware.screen.portrait
+USES_FEATURE android.hardware.telephony
+USES_FEATURE android.hardware.wifi
+
+## Queried packages (<queries><package>)
+QUERIED_PACKAGE com.LogiaGroup.LogiaDeck
+QUERIED_PACKAGE com.amazon.mp3
+QUERIED_PACKAGE com.android.chrome
+QUERIED_PACKAGE com.android.vending
+QUERIED_PACKAGE com.android.webview
+QUERIED_PACKAGE com.anghami
+QUERIED_PACKAGE com.apple.android.music
+QUERIED_PACKAGE com.bairenkeji.icaller
+QUERIED_PACKAGE com.bd.nproject
+QUERIED_PACKAGE com.chrome.beta
+QUERIED_PACKAGE com.chrome.dev
+QUERIED_PACKAGE com.coloros.gamespace
+QUERIED_PACKAGE com.coloros.ocs.opencapabilityservice
+QUERIED_PACKAGE com.coloros.safecenter
+QUERIED_PACKAGE com.discord
+QUERIED_PACKAGE com.dti.cricket
+QUERIED_PACKAGE com.dti.tracfone
+QUERIED_PACKAGE com.facebook.katana
+QUERIED_PACKAGE com.facebook.lite
+QUERIED_PACKAGE com.facebook.mlite
+QUERIED_PACKAGE com.facebook.orca
+QUERIED_PACKAGE com.google.android.aicore
+QUERIED_PACKAGE com.google.android.apps.maps
+QUERIED_PACKAGE com.google.android.apps.youtube.music
+QUERIED_PACKAGE com.google.android.engage.verifyapp
+QUERIED_PACKAGE com.google.android.webview
+QUERIED_PACKAGE com.google.android.webview.beta
+QUERIED_PACKAGE com.google.android.webview.canary
+QUERIED_PACKAGE com.google.android.webview.debug
+QUERIED_PACKAGE com.google.android.webview.dev
+QUERIED_PACKAGE com.google.android.youtube
+QUERIED_PACKAGE com.google.ar.core
+QUERIED_PACKAGE com.iloen.melon
+QUERIED_PACKAGE com.imgur.mobile
+QUERIED_PACKAGE com.instagram.android
+QUERIED_PACKAGE com.ironsrc.aura.appmanager.tmo
+QUERIED_PACKAGE com.ironsrc.aura.tmo
+QUERIED_PACKAGE com.kakao.onetalk
+QUERIED_PACKAGE com.kakao.story
+QUERIED_PACKAGE com.kakao.talk
+QUERIED_PACKAGE com.kakao.talk.alpha
+QUERIED_PACKAGE com.kakao.talk.sandbox
+QUERIED_PACKAGE com.meizu.safe.security.SHOW_APPSEC
+QUERIED_PACKAGE com.miui.securitycenter
+QUERIED_PACKAGE com.moonvideo.android.resso
+QUERIED_PACKAGE com.nc.tiktok.usmain
+QUERIED_PACKAGE com.nhn.android.band
+QUERIED_PACKAGE com.nhn.android.blog
+QUERIED_PACKAGE com.nhn.android.navercafe
+QUERIED_PACKAGE com.oplus.cosa
+QUERIED_PACKAGE com.oplus.ocs
+QUERIED_PACKAGE com.paypal.android.p2pmobile
+QUERIED_PACKAGE com.pinterest
+QUERIED_PACKAGE com.reddit.frontpage
+QUERIED_PACKAGE com.samsung.android.mapsagent
+QUERIED_PACKAGE com.sec.android.app.sbrowser
+QUERIED_PACKAGE com.shopee.id
+QUERIED_PACKAGE com.snapchat.android
+QUERIED_PACKAGE com.sonymobile.cta
+QUERIED_PACKAGE com.soundcloud.android
+QUERIED_PACKAGE com.spotify.music
+QUERIED_PACKAGE com.spotify.music.canary
+QUERIED_PACKAGE com.spotify.music.debug
+QUERIED_PACKAGE com.spotify.music.partners
+QUERIED_PACKAGE com.sprint.ce.updater
+QUERIED_PACKAGE com.sprint.w.installer
+QUERIED_PACKAGE com.ss.android.lark
+QUERIED_PACKAGE com.ss.android.ttmd.video
+QUERIED_PACKAGE com.ss.android.ugc.now
+QUERIED_PACKAGE com.ss.android.ugc.trill
+QUERIED_PACKAGE com.telkom.mwallet
+QUERIED_PACKAGE com.ticketmaster.mobile.android.na
+QUERIED_PACKAGE com.tiktok.android.music
+QUERIED_PACKAGE com.tiktok.lite.go
+QUERIED_PACKAGE com.tiktok.manager
+QUERIED_PACKAGE com.tmobile.dm.cm
+QUERIED_PACKAGE com.twitter.android
+QUERIED_PACKAGE com.twitter.android.beta
+QUERIED_PACKAGE com.venmo
+QUERIED_PACKAGE com.viber.voip
+QUERIED_PACKAGE com.vkontakte.android
+QUERIED_PACKAGE com.whatsapp
+QUERIED_PACKAGE com.whatsapp.w4b
+QUERIED_PACKAGE com.yulong.android.security
+QUERIED_PACKAGE com.zhiliao.musically.livewallpaper
+QUERIED_PACKAGE com.zhiliaoapp.musically
+QUERIED_PACKAGE com.zhiliaoapp.musically.go
+QUERIED_PACKAGE com.zing.zalo
+QUERIED_PACKAGE deezer.android.app
+QUERIED_PACKAGE jp.naver.line.android
+QUERIED_PACKAGE org.mozilla.firefox
+QUERIED_PACKAGE org.telegram.messenger
+QUERIED_PACKAGE projekt.substratum

@@ -1,0 +1,146 @@
+# Feature evidence classification
+
+Generated: 2026-12-16T14:09:29.104Z
+Generator: 09-evidence/tools/classify-feature-hits.mjs
+
+Purpose: classify keyword-derived feature hits by evidence level so no
+group can be mistaken for a verified feature.
+
+## Rule
+
+Keyword hits are `STRUCTURAL_HINT` by default. They become
+`IMPLEMENTATION_FOUND` only when a call site or method body is inspected.
+They become `RUNTIME_OBSERVED` only when a screen or request was actually
+observed. This tool cannot produce the latter two.
+
+## Per-reference
+
+### shopee-buyer
+
+| Group | Hit count | Sample class (first) | Evidence class | What it means |
+|---|---:|---|---|---|
+| cart | 139 | `com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPageParam` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| checkout | 49 | `com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPageParam$CheckoutPropsData` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| order | 633 | `com.j256.ormlite.stmt.query.OrderBy` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| payment | 38 | `com.amazonaws.services.s3.model.transform.RequestPaymentConfigurationXmlFactory` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| wallet | 205 | `com.google.android.gms.internal.wallet.zza` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| shipping | 389 | `com.google.android.gms.wallet.ShippingAddressRequirements` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| address | 71 | `android.location.Address` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| wishlist | 0 | `-` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| review | 726 | `android.hardware.Camera$PreviewCallback` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| voucher | 116 | `com.shopee.adstracking.models.ShopADVoucher` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| promotion | 119 | `com.appsflyer.share.CrossPromotionHelper` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| search | 299 | `android.app.SearchableInfo` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| category | 61 | `com.facebook.FacebookRequestError$Category` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| product | 556 | `com.facebook.appevents.AppEventsLogger$ProductAvailability` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| variant | 210 | `com.facebook.appevents.iap.InAppPurchaseBillingClientWrapper$SkuDetailsResponseListenerWrapper` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| inventory | 42 | `com.amazonaws.services.s3.model.GetBucketInventoryConfigurationResult` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| seller | 762 | `com.shopee.android.pluginchat.domain.interactor.buyerseller.a` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| store | 1667 | `com.garena.reactpush.store.a` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| refund | 111 | `com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.ClickRREntranceNotiEvent` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| notification | 2110 | `android.app.Notification` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| chat | 12882 | `com.linecorp.linesdk.openchat.OpenChatRoomInfo` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| auth | 4489 | `android.accounts.AuthenticatorException` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| live | 2314 | `com.mmc.player.LiveSoftFirstFrameOverlayHelper` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| analytics | 165 | `com.amazonaws.services.s3.model.ListBucketAnalyticsConfigurationsResult` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+
+### shopee-seller
+
+| Group | Hit count | Sample class (first) | Evidence class | What it means |
+|---|---:|---|---|---|
+| cart | 113 | `com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPageParam` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| checkout | 49 | `com.shopee.app.data.viewmodel.CheckoutItem` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| order | 647 | `com.j256.ormlite.stmt.query.OrderBy` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| payment | 30 | `com.amazonaws.services.s3.model.transform.RequestPaymentConfigurationXmlFactory` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| wallet | 215 | `com.google.android.gms.internal.wallet.zza` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| shipping | 184 | `com.google.android.gms.wallet.ShippingAddressRequirements` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| address | 66 | `android.location.Address` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| wishlist | 0 | `-` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| review | 592 | `android.hardware.Camera$PreviewCallback` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| voucher | 114 | `com.shopee.adstracking.models.ShopADVoucher` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| promotion | 106 | `com.appsflyer.share.CrossPromotionHelper` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| search | 11354 | `android.app.SearchManager` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| category | 63 | `com.facebook.FacebookRequestError$Category` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| product | 555 | `com.facebook.appevents.AppEventsLogger$ProductAvailability` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| variant | 148 | `com.facebook.appevents.iap.InAppPurchaseBillingClientWrapper$SkuDetailsResponseListenerWrapper` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| inventory | 38 | `com.amazonaws.services.s3.model.GetBucketInventoryConfigurationResult` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| seller | 842 | `com.shopee.android.pluginchat.domain.interactor.buyerseller.a` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| store | 1526 | `com.fis.ekyc.nfc.build_in.bouncycastle.util.Store` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| refund | 101 | `com.shopee.app.data.viewmodel.chat.returnrefund.ClickRREntranceNotiEvent` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| notification | 1656 | `android.app.Notification` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| chat | 13352 | `com.shopee.android.pluginchat.ChatFeatureProvider` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| auth | 3734 | `android.accounts.AuthenticatorException` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| live | 1671 | `androidx.lifecycle.LiveData` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| analytics | 196 | `com.amazonaws.services.s3.model.ListBucketAnalyticsConfigurationsResult` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+
+### tokopedia-buyer
+
+| Group | Hit count | Sample class (first) | Evidence class | What it means |
+|---|---:|---|---|---|
+| cart | 144 | `EcPdpPreloadCartInfoSettingModel` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| checkout | 304 | `com.bytedance.ies.ugc.aweme.rich.model.feed.model.commercialize.adshopifycheckout.ShopifyCheckoutEntity` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| order | 109 | `com.bytedance.android.pgc.wallet.base.subscribe.OrderSubSourceInfo` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| payment | 715 | `EcomPaymentStyleModel` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| wallet | 840 | `com.bytedance.WalletRechargeService` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| shipping | 227 | `com.bytedance.android.livesdk.livesetting.linkmic.MultiGuestNoticeBoardDeliveryOpt` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| address | 440 | `android.location.Address` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| wishlist | 325 | `com.by.andInflater.common_feed_layout_video_favorite` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| review | 1056 | `android.hardware.Camera$PreviewCallback` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| voucher | 406 | `com.bytedance.android.livesdk.model.message.VideoLiveCouponRcmdMessage` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| promotion | 617 | `com.appsflyer.share.CrossPromotionHelper` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| search | 3554 | `android.app.SearchableInfo` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| category | 201 | `android.icu.util.ULocale$Category` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| product | 694 | `com.bytedance.android.live.wallet.model.IapProductGetParam` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| variant | 378 | `X.SKU` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| inventory | 25 | `com.bytedance.android.livesdk.model.message.FlashSaleStock` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| seller | 33 | `com.ss.android.ugc.aweme.ecommerce.base.messagecenter.SellerConversationViewHolder` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| store | 71 | `com.bytedance.applog.store.DbStore` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| refund | 43 | `com.bytedance.android.livesdk.subscribe.model.RefundInfo` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| notification | 262 | `android.app.Notification` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| chat | 2687 | `com.by.andInflater.im_chat_left_icon_error` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| auth | 1855 | `PipoBnplJsbRegisterConfig` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| live | 16927 | `androidx.compose.runtime.livedata.R$drawable` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| analytics | 662 | `com.bytedance.analytics.R$drawable` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+
+### tokopedia-seller
+
+| Group | Hit count | Sample class (first) | Evidence class | What it means |
+|---|---:|---|---|---|
+| cart | 0 | `-` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| checkout | 0 | `-` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| order | 104 | `androidx.collection.OrderedScatterSet` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| payment | 109 | `com.bytedance.i18n.magellan.business.setting.impl.databinding.SettingPaymentMiddlePageBinding` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| wallet | 12 | `androidx.camera.core.impl.utils.ExifData$WhiteBalanceMode` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| shipping | 149 | `com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageTypeLogisticDetailCardBinding` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| address | 174 | `androidx.core.text.util.FindAddress` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| wishlist | 4 | `com.ss.ugc.effectplatform.model.net.FetchFavoriteListResponse` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| review | 205 | `android.hardware.Camera$PreviewCallback` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| voucher | 48 | `com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageElementVoucherBinding` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| promotion | 51 | `com.appsflyer.share.CrossPromotionHelper` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| search | 286 | `android.app.SearchManager` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| category | 144 | `android.icu.util.ULocale$Category` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| product | 268 | `base_info.GetShopInfoByProductIdReq` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| variant | 27 | `androidx.constraintlayout.widget.ConstraintLayoutStates$Variant` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| inventory | 35 | `com.bytedance.pumbaa.inventory.AggregatedEvent` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| seller | 8889 | `com.bytedance.i18n.magellan.business.link_account.impl.databinding.LinkAccountChooseTypePersonalSellerBinding` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| store | 422 | `base_info.GetShopInfoByOrderIdReq` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| refund | 18 | `com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageTypeUserSendRefundCardBinding` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| notification | 218 | `android.app.Notification` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| chat | 2409 | `com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatBeginnersGuideBubbleLayoutBinding` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| auth | 789 | `android.accounts.AuthenticatorException` | STRUCTURAL_HINT | Class-name/string keyword match only; not proof of a feature. |
+| live | 524 | `androidx.camera.camera2.internal.Camera2CameraInfoImpl$RedirectableLiveData` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+| analytics | 24 | `com.bytedance.geckox.statistic.model.EventMessageModel` | STRUCTURAL_HINT | Looks like a data/protocol holder; keyword hit indicates a data model, not a user flow. |
+
+## Limitations
+
+- Counts are class-name keyword counts, so one business flow can be counted under several groups.
+- Presence of a class does not mean it is reachable or used.
+- No call-site analysis, no runtime observation, and no UI verification was performed in this pass.
+
+## How to upgrade a group
+
+1. Pick one representative class per group.
+2. Trace its callers and callees in Smali (grep for its class descriptor).
+3. Confirm at least one non-`new` reference outside its own package.
+4. Record the call site as `IMPLEMENTATION_FOUND`.
+5. Only if a screen was launched on device, upgrade to `RUNTIME_OBSERVED`.

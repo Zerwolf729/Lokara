@@ -1,0 +1,57 @@
+stateDiagram-v2
+    state "Shipment" as SH {
+        [*] --> prepared
+        prepared --> ready_for_pickup
+        ready_for_pickup --> picked_up
+        picked_up --> in_transit
+        in_transit --> out_for_delivery
+        out_for_delivery --> delivered
+        out_for_delivery --> delivery_failed
+        delivery_failed --> returned_to_sender
+        delivery_failed --> out_for_delivery : retry
+        delivered --> [*]
+        returned_to_sender --> [*]
+    }
+
+    state "ReturnRequest" as RR {
+        [*] --> requested
+        requested --> under_review
+        under_review --> approved
+        under_review --> rejected
+        approved --> item_in_transit
+        item_in_transit --> item_received
+        item_received --> inspection_required
+        inspection_required --> completed
+        approved --> completed : refund only, no physical return (OQ-09)
+        requested --> cancelled
+        under_review --> cancelled
+        approved --> cancelled
+        rejected --> [*]
+        completed --> [*]
+        cancelled --> [*]
+    }
+
+    state "Refund" as RF {
+        state "requested" as rf_requested
+        state "approved" as rf_approved
+        state "processing" as rf_processing
+        state "succeeded" as rf_succeeded
+        state "failed" as rf_failed
+        state "cancelled" as rf_cancelled
+        [*] --> rf_requested
+        rf_requested --> rf_approved
+        rf_approved --> rf_processing
+        rf_processing --> rf_succeeded
+        rf_processing --> rf_failed
+        rf_processing --> rf_cancelled
+        rf_succeeded --> [*]
+        rf_failed --> [*]
+        rf_cancelled --> [*]
+    }
+
+    note right of RR
+        Return sequence depends on OQ-09 policy (OPEN).
+        Refund capped by refundable amount (DM-18).
+        Return quantity cannot exceed purchased quantity (DM-19).
+        Physical return does not imply refund success.
+    end note

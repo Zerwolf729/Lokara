@@ -1,0 +1,16 @@
+stateDiagram-v2
+    [*] --> pending_payment : Checkout validated + order created
+    pending_payment --> processing : Verified payment confirmation
+    pending_payment --> cancelled : Payment expired / permitted cancellation
+    processing --> ready_to_ship : Seller completes preparation
+    processing --> cancelled : Approved cancellation (OQ-09)
+    ready_to_ship --> shipped : Seller records dispatch
+    shipped --> delivered : Verified delivery / approved confirmation
+    delivered --> [*] : Terminal fulfillment state
+    cancelled --> [*] : Terminal state
+
+    note right of pending_payment
+        Payment lifecycle separate (DM-15).
+        Status transitions append OrderStatusEvent (DM-14).
+        Return/refund is separate workflow, not backward transition.
+    end note

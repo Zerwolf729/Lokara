@@ -1,0 +1,1594 @@
+{
+ "shopee-buyer": {
+  "total": 108188,
+  "groups": {
+   "cart": {
+    "count": 139,
+    "sample": [
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPageParam",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPageParam$CartType",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPageParam$CheckoutPropsData",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPageParam$Method",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPageParam$TargetContextData",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPopData",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPopData$DREData",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPopData$Data",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPopData$PassBackData",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPopData$Status",
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPopData$SubmitType",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.event.AddToCartEventData"
+    ]
+   },
+   "checkout": {
+    "count": 49,
+    "sample": [
+     "com.shopee.app.biz.chat.api.data.viewmodel.cartpanel.RnCartPanelPageParam$CheckoutPropsData",
+     "com.shopee.app.biz.chat.impl.database.orm.bean.DBCheckoutItem",
+     "com.shopee.app.biz.chat.impl.database.orm.bean.DBCheckoutOrder",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.Checkout",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.CheckoutInfo",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.CheckoutPaymentInfo",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.GetCheckoutDetailRequestData",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.GetCheckoutDetailResponse",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.GetCheckoutDetailResponse$Data",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.GetCheckoutListByIdsResponse",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.GetCheckoutListByIdsResponse$Data",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.GetCheckoutListRequest"
+    ]
+   },
+   "order": {
+    "count": 633,
+    "sample": [
+     "com.j256.ormlite.stmt.query.OrderBy",
+     "com.shopee.app.biz.chat.api.data.entity.OrderChatMessage",
+     "com.shopee.app.biz.chat.api.data.store.order.a",
+     "com.shopee.app.biz.chat.api.data.viewmodel.OrderKey",
+     "com.shopee.app.biz.chat.api.domain.interactor.order.a",
+     "com.shopee.app.biz.chat.api.network.request.order.a",
+     "com.shopee.app.biz.chat.impl.data.store.order.a",
+     "com.shopee.app.biz.chat.impl.data.store.order.a$a",
+     "com.shopee.app.biz.chat.impl.data.store.order.a$b",
+     "com.shopee.app.biz.chat.impl.data.store.order.b",
+     "com.shopee.app.biz.chat.impl.data.store.order.b$a",
+     "com.shopee.app.biz.chat.impl.data.store.order.c"
+    ]
+   },
+   "payment": {
+    "count": 38,
+    "sample": [
+     "com.amazonaws.services.s3.model.transform.RequestPaymentConfigurationXmlFactory",
+     "com.amazonaws.services.s3.model.transform.XmlResponsesSaxParser$RequestPaymentConfigurationHandler",
+     "com.google.android.gms.fido.fido2.api.common.GoogleThirdPartyPaymentExtension",
+     "com.google.android.gms.wallet.PaymentData",
+     "com.google.android.gms.wallet.PaymentData$zza",
+     "com.google.android.gms.wallet.PaymentDataRequest",
+     "com.google.android.gms.wallet.PaymentDataRequest$Builder",
+     "com.google.android.gms.wallet.PaymentInstrumentType",
+     "com.google.android.gms.wallet.PaymentMethodToken",
+     "com.google.android.gms.wallet.PaymentMethodTokenizationParameters",
+     "com.google.android.gms.wallet.PaymentMethodTokenizationParameters$Builder",
+     "com.google.android.gms.wallet.PaymentsClient"
+    ]
+   },
+   "wallet": {
+    "count": 205,
+    "sample": [
+     "com.google.android.gms.internal.wallet.zza",
+     "com.google.android.gms.internal.wallet.zzaa",
+     "com.google.android.gms.internal.wallet.zzab",
+     "com.google.android.gms.internal.wallet.zzac",
+     "com.google.android.gms.internal.wallet.zzb",
+     "com.google.android.gms.internal.wallet.zzc",
+     "com.google.android.gms.internal.wallet.zzd",
+     "com.google.android.gms.internal.wallet.zze",
+     "com.google.android.gms.internal.wallet.zzf",
+     "com.google.android.gms.internal.wallet.zzg",
+     "com.google.android.gms.internal.wallet.zzh",
+     "com.google.android.gms.internal.wallet.zzi"
+    ]
+   },
+   "shipping": {
+    "count": 389,
+    "sample": [
+     "com.google.android.gms.wallet.ShippingAddressRequirements",
+     "com.google.android.gms.wallet.ShippingAddressRequirements$Builder",
+     "com.shopee.app.application.filedelivery.a",
+     "com.shopee.app.application.filedelivery.b",
+     "com.shopee.app.application.filedelivery.b$a",
+     "com.shopee.app.application.filedelivery.c",
+     "com.shopee.app.application.filedelivery.d",
+     "com.shopee.app.application.filedelivery.e",
+     "com.shopee.app.application.filedelivery.f",
+     "com.shopee.app.application.filedelivery.f$a",
+     "com.shopee.app.application.filedelivery.f$b",
+     "com.shopee.app.application.filedelivery.g"
+    ]
+   },
+   "address": {
+    "count": 71,
+    "sample": [
+     "android.location.Address",
+     "android.net.LocalSocketAddress",
+     "com.amazonaws.services.s3.model.EmailAddressGrantee",
+     "com.facebook.stetho.server.AddressNameHelper",
+     "com.google.android.gms.identity.intents.Address",
+     "com.google.android.gms.identity.intents.Address$AddressOptions",
+     "com.google.android.gms.identity.intents.Address$zza",
+     "com.google.android.gms.identity.intents.AddressConstants",
+     "com.google.android.gms.identity.intents.AddressConstants$ErrorCodes",
+     "com.google.android.gms.identity.intents.AddressConstants$Extras",
+     "com.google.android.gms.identity.intents.AddressConstants$ResultCodes",
+     "com.google.android.gms.identity.intents.AddressConstants$Themes"
+    ]
+   },
+   "wishlist": {
+    "count": 0,
+    "sample": []
+   },
+   "review": {
+    "count": 726,
+    "sample": [
+     "android.hardware.Camera$PreviewCallback",
+     "android.support.v4.media.RatingCompat",
+     "android.support.v4.media.RatingCompat$a",
+     "android.view.TextureView",
+     "android.view.TextureView$SurfaceTextureListener",
+     "android.widget.RatingBar",
+     "com.coremedia.iso.boxes.RatingBox",
+     "com.coremedia.iso.boxes.apple.AppleRatingBox",
+     "com.facebook.login.widget.ProfilePictureView",
+     "com.facebook.login.widget.ProfilePictureView$1",
+     "com.facebook.login.widget.ProfilePictureView$2",
+     "com.facebook.login.widget.ProfilePictureView$OnErrorListener"
+    ]
+   },
+   "voucher": {
+    "count": 116,
+    "sample": [
+     "com.shopee.adstracking.models.ShopADVoucher",
+     "com.shopee.adstracking.models.ShopADVoucher$UserVoucher",
+     "com.shopee.adstracking.models.ShopADVoucher$UserVoucher$CoinCashbackVoucherInfo",
+     "com.shopee.adstracking.models.ShopADVoucher$UserVoucher$DiscountVoucherInfo",
+     "com.shopee.app.biz.home.data.viewmodel.WalletCoinBalance$Voucher",
+     "com.shopee.app.biz.home.network.http.data.ClaimVoucherIdentifier",
+     "com.shopee.app.biz.home.network.http.data.SaveVoucherResponse",
+     "com.shopee.app.biz.home.network.http.data.SaveVouchersRequest",
+     "com.shopee.app.biz.home.provider.NewUserVoucherBarStateProxy",
+     "com.shopee.app.biz.home.ui.home.native_home.cell.virtualview.NewUserVoucherBarCell",
+     "com.shopee.app.biz.home.ui.home.native_home.cell.virtualview.NewUserVoucherBarCell$Companion",
+     "com.shopee.app.biz.home.ui.home.native_home.cell.virtualview.NewUserVoucherBarCell$NewUserVoucherTrackerUtils"
+    ]
+   },
+   "promotion": {
+    "count": 119,
+    "sample": [
+     "com.appsflyer.share.CrossPromotionHelper",
+     "com.google.android.gms.analytics.CampaignTrackingReceiver",
+     "com.google.android.gms.analytics.CampaignTrackingService",
+     "com.google.android.gms.analytics.ecommerce.Promotion",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.PriceHistoryMessage$PromotionType",
+     "com.shopee.app.biz.chat.impl.network.http.data.chat.banner.ItemCampaignInfo",
+     "com.shopee.app.biz.chat.impl.network.http.data.chat.banner.ItemFlashSaleInfo",
+     "com.shopee.app.biz.chat.impl.network.http.data.chat.order.PromotionInfo",
+     "com.shopee.app.biz.chat.impl.network.http.data.order.PromotionInfo",
+     "com.shopee.app.biz.chat.impl.ui.chat2.stickybanner.promotion.ChatStickyProductBannerCountDown",
+     "com.shopee.app.biz.chat.impl.ui.chat2.stickybanner.promotion.ChatStickyProductBannerCountDown$a",
+     "com.shopee.app.biz.chat.impl.ui.chat2.stickybanner.promotion.ChatStickyProductBannerPromotionView"
+    ]
+   },
+   "search": {
+    "count": 299,
+    "sample": [
+     "android.app.SearchableInfo",
+     "android.support.v4.media.MediaBrowserCompat$SearchResultReceiver",
+     "android.view.SearchEvent",
+     "androidx.appcompat.widget.SearchView",
+     "androidx.appcompat.widget.SearchView$SavedState",
+     "androidx.appcompat.widget.SearchView$SavedState$a",
+     "androidx.appcompat.widget.SearchView$SearchAutoComplete",
+     "androidx.appcompat.widget.SearchView$SearchAutoComplete$a",
+     "androidx.appcompat.widget.SearchView$a",
+     "androidx.appcompat.widget.SearchView$b",
+     "androidx.appcompat.widget.SearchView$c",
+     "androidx.appcompat.widget.SearchView$d"
+    ]
+   },
+   "category": {
+    "count": 61,
+    "sample": [
+     "com.facebook.FacebookRequestError$Category",
+     "com.facebook.cache.common.CacheErrorLogger$CacheErrorCategory",
+     "com.facebook.shopee.react.uimanager.events.EventCategoryDef",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.ChatFaqCategoryListMessage",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.ChatFaqMessage$ChatFaqCategory",
+     "com.shopee.app.biz.home.ui.home.native_home.CategoryMappingRules",
+     "com.shopee.app.biz.home.ui.home.native_home.CategoryMappingRules$a",
+     "com.shopee.app.biz.noti.api.data.viewmodel.noti.category.ICategoryNode",
+     "com.shopee.app.biz.noti.impl.data.viewmodel.noti.category.CategoryNode",
+     "com.shopee.app.biz.noti.impl.network.http.data.ActionCategoryData",
+     "com.shopee.app.remoteconfig.network.http.data.FeatureCategory",
+     "com.shopee.inappbannernotification.restrition.limit.FrequencyControlData$CategoryControl"
+    ]
+   },
+   "product": {
+    "count": 556,
+    "sample": [
+     "com.facebook.appevents.AppEventsLogger$ProductAvailability",
+     "com.facebook.appevents.AppEventsLogger$ProductCondition",
+     "com.google.android.gms.analytics.ecommerce.Product",
+     "com.google.android.gms.analytics.ecommerce.ProductAction",
+     "com.shopee.adstracking.models.ProductCard",
+     "com.shopee.android.pluginchat.domain.interactor.product.a",
+     "com.shopee.android.pluginchat.domain.interactor.product.b",
+     "com.shopee.android.pluginchat.domain.interactor.product.b$a",
+     "com.shopee.android.pluginchat.domain.interactor.product.b$b",
+     "com.shopee.android.pluginchat.domain.interactor.product.b$c",
+     "com.shopee.android.pluginchat.domain.interactor.product.b$d",
+     "com.shopee.android.pluginchat.domain.interactor.product.c"
+    ]
+   },
+   "variant": {
+    "count": 210,
+    "sample": [
+     "com.facebook.appevents.iap.InAppPurchaseBillingClientWrapper$SkuDetailsResponseListenerWrapper",
+     "com.facebook.appevents.iap.InAppPurchaseSkuDetailsWrapper",
+     "com.facebook.appevents.iap.InAppPurchaseSkuDetailsWrapper$Companion",
+     "com.facebook.shopee.react.runtime.ReactHostImpl$ReactInstanceTaskUnwrapper",
+     "com.google.android.gms.common.api.internal.TaskUtil",
+     "com.shopee.adstracking.models.RskuListInfo",
+     "com.shopee.app.application.AppVariantNetworkInterceptorRegistrar",
+     "com.shopee.app.biz.chat.impl.network.http.data.chat.banner.VSKUItemReference",
+     "com.shopee.app.biz.diskusagemanager.api.a",
+     "com.shopee.app.biz.diskusagemanager.api.b",
+     "com.shopee.app.biz.diskusagemanager.api.c",
+     "com.shopee.app.biz.diskusagemanager.api.dagger.a"
+    ]
+   },
+   "inventory": {
+    "count": 42,
+    "sample": [
+     "com.amazonaws.services.s3.model.GetBucketInventoryConfigurationResult",
+     "com.amazonaws.services.s3.model.ListBucketInventoryConfigurationsResult",
+     "com.amazonaws.services.s3.model.inventory.InventoryConfiguration",
+     "com.amazonaws.services.s3.model.inventory.InventoryDestination",
+     "com.amazonaws.services.s3.model.inventory.InventoryFilter",
+     "com.amazonaws.services.s3.model.inventory.InventoryFilterPredicate",
+     "com.amazonaws.services.s3.model.inventory.InventoryPrefixPredicate",
+     "com.amazonaws.services.s3.model.inventory.InventoryS3BucketDestination",
+     "com.amazonaws.services.s3.model.inventory.InventorySchedule",
+     "com.amazonaws.services.s3.model.transform.XmlResponsesSaxParser$GetBucketInventoryConfigurationHandler",
+     "com.amazonaws.services.s3.model.transform.XmlResponsesSaxParser$ListBucketInventoryConfigurationsHandler",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.ChatRestockReminderMessage"
+    ]
+   },
+   "seller": {
+    "count": 762,
+    "sample": [
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.a",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.a$a",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.a$b",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.a$c",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.b",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c$a",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c$b",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c$c",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.d",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.e",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.f"
+    ]
+   },
+   "store": {
+    "count": 1667,
+    "sample": [
+     "com.garena.reactpush.store.a",
+     "com.garena.reactpush.store.b",
+     "com.garena.reactpush.store.c",
+     "com.garena.reactpush.store.c$a",
+     "com.garena.reactpush.store.c$b",
+     "com.garena.reactpush.store.c$c",
+     "com.garena.reactpush.store.c$d",
+     "com.garena.reactpush.store.c$e",
+     "com.garena.reactpush.store.c$f",
+     "com.garena.reactpush.store.c$g",
+     "com.garena.reactpush.store.c$h",
+     "com.garena.reactpush.store.c$i"
+    ]
+   },
+   "refund": {
+    "count": 111,
+    "sample": [
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.ClickRREntranceNotiEvent",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$CurrentUser",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$OppositeUser",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$PageType",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$Scenario",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$UserType",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.chat.returnrefund.SwitchRROrderEvent",
+     "com.shopee.app.biz.chat.impl.data.viewmodel.order.ReturnItem",
+     "com.shopee.app.biz.chat.impl.network.http.data.chat.GetOrderReturnStatusListRequest",
+     "com.shopee.app.biz.chat.impl.network.http.data.chat.GetOrderReturnStatusListResponse",
+     "com.shopee.app.biz.chat.impl.network.http.data.chat.GetOrderReturnStatusListResponse$OrderInfo"
+    ]
+   },
+   "notification": {
+    "count": 2110,
+    "sample": [
+     "android.app.Notification",
+     "android.app.Notification$Action",
+     "android.app.Notification$Action$Builder",
+     "android.app.Notification$BigPictureStyle",
+     "android.app.Notification$BigTextStyle",
+     "android.app.Notification$BubbleMetadata",
+     "android.app.Notification$BubbleMetadata$Builder",
+     "android.app.Notification$Builder",
+     "android.app.Notification$CallStyle",
+     "android.app.Notification$DecoratedCustomViewStyle",
+     "android.app.Notification$InboxStyle",
+     "android.app.Notification$MessagingStyle"
+    ]
+   },
+   "chat": {
+    "count": 12882,
+    "sample": [
+     "com.linecorp.linesdk.openchat.OpenChatRoomInfo",
+     "com.linecorp.linesdk.openchat.OpenChatRoomInfo$a",
+     "com.linecorp.linesdk.openchat.a",
+     "com.linecorp.linesdk.openchat.a$a",
+     "com.linecorp.linesdk.openchat.b",
+     "com.linecorp.linesdk.openchat.c",
+     "com.linecorp.linesdk.openchat.d",
+     "com.linecorp.linesdk.openchat.e",
+     "com.linecorp.linesdk.openchat.f",
+     "com.linecorp.linesdk.openchat.ui.CreateOpenChatActivity",
+     "com.linecorp.linesdk.openchat.ui.CreateOpenChatActivity$a",
+     "com.linecorp.linesdk.openchat.ui.CreateOpenChatActivity$b"
+    ]
+   },
+   "auth": {
+    "count": 4489,
+    "sample": [
+     "android.accounts.AuthenticatorException",
+     "android.content.DialogInterface",
+     "android.content.DialogInterface$OnCancelListener",
+     "android.content.DialogInterface$OnClickListener",
+     "android.content.DialogInterface$OnDismissListener",
+     "android.content.DialogInterface$OnKeyListener",
+     "android.content.DialogInterface$OnShowListener",
+     "android.hardware.biometrics.BiometricPrompt$AuthenticationCallback",
+     "android.hardware.biometrics.BiometricPrompt$AuthenticationResult",
+     "android.hardware.fingerprint.FingerprintManager$AuthenticationCallback",
+     "android.hardware.fingerprint.FingerprintManager$AuthenticationResult",
+     "androidx.browser.auth.a"
+    ]
+   },
+   "live": {
+    "count": 2314,
+    "sample": [
+     "com.mmc.player.LiveSoftFirstFrameOverlayHelper",
+     "com.mmc.player.LiveSoftFirstFrameOverlayHelper$1",
+     "com.mmc.player.LiveSoftFirstFrameOverlayHelper$RenderCallback",
+     "com.mmc.player.externalio.live.QuicDataSourceManager",
+     "com.mmc.player.externalio.live.QuicDataSourceManager$1",
+     "com.mmc.player.externalio.live.QuicDataSourceManager$2",
+     "com.mmc.player.externalio.live.QuicDataSourceManager$InstanceHolder",
+     "com.mmc.player.externalio.live.QuicLiveDataSource",
+     "com.mmc.player.externalio.live.QuicLiveDataSource$1",
+     "com.mmc.player.externalio.live.QuicLiveDataSource$EventListener",
+     "com.mmc.player.externalio.live.QuicLiveDataSource$Factory",
+     "com.mmc.player.externalio.live.a"
+    ]
+   },
+   "analytics": {
+    "count": 165,
+    "sample": [
+     "com.amazonaws.services.s3.model.ListBucketAnalyticsConfigurationsResult",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsAndOperator",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsConfiguration",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsExportDestination",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsFilter",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsFilterPredicate",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsNAryOperator",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsPrefixPredicate",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsS3BucketDestination",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsTagPredicate",
+     "com.amazonaws.services.s3.model.analytics.StorageClassAnalysis",
+     "com.amazonaws.services.s3.model.analytics.StorageClassAnalysisDataExport"
+    ]
+   }
+  }
+ },
+ "shopee-seller": {
+  "total": 109158,
+  "groups": {
+   "cart": {
+    "count": 113,
+    "sample": [
+     "com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPageParam",
+     "com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPageParam$CartType",
+     "com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPageParam$Method",
+     "com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPopData",
+     "com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPopData$Data",
+     "com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPopData$PassBackData",
+     "com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPopData$Status",
+     "com.shopee.app.data.viewmodel.cartpanel.RnCartPanelPopData$SubmitType",
+     "com.shopee.app.network.http.data.chat.AddToCartRequest",
+     "com.shopee.app.network.http.data.chat.AddToCartResponse",
+     "com.shopee.app.network.http.data.chat.AddToCartResponse$AddToResponseData",
+     "com.shopee.app.network.http.data.chat.AddToCartResponse$AddToResponseData$CartItem"
+    ]
+   },
+   "checkout": {
+    "count": 49,
+    "sample": [
+     "com.shopee.app.data.viewmodel.CheckoutItem",
+     "com.shopee.app.data.viewmodel.CheckoutItem$1",
+     "com.shopee.app.data.viewmodel.CheckoutItem$2",
+     "com.shopee.app.data.viewmodel.CheckoutItem$3",
+     "com.shopee.app.data.viewmodel.CheckoutItem$PaymentInternalInfo",
+     "com.shopee.app.data.viewmodel.CheckoutOrderInfo",
+     "com.shopee.app.data.viewmodel.order.CheckoutListItem",
+     "com.shopee.app.database.orm.bean.DBCheckoutItem",
+     "com.shopee.app.database.orm.bean.DBCheckoutOrder",
+     "com.shopee.app.network.http.data.dailydiscover.validatecheckout.ValidateCheckoutAddOnDealInfo",
+     "com.shopee.app.network.http.data.dailydiscover.validatecheckout.ValidateCheckoutBuyerAddressInfo",
+     "com.shopee.app.network.http.data.dailydiscover.validatecheckout.ValidateCheckoutInvalidItemInfo"
+    ]
+   },
+   "order": {
+    "count": 647,
+    "sample": [
+     "com.j256.ormlite.stmt.query.OrderBy",
+     "com.shopee.app.data.store.order.a",
+     "com.shopee.app.data.store.order.a$a",
+     "com.shopee.app.data.store.order.a$b",
+     "com.shopee.app.data.store.order.b",
+     "com.shopee.app.data.store.order.c",
+     "com.shopee.app.data.store.order.c$a",
+     "com.shopee.app.data.store.order.d",
+     "com.shopee.app.data.store.order.d$a",
+     "com.shopee.app.data.store.order.d$b",
+     "com.shopee.app.data.store.order.d$c",
+     "com.shopee.app.data.store.order.e"
+    ]
+   },
+   "payment": {
+    "count": 30,
+    "sample": [
+     "com.amazonaws.services.s3.model.transform.RequestPaymentConfigurationXmlFactory",
+     "com.amazonaws.services.s3.model.transform.XmlResponsesSaxParser$RequestPaymentConfigurationHandler",
+     "com.google.android.gms.fido.fido2.api.common.GoogleThirdPartyPaymentExtension",
+     "com.google.android.gms.wallet.PaymentData",
+     "com.google.android.gms.wallet.PaymentData$zza",
+     "com.google.android.gms.wallet.PaymentDataRequest",
+     "com.google.android.gms.wallet.PaymentDataRequest$Builder",
+     "com.google.android.gms.wallet.PaymentInstrumentType",
+     "com.google.android.gms.wallet.PaymentMethodToken",
+     "com.google.android.gms.wallet.PaymentMethodTokenizationParameters",
+     "com.google.android.gms.wallet.PaymentMethodTokenizationParameters$Builder",
+     "com.google.android.gms.wallet.PaymentsClient"
+    ]
+   },
+   "wallet": {
+    "count": 215,
+    "sample": [
+     "com.google.android.gms.internal.wallet.zza",
+     "com.google.android.gms.internal.wallet.zzaa",
+     "com.google.android.gms.internal.wallet.zzab",
+     "com.google.android.gms.internal.wallet.zzac",
+     "com.google.android.gms.internal.wallet.zzb",
+     "com.google.android.gms.internal.wallet.zzc",
+     "com.google.android.gms.internal.wallet.zzd",
+     "com.google.android.gms.internal.wallet.zze",
+     "com.google.android.gms.internal.wallet.zzf",
+     "com.google.android.gms.internal.wallet.zzg",
+     "com.google.android.gms.internal.wallet.zzh",
+     "com.google.android.gms.internal.wallet.zzi"
+    ]
+   },
+   "shipping": {
+    "count": 184,
+    "sample": [
+     "com.google.android.gms.wallet.ShippingAddressRequirements",
+     "com.google.android.gms.wallet.ShippingAddressRequirements$Builder",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$ContactsInfo",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$Links",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$OperateTime",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$OperateTime$WorkingDay",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$OperateTime$WorkingHour",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$OrderInfo",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$TrackingOrder",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$TrackingOrder$OrderInfo",
+     "com.shopee.app.data.viewmodel.chat.ChatContactCourierData$TrackingOrder$OrderInfo$Forders"
+    ]
+   },
+   "address": {
+    "count": 66,
+    "sample": [
+     "android.location.Address",
+     "android.net.LinkAddress",
+     "android.net.LocalSocketAddress",
+     "com.amazonaws.services.s3.model.EmailAddressGrantee",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.xmss.HashTreeAddress",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.xmss.HashTreeAddress$1",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.xmss.HashTreeAddress$Builder",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.xmss.LTreeAddress",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.xmss.LTreeAddress$1",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.xmss.LTreeAddress$Builder",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.xmss.OTSHashAddress",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.xmss.OTSHashAddress$1"
+    ]
+   },
+   "wishlist": {
+    "count": 0,
+    "sample": []
+   },
+   "review": {
+    "count": 592,
+    "sample": [
+     "android.hardware.Camera$PreviewCallback",
+     "android.support.v4.media.RatingCompat",
+     "android.support.v4.media.RatingCompat$a",
+     "android.view.TextureView",
+     "android.view.TextureView$SurfaceTextureListener",
+     "android.widget.RatingBar",
+     "com.coremedia.iso.boxes.RatingBox",
+     "com.coremedia.iso.boxes.apple.AppleRatingBox",
+     "com.facebook.login.widget.ProfilePictureView",
+     "com.facebook.login.widget.ProfilePictureView$1",
+     "com.facebook.login.widget.ProfilePictureView$2",
+     "com.facebook.login.widget.ProfilePictureView$OnErrorListener"
+    ]
+   },
+   "voucher": {
+    "count": 114,
+    "sample": [
+     "com.shopee.adstracking.models.ShopADVoucher",
+     "com.shopee.adstracking.models.ShopADVoucher$UserVoucher",
+     "com.shopee.adstracking.models.ShopADVoucher$UserVoucher$CoinCashbackVoucherInfo",
+     "com.shopee.adstracking.models.ShopADVoucher$UserVoucher$DiscountVoucherInfo",
+     "com.shopee.app.data.viewmodel.WalletCoinBalance$Voucher",
+     "com.shopee.app.network.http.data.ClaimVoucherIdentifier",
+     "com.shopee.app.network.http.data.SaveVoucherResponse",
+     "com.shopee.app.network.http.data.SaveVouchersRequest",
+     "com.shopee.app.react.shop.PriorityVoucher",
+     "com.shopee.app.ui.chat2.voucher.a",
+     "com.shopee.app.ui.chat2.voucher.b",
+     "com.shopee.app.ui.chat2.voucher.b$a"
+    ]
+   },
+   "promotion": {
+    "count": 106,
+    "sample": [
+     "com.appsflyer.share.CrossPromotionHelper",
+     "com.google.android.gms.analytics.CampaignTrackingReceiver",
+     "com.google.android.gms.analytics.CampaignTrackingService",
+     "com.google.android.gms.analytics.ecommerce.Promotion",
+     "com.shopee.app.data.viewmodel.chat.PriceHistoryMessage$PromotionType",
+     "com.shopee.app.network.http.data.chat.order.PromotionInfo",
+     "com.shopee.app.network.http.data.order.PromotionInfo",
+     "com.shopee.app.opa.domain.model.promotion.a",
+     "com.shopee.app.opa.domain.model.promotion.a$a",
+     "com.shopee.app.opa.domain.model.promotion.a$b",
+     "com.shopee.app.opa.domain.model.promotion.a$c",
+     "com.shopee.app.opa.domain.model.promotion.a$d"
+    ]
+   },
+   "search": {
+    "count": 11354,
+    "sample": [
+     "android.app.SearchManager",
+     "android.app.SearchableInfo",
+     "android.support.v4.media.MediaBrowserCompat$SearchResultReceiver",
+     "android.view.SearchEvent",
+     "androidx.appcompat.widget.SearchView",
+     "androidx.appcompat.widget.SearchView$SavedState",
+     "androidx.appcompat.widget.SearchView$SavedState$a",
+     "androidx.appcompat.widget.SearchView$SearchAutoComplete",
+     "androidx.appcompat.widget.SearchView$SearchAutoComplete$a",
+     "androidx.appcompat.widget.SearchView$a",
+     "androidx.appcompat.widget.SearchView$b",
+     "androidx.appcompat.widget.SearchView$c"
+    ]
+   },
+   "category": {
+    "count": 63,
+    "sample": [
+     "com.facebook.FacebookRequestError$Category",
+     "com.facebook.cache.common.CacheErrorLogger$CacheErrorCategory",
+     "com.facebook.shopee.react.uimanager.events.EventCategoryDef",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.crypto.qtesla.QTESLASecurityCategory",
+     "com.shopee.app.data.store.setting.CategoryRecommendationActive",
+     "com.shopee.app.data.store.setting.CategoryRecommendationActive$TypeAdapter",
+     "com.shopee.app.data.viewmodel.EditCategoryData",
+     "com.shopee.app.data.viewmodel.EditCategoryData$EditCategory",
+     "com.shopee.app.data.viewmodel.chat.ChatFaqCategoryListMessage",
+     "com.shopee.app.data.viewmodel.chat.ChatFaqMessage$ChatFaqCategory",
+     "com.shopee.app.data.viewmodel.noti.category.CategoryNode",
+     "com.shopee.app.database.orm.bean.noti.DBCategory"
+    ]
+   },
+   "product": {
+    "count": 555,
+    "sample": [
+     "com.facebook.appevents.AppEventsLogger$ProductAvailability",
+     "com.facebook.appevents.AppEventsLogger$ProductCondition",
+     "com.fis.ekyc.nfc.build_in.bouncycastle.pqc.math.ntru.polynomial.ProductFormPolynomial",
+     "com.google.android.gms.analytics.ecommerce.Product",
+     "com.google.android.gms.analytics.ecommerce.ProductAction",
+     "com.shopee.adstracking.models.ProductCard",
+     "com.shopee.android.pluginchat.domain.interactor.product.a",
+     "com.shopee.android.pluginchat.domain.interactor.product.a$a",
+     "com.shopee.android.pluginchat.domain.interactor.product.a$b",
+     "com.shopee.android.pluginchat.domain.interactor.product.a$c",
+     "com.shopee.android.pluginchat.domain.interactor.product.a$d",
+     "com.shopee.android.pluginchat.domain.interactor.product.a$e"
+    ]
+   },
+   "variant": {
+    "count": 148,
+    "sample": [
+     "com.facebook.appevents.iap.InAppPurchaseBillingClientWrapper$SkuDetailsResponseListenerWrapper",
+     "com.facebook.appevents.iap.InAppPurchaseSkuDetailsWrapper",
+     "com.facebook.appevents.iap.InAppPurchaseSkuDetailsWrapper$Companion",
+     "com.facebook.shopee.react.runtime.ReactHostImpl$ReactInstanceTaskUnwrapper",
+     "com.google.android.exoplayer2.source.hls.HlsTrackMetadataEntry$VariantInfo",
+     "com.google.android.exoplayer2.source.hls.HlsTrackMetadataEntry$VariantInfo$a",
+     "com.google.android.gms.common.api.internal.TaskUtil",
+     "com.shopee.adstracking.models.RskuListInfo",
+     "com.shopee.app.data.store.setting.DiskUsageManagerConfig",
+     "com.shopee.app.data.store.setting.DiskUsageManagerConfig$Companion",
+     "com.shopee.app.diskusagemanager.AppWebViewCleanupCallback",
+     "com.shopee.app.diskusagemanager.a"
+    ]
+   },
+   "inventory": {
+    "count": 38,
+    "sample": [
+     "com.amazonaws.services.s3.model.GetBucketInventoryConfigurationResult",
+     "com.amazonaws.services.s3.model.ListBucketInventoryConfigurationsResult",
+     "com.amazonaws.services.s3.model.inventory.InventoryConfiguration",
+     "com.amazonaws.services.s3.model.inventory.InventoryDestination",
+     "com.amazonaws.services.s3.model.inventory.InventoryFilter",
+     "com.amazonaws.services.s3.model.inventory.InventoryFilterPredicate",
+     "com.amazonaws.services.s3.model.inventory.InventoryPrefixPredicate",
+     "com.amazonaws.services.s3.model.inventory.InventoryS3BucketDestination",
+     "com.amazonaws.services.s3.model.inventory.InventorySchedule",
+     "com.amazonaws.services.s3.model.transform.XmlResponsesSaxParser$GetBucketInventoryConfigurationHandler",
+     "com.amazonaws.services.s3.model.transform.XmlResponsesSaxParser$ListBucketInventoryConfigurationsHandler",
+     "com.shopee.app.data.viewmodel.chat.ChatRestockReminderMessage"
+    ]
+   },
+   "seller": {
+    "count": 842,
+    "sample": [
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.a",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.a$a",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.b",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.b$a",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.b$b",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.b$c",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c$a",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c$b",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c$c",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c$d",
+     "com.shopee.android.pluginchat.domain.interactor.buyerseller.c$e"
+    ]
+   },
+   "store": {
+    "count": 1526,
+    "sample": [
+     "com.fis.ekyc.nfc.build_in.bouncycastle.util.Store",
+     "com.garena.reactpush.store.a",
+     "com.garena.reactpush.store.b",
+     "com.garena.reactpush.store.c",
+     "com.garena.reactpush.store.c$a",
+     "com.garena.reactpush.store.c$b",
+     "com.garena.reactpush.store.c$c",
+     "com.garena.reactpush.store.c$d",
+     "com.garena.reactpush.store.c$e",
+     "com.garena.reactpush.store.c$f",
+     "com.garena.reactpush.store.c$g",
+     "com.garena.reactpush.store.c$h"
+    ]
+   },
+   "refund": {
+    "count": 101,
+    "sample": [
+     "com.shopee.app.data.viewmodel.chat.returnrefund.ClickRREntranceNotiEvent",
+     "com.shopee.app.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam",
+     "com.shopee.app.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$CurrentUser",
+     "com.shopee.app.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$OppositeUser",
+     "com.shopee.app.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$PageType",
+     "com.shopee.app.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$Scenario",
+     "com.shopee.app.data.viewmodel.chat.returnrefund.RnSelectRROrderPageParam$UserType",
+     "com.shopee.app.data.viewmodel.chat.returnrefund.SwitchRROrderEvent",
+     "com.shopee.app.data.viewmodel.order.ReturnItem",
+     "com.shopee.app.database.orm.bean.DBRefund",
+     "com.shopee.app.network.http.data.chat.GetOrderReturnStatusListRequest",
+     "com.shopee.app.network.http.data.chat.GetOrderReturnStatusListResponse"
+    ]
+   },
+   "notification": {
+    "count": 1656,
+    "sample": [
+     "android.app.Notification",
+     "android.app.Notification$Action",
+     "android.app.Notification$Action$Builder",
+     "android.app.Notification$BigPictureStyle",
+     "android.app.Notification$BigTextStyle",
+     "android.app.Notification$BubbleMetadata",
+     "android.app.Notification$BubbleMetadata$Builder",
+     "android.app.Notification$Builder",
+     "android.app.Notification$DecoratedCustomViewStyle",
+     "android.app.Notification$Extender",
+     "android.app.Notification$InboxStyle",
+     "android.app.Notification$MessagingStyle"
+    ]
+   },
+   "chat": {
+    "count": 13352,
+    "sample": [
+     "com.shopee.android.pluginchat.ChatFeatureProvider",
+     "com.shopee.android.pluginchat.ChatFeatureProvider$a",
+     "com.shopee.android.pluginchat.ChatFeatureProvider$b",
+     "com.shopee.android.pluginchat.ChatFeatureProvider$c",
+     "com.shopee.android.pluginchat.ChatFeatureProvider$d",
+     "com.shopee.android.pluginchat.a",
+     "com.shopee.android.pluginchat.b",
+     "com.shopee.android.pluginchat.c",
+     "com.shopee.android.pluginchat.c$a",
+     "com.shopee.android.pluginchat.c$b",
+     "com.shopee.android.pluginchat.c$c",
+     "com.shopee.android.pluginchat.c$d"
+    ]
+   },
+   "auth": {
+    "count": 3734,
+    "sample": [
+     "android.accounts.AuthenticatorException",
+     "android.content.DialogInterface",
+     "android.content.DialogInterface$OnCancelListener",
+     "android.content.DialogInterface$OnClickListener",
+     "android.content.DialogInterface$OnDismissListener",
+     "android.content.DialogInterface$OnKeyListener",
+     "android.content.DialogInterface$OnShowListener",
+     "android.hardware.biometrics.BiometricPrompt$AuthenticationCallback",
+     "android.hardware.biometrics.BiometricPrompt$AuthenticationResult",
+     "android.hardware.fingerprint.FingerprintManager$AuthenticationCallback",
+     "android.hardware.fingerprint.FingerprintManager$AuthenticationResult",
+     "com.amazonaws.auth.AWS4Signer"
+    ]
+   },
+   "live": {
+    "count": 1671,
+    "sample": [
+     "androidx.lifecycle.LiveData",
+     "androidx.lifecycle.LiveData$LifecycleBoundObserver",
+     "androidx.lifecycle.LiveData$a",
+     "androidx.lifecycle.LiveData$b",
+     "androidx.lifecycle.LiveData$c",
+     "com.mmc.player.externalio.live.QuicDataSourceManager",
+     "com.mmc.player.externalio.live.QuicDataSourceManager$1",
+     "com.mmc.player.externalio.live.QuicDataSourceManager$2",
+     "com.mmc.player.externalio.live.QuicDataSourceManager$InstanceHolder",
+     "com.mmc.player.externalio.live.QuicLiveDataSource",
+     "com.mmc.player.externalio.live.QuicLiveDataSource$1",
+     "com.mmc.player.externalio.live.QuicLiveDataSource$EventListener"
+    ]
+   },
+   "analytics": {
+    "count": 196,
+    "sample": [
+     "com.amazonaws.services.s3.model.ListBucketAnalyticsConfigurationsResult",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsAndOperator",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsConfiguration",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsExportDestination",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsFilter",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsFilterPredicate",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsNAryOperator",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsPrefixPredicate",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsS3BucketDestination",
+     "com.amazonaws.services.s3.model.analytics.AnalyticsTagPredicate",
+     "com.amazonaws.services.s3.model.analytics.StorageClassAnalysis",
+     "com.amazonaws.services.s3.model.analytics.StorageClassAnalysisDataExport"
+    ]
+   }
+  }
+ },
+ "tokopedia-buyer": {
+  "total": 288006,
+  "groups": {
+   "cart": {
+    "count": 144,
+    "sample": [
+     "EcPdpPreloadCartInfoSettingModel",
+     "com.bytedance.android.livesdk.model.message.AddToCartButton",
+     "com.bytedance.android.livesdk.model.message._AddToCartButton_ProtoDecoder",
+     "com.shopify.checkout.models.CartInfo",
+     "com.shopify.checkout.models.CartLine",
+     "com.shopify.checkout.models.CartLineImage",
+     "com.ss.android.ugc.aweme.ab.EcSearchNoCartDiversionConfigModel",
+     "com.ss.android.ugc.aweme.ab.SearchCartConfig",
+     "com.ss.android.ugc.aweme.dsp.experiment.MusicArtistCertificationConfig",
+     "com.ss.android.ugc.aweme.ecommerce.base.cart.cache.CartCache",
+     "com.ss.android.ugc.aweme.ecommerce.base.cart.cache.CartCacheServiceImpl",
+     "com.ss.android.ugc.aweme.ecommerce.base.cart.cache.CartPreloadConfig"
+    ]
+   },
+   "checkout": {
+    "count": 304,
+    "sample": [
+     "com.bytedance.ies.ugc.aweme.rich.model.feed.model.commercialize.adshopifycheckout.ShopifyCheckoutEntity",
+     "com.bytedance.ies.ugc.aweme.rich.model.feed.model.commercialize.amazoncheckoutad.AmazonCheckoutAdModel",
+     "com.bytedance.ies.ugc.aweme.rich.model.feed.model.commercialize.amazoncheckoutad.AmazonCtaButtonStyle",
+     "com.bytedance.ies.ugc.aweme.rich.model.feed.model.commercialize.amazoncheckoutad.AmazonCtaButtonStyleModel",
+     "com.google.android.material.bottomsheet.PaymentCheckoutSheetBehavior",
+     "com.shopify.checkout.R$drawable",
+     "com.shopify.checkout.R$id",
+     "com.shopify.checkout.R$string",
+     "com.shopify.checkout.R$styleable",
+     "com.shopify.checkout.models.Address",
+     "com.shopify.checkout.models.Authentication",
+     "com.shopify.checkout.models.AuthenticationVersion"
+    ]
+   },
+   "order": {
+    "count": 109,
+    "sample": [
+     "com.bytedance.android.pgc.wallet.base.subscribe.OrderSubSourceInfo",
+     "com.bytedance.ies.sdk.widgets.Ordering",
+     "com.bytedance.ies.sdk.widgets.Ordering$Companion",
+     "com.bytedance.pipo.ttpay.recharge.network.OrderDetail",
+     "com.shopify.checkout.models.OrderDetails",
+     "com.shopify.checkout.models.OrderDetails$PaymentMethod",
+     "com.ss.android.ugc.aweme.commercialize.model.OrderMessage",
+     "com.ss.android.ugc.aweme.commercialize.ucp.impl.data.ordersv2.CheckoutOrderDetails",
+     "com.ss.android.ugc.aweme.commercialize.ucp.impl.data.ordersv2.LocalOrderWrapper",
+     "com.ss.android.ugc.aweme.commercialize.ucp.impl.data.ordersv2.OrderApiService",
+     "com.ss.android.ugc.aweme.commercialize.ucp.impl.data.ordersv2.OrderFirstPageCacheV1",
+     "com.ss.android.ugc.aweme.commercialize.ucp.impl.data.ordersv2.OrderPendingCacheV1"
+    ]
+   },
+   "payment": {
+    "count": 715,
+    "sample": [
+     "EcomPaymentStyleModel",
+     "com.bytedance.android.livesdk.chatroom.api.PaymentCancellationReason",
+     "com.bytedance.android.livesdk.comp.api.pcs.data.setting.LivePcsPaymentDetailErrorCodeMockSetting",
+     "com.bytedance.android.livesdk.comp.api.pcs.data.setting.LivePcsPaymentErrorCodeMockSetting",
+     "com.bytedance.android.livesdk.comp.api.pcs.data.setting.LivePcsPaymentGpHelperUrlSetting",
+     "com.bytedance.android.livesdk.comp.api.subscription.setting.LiveSubPaymentDetailErrorCodeMockSetting",
+     "com.bytedance.android.livesdk.comp.api.subscription.setting.LiveSubPaymentErrorCodeMockSetting",
+     "com.bytedance.android.livesdk.comp.api.subscription.setting.LiveSubPaymentGpHelperUrlSetting",
+     "com.bytedance.android.livesdk.livesetting.subscription.LiveSubscriptionPaymentShowFeedbackQuestionnaireSetting",
+     "com.bytedance.android.livesdk.livesetting.subscription.LiveSubscriptionPaymentTimeCostOptimization",
+     "com.bytedance.android.livesdk.livesetting.wallet.LiveIAPRefactorPaymentRestoreSetting",
+     "com.bytedance.android.livesdk.livesetting.wallet.LiveIAPRefactorPaymentSetting"
+    ]
+   },
+   "wallet": {
+    "count": 840,
+    "sample": [
+     "com.bytedance.WalletRechargeService",
+     "com.bytedance.android.live.broadcast.model.WalletRewardsContainerInfo",
+     "com.bytedance.android.live.broadcast.model._WalletRewardsContainerInfo_ProtoDecoder",
+     "com.bytedance.android.live.wallet.IWalletCenter",
+     "com.bytedance.android.live.wallet.IWalletExceptionService",
+     "com.bytedance.android.live.wallet.IWalletExchange",
+     "com.bytedance.android.live.wallet.IWalletService",
+     "com.bytedance.android.live.wallet.OWalletServiceDummy",
+     "com.bytedance.android.live.wallet.api.ILocationPickerService",
+     "com.bytedance.android.live.wallet.api.IapApi",
+     "com.bytedance.android.live.wallet.api.R$drawable",
+     "com.bytedance.android.live.wallet.api.R$id"
+    ]
+   },
+   "shipping": {
+    "count": 227,
+    "sample": [
+     "com.bytedance.android.livesdk.livesetting.linkmic.MultiGuestNoticeBoardDeliveryOpt",
+     "com.google.android.gms.wallet.ShippingAddressRequirements",
+     "com.google.android.play.featuredelivery.R$drawable",
+     "com.google.android.play.featuredelivery.R$id",
+     "com.google.android.play.featuredelivery.R$string",
+     "com.google.android.play.featuredelivery.R$styleable",
+     "com.shopify.checkout.models.errors.violations.DeliveryErrorCode",
+     "com.shopify.checkout.models.errors.violations.DeliveryErrorCodeTypeAdapter",
+     "com.shopify.checkout.models.errors.violations.DeliveryErrorPayload",
+     "com.ss.android.ugc.aweme.absetting.AddETPropPanelDeliverySourceExperimentConfig",
+     "com.ss.android.ugc.aweme.ad.feed.model.OleDeliveryInfo",
+     "com.ss.android.ugc.aweme.commercialize.ucp.impl.databinding.LayoutPdpLogisticsBinding"
+    ]
+   },
+   "address": {
+    "count": 440,
+    "sample": [
+     "android.location.Address",
+     "com.bytedance.android.livesdk.livesetting.linkmic.cohost.CoHostQuickPairTagQaAddress",
+     "com.bytedance.android.livesdk.subscribe.model.BillingAddress",
+     "com.bytedance.android.pgcsdk.subscribe.model.PGCBillingAddress",
+     "com.bytedance.i18n.location.api.Address",
+     "com.bytedance.i18n.location.api.internal.GsonHelper$AddressTypeAdapter",
+     "com.google.android.gms.identity.intents.UserAddressRequest",
+     "com.google.android.gms.identity.intents.model.UserAddress",
+     "com.google.android.gms.tapandpay.issuer.UserAddress",
+     "com.google.android.gms.wallet.ShippingAddressRequirements",
+     "com.shopify.checkout.models.Address",
+     "com.ss.android.ugc.aweme.ad.ecp.model.ShopifyEcpCheckout$Payment$Instrument$BillingAddress"
+    ]
+   },
+   "wishlist": {
+    "count": 325,
+    "sample": [
+     "com.by.andInflater.common_feed_layout_video_favorite",
+     "com.bytedance.android.live.liveinteract.multilive.model.PlaybookFavoriteParams",
+     "com.bytedance.android.live.liveinteract.multilive.model.PlaybookFavoriteResponse",
+     "com.bytedance.android.live.liveinteract.multilive.model.PlaybookFavoriteResponse$ResponseData",
+     "com.bytedance.android.live.liveinteract.multilive.model.PlaybookUnfavoriteParams",
+     "com.bytedance.android.live.liveinteract.multilive.model.PlaybookUnfavoriteResponse",
+     "com.bytedance.android.live.liveinteract.multilive.model.PlaybookUnfavoriteResponse$ResponseData",
+     "com.bytedance.android.live.liveinteract.multilive.model._PlaybookFavoriteResponse_ResponseData_ProtoDecoder",
+     "com.bytedance.android.live.liveinteract.multilive.model._PlaybookUnfavoriteResponse_ResponseData_ProtoDecoder",
+     "com.bytedance.android.livesdk.gift.model.GetWishlistRequestParams",
+     "com.bytedance.android.livesdk.gift.model.GetWishlistResponse",
+     "com.bytedance.android.livesdk.gift.model.WishListResponse"
+    ]
+   },
+   "review": {
+    "count": 1056,
+    "sample": [
+     "android.hardware.Camera$PreviewCallback",
+     "android.media.Rating",
+     "android.support.v4.media.RatingCompat",
+     "android.view.TextureView",
+     "android.view.TextureView$SurfaceTextureListener",
+     "android.view.inputmethod.PreviewableHandwritingGesture",
+     "android.widget.RatingBar",
+     "androidx.compose.ui.tooling.PreviewActivity",
+     "androidx.compose.ui.tooling.preview.R$drawable",
+     "androidx.compose.ui.tooling.preview.R$id",
+     "androidx.compose.ui.tooling.preview.R$string",
+     "androidx.compose.ui.tooling.preview.R$styleable"
+    ]
+   },
+   "voucher": {
+    "count": 406,
+    "sample": [
+     "com.bytedance.android.livesdk.model.message.VideoLiveCouponRcmdMessage",
+     "com.bytedance.android.livesdk.model.message.Voucher",
+     "com.bytedance.android.livesdk.model.message._VideoLiveCouponRcmdMessage_ProtoDecoder",
+     "com.bytedance.android.livesdk.model.message._Voucher_ProtoDecoder",
+     "com.bytedance.android.livesdk.model.message.ext.EcTaskRefreshCouponListEntity",
+     "com.bytedance.android.livesdk.model.message.ext.EcTaskRefreshCouponListMessage",
+     "com.bytedance.android.livesdk.model.message.ext._EcTaskRefreshCouponListEntity_ProtoDecoder",
+     "com.bytedance.android.livesdk.model.message.ext._EcTaskRefreshCouponListMessage_ProtoDecoder",
+     "com.bytedance.ies.ugc.aweme.commwecialize.ba.api.BACouponApi",
+     "com.bytedance.ies.ugc.aweme.commwecialize.ba.api.BACouponApi$BaseResponse",
+     "com.bytedance.ies.ugc.aweme.commwecialize.ba.api.BACouponApi$ReceiveResponse",
+     "com.bytedance.ies.ugc.aweme.commwecialize.ba.model.CouponRedeemedStateVM"
+    ]
+   },
+   "promotion": {
+    "count": 617,
+    "sample": [
+     "com.appsflyer.share.CrossPromotionHelper",
+     "com.by.andInflater.common_feed_gift_promotion_banner",
+     "com.by.andInflater.im_story_reveal_promotion_banner",
+     "com.bytedance.android.live.broadcast.model.CampaignBannerData",
+     "com.bytedance.android.live.broadcast.model._CampaignBannerData_ProtoDecoder",
+     "com.bytedance.android.live.toolbar.CampaignCenterShowHintChannel",
+     "com.bytedance.android.livesdk.api.revenue.strategy.channel.CloseCampaignPanelEvent",
+     "com.bytedance.android.livesdk.chatroom.api.CustomPromotion",
+     "com.bytedance.android.livesdk.chatroom.model.AnchorFinishInfoData$AnchorTargetPromotionLiveInfo",
+     "com.bytedance.android.livesdk.chatroom.model.AnchorFinishInfoData$CampaignCenter",
+     "com.bytedance.android.livesdk.chatroom.model.CampaignDisplayTag",
+     "com.bytedance.android.livesdk.chatroom.model.CampaignInfo"
+    ]
+   },
+   "search": {
+    "count": 3554,
+    "sample": [
+     "android.app.SearchableInfo",
+     "android.support.v4.media.MediaBrowserCompat$SearchResultReceiver",
+     "android.view.SearchEvent",
+     "androidx.appcompat.widget.SearchView$SavedState",
+     "com.by.andInflater.comment_header_search_layout",
+     "com.by.andInflater.common_feed_ec_search_bottom_banner",
+     "com.by.andInflater.common_feed_layout_search_swipe_up_guide",
+     "com.by.andInflater.discovery_search_fragment_reduce_overdraw",
+     "com.by.andInflater.ecommerce_search_comment_header_layout",
+     "com.by.andInflater.profile_search_fragment_middle",
+     "com.by.andInflater.profile_search_fragment_result",
+     "com.by.andInflater.profile_search_fragment_root"
+    ]
+   },
+   "category": {
+    "count": 201,
+    "sample": [
+     "android.icu.util.ULocale$Category",
+     "com.bumptech.glide.MemoryCategory",
+     "com.bytedance.android.live.liveinteract.multilive.model.LeaveCategorySurvey",
+     "com.bytedance.android.live.liveinteract.multilive.model.SubmitLeaveCategorySurveyParams",
+     "com.bytedance.android.live.liveinteract.multilive.model.SubmitLeaveCategorySurveyResponse",
+     "com.bytedance.android.live.liveinteract.multilive.model.SubmitLeaveCategorySurveyResponse$ResponseData",
+     "com.bytedance.android.livesdk.chatroom.api.SpaceTopicCategory",
+     "com.bytedance.android.livesdk.gift.model.GiftHubPageCategoryInfo",
+     "com.bytedance.android.livesdk.gift.model.GiftHubPageCategoryInfo$User",
+     "com.bytedance.android.livesdk.livesetting.broadcast.LiveEcEffectQueryCategory",
+     "com.bytedance.android.livesdk.livesetting.game.GameCategoryConfig",
+     "com.bytedance.android.livesdk.livesetting.game.GameCategoryConfig_OptTypeAdapter"
+    ]
+   },
+   "product": {
+    "count": 694,
+    "sample": [
+     "com.bytedance.android.live.wallet.model.IapProductGetParam",
+     "com.bytedance.android.livesdk.chatroom.model.UserProfileProduct",
+     "com.bytedance.android.livesdk.dataChannel.ECPreviewIndependentHasProduct",
+     "com.bytedance.android.livesdk.dataChannel.TtlsLiveProductNumber",
+     "com.bytedance.android.livesdk.iap.IapProductDetail",
+     "com.bytedance.android.livesdk.iap.IapSubscriptionProduct",
+     "com.bytedance.android.livesdk.livesetting.wallet.LiveWalletQueryProductTimeOut",
+     "com.bytedance.android.livesdk.model.message.BillboardProductConfig",
+     "com.bytedance.android.livesdk.model.message.BillboardProductPrice",
+     "com.bytedance.android.livesdk.model.message.Product",
+     "com.bytedance.android.livesdk.model.message.ProductAtmosphereTag",
+     "com.bytedance.android.livesdk.model.message.ProductPrice"
+    ]
+   },
+   "variant": {
+    "count": 378,
+    "sample": [
+     "X.SKU",
+     "X.SKu",
+     "X.SkU",
+     "X.Sku",
+     "com.bytedance.android.livesdk.chatroom.api.SMBBookingEventSKUInfo",
+     "com.bytedance.android.livesdk.chatroom.api.SMBServiceSKU",
+     "com.bytedance.android.livesdk.chatroom.api.SMBServiceSKU$BookingExtra",
+     "com.bytedance.android.livesdk.chatroom.api.SMBServiceSKU$DmExtra",
+     "com.bytedance.android.livesdk.chatroom.api.SMBServiceSKU$FormExtra",
+     "com.bytedance.android.livesdk.chatroom.api.SMBServiceSKU$SUbExtra",
+     "com.bytedance.android.livesdk.chatroom.api.SMBServiceSKU$ThirdPartyLinkExtra",
+     "com.bytedance.android.livesdk.comp.api.pcs.data.model.servicesku.PcsServiceSkuPageChannelEvent"
+    ]
+   },
+   "inventory": {
+    "count": 25,
+    "sample": [
+     "com.bytedance.android.livesdk.model.message.FlashSaleStock",
+     "com.bytedance.android.livesdk.model.message._FlashSaleStock_ProtoDecoder",
+     "com.bytedance.helios.api.config.InventoryConfig",
+     "com.bytedance.pumbaa.inventory.AggregatedEvent",
+     "com.bytedance.pumbaa.inventory.AggregatedEvent$Companion$myGson$1",
+     "com.bytedance.pumbaa.inventory.AggregatedEvent$Companion$myGson$2",
+     "com.bytedance.pumbaa.inventory.ApiCallingActionInvoker",
+     "com.bytedance.pumbaa.inventory.ApiCallingConfig",
+     "com.bytedance.pumbaa.inventory.ApiCallingServiceImpl",
+     "com.bytedance.pumbaa.inventory.ApiCallingServiceImpl$Companion",
+     "com.bytedance.pumbaa.inventory.IApiCallingService",
+     "com.bytedance.pumbaa.inventory.ReportManager"
+    ]
+   },
+   "seller": {
+    "count": 33,
+    "sample": [
+     "com.ss.android.ugc.aweme.ecommerce.base.messagecenter.SellerConversationViewHolder",
+     "com.ss.android.ugc.aweme.ecommerce.base.messagecenter.SellerMessageListViewModel",
+     "com.ss.android.ugc.aweme.ecommerce.base.messagecenter.api.SellerMessage",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.module.shipping.DeliveryBySellerInfoFragment",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.repository.dto.SellerDetailInfo",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.repository.dto.SellerDetailPopup",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.repository.dto.SellerInfo",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.repository.dto.SellerPromotion",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.repository.dto.SellerPromotionItem",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.repository.dto.SellerSellingPoint",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.us.business.shop.PdpBridgeSESSellerCell",
+     "com.ss.android.ugc.aweme.ecommerce.base.pdp.us.business.shop.USSESSellerModuleV2VH"
+    ]
+   },
+   "store": {
+    "count": 71,
+    "sample": [
+     "com.bytedance.applog.store.DbStore",
+     "com.bytedance.applog.store.DbStore$DbHandler",
+     "com.bytedance.bpea.store.policy.PrivacyPolicyStore",
+     "com.bytedance.bpea.store.policy.R$drawable",
+     "com.bytedance.bpea.store.policy.R$id",
+     "com.bytedance.bpea.store.policy.R$string",
+     "com.bytedance.bpea.store.policy.R$styleable",
+     "com.bytedance.i18n.region.network.model.AppStoreInfo",
+     "com.bytedance.pitaya.api.feature.store.AndroidFeatureStore",
+     "com.bytedance.pitaya.api.feature.store.AndroidFeatureStore$innerFeatureStore$1$1",
+     "com.bytedance.pitaya.api.feature.store.IFeatureStore",
+     "com.bytedance.pitaya.api.feature.store.PTYFeatureCallback"
+    ]
+   },
+   "refund": {
+    "count": 43,
+    "sample": [
+     "com.bytedance.android.livesdk.subscribe.model.RefundInfo",
+     "com.bytedance.android.pgcsdk.subscribe.model.PGCRefundInfo",
+     "com.ss.android.ugc.aweme.ecommerce.base.osp.module.us.refundable.USRefundableSampleCell",
+     "com.ss.android.ugc.aweme.ecommerce.base.osp.repository.dto.RefundableSampleModule",
+     "com.ss.android.ugc.aweme.minidrama.common.component.innerfeed.refund.viewmodel.SeriesRefundRatingViewModel",
+     "com.ss.android.ugc.aweme.model.PaidCollectionRefundResponse",
+     "com.ss.android.ugc.aweme.pipo.cashier.IPIPORefundCashierService",
+     "com.ss.android.ugc.aweme.pipo.cashier.cashier.api.CashierRefundInfo",
+     "com.ss.android.ugc.aweme.pipo.cashier.refund.PIPORefundCashierServiceImpl",
+     "com.ss.android.ugc.aweme.pipo.cashier.refund.api.RefundCashierApi",
+     "com.ss.android.ugc.aweme.pipo.cashier.refund.api.model.EmptyRefundOptionsContent",
+     "com.ss.android.ugc.aweme.pipo.cashier.refund.api.model.LinkBlock"
+    ]
+   },
+   "notification": {
+    "count": 262,
+    "sample": [
+     "android.app.Notification",
+     "android.app.Notification$Action",
+     "android.app.Notification$Action$Builder",
+     "android.app.Notification$BigPictureStyle",
+     "android.app.Notification$BigTextStyle",
+     "android.app.Notification$BubbleMetadata",
+     "android.app.Notification$Builder",
+     "android.app.Notification$DecoratedCustomViewStyle",
+     "android.app.Notification$Extender",
+     "android.app.Notification$InboxStyle",
+     "android.app.Notification$MediaStyle",
+     "android.app.Notification$MessagingStyle"
+    ]
+   },
+   "chat": {
+    "count": 2687,
+    "sample": [
+     "com.by.andInflater.im_chat_left_icon_error",
+     "com.by.andInflater.im_chat_left_icon_forward",
+     "com.by.andInflater.im_chat_loading_icon",
+     "com.by.andInflater.im_chatroom_intro_card",
+     "com.by.andInflater.im_fragment_chatroom_recall_msg_loading_ui",
+     "com.by.andInflater.im_item_maf_chat_list",
+     "com.by.andInflater.im_item_maf_chat_list_new",
+     "com.by.andInflater.im_item_session_inbox_group_chat_cell",
+     "com.by.andInflater.im_item_session_inbox_single_chat_cell",
+     "com.bytedance.android.live.adminsetting.ChatApproveApi",
+     "com.bytedance.android.live.livedecision.config.LiveChatLineMarginCommentLayerAdjustSetting",
+     "com.bytedance.android.live.liveinteract.api.VoiceChatLayoutChannel"
+    ]
+   },
+   "auth": {
+    "count": 1855,
+    "sample": [
+     "PipoBnplJsbRegisterConfig",
+     "PipoJsbRegisterOptimizeInfo",
+     "android.accounts.AbstractAccountAuthenticator",
+     "android.accounts.AccountAuthenticatorResponse",
+     "android.accounts.AuthenticatorException",
+     "android.content.DialogInterface",
+     "android.content.DialogInterface$OnCancelListener",
+     "android.content.DialogInterface$OnClickListener",
+     "android.content.DialogInterface$OnDismissListener",
+     "android.content.DialogInterface$OnKeyListener",
+     "android.content.DialogInterface$OnShowListener",
+     "android.hardware.biometrics.BiometricPrompt$AuthenticationCallback"
+    ]
+   },
+   "live": {
+    "count": 16927,
+    "sample": [
+     "androidx.compose.runtime.livedata.R$drawable",
+     "androidx.compose.runtime.livedata.R$id",
+     "androidx.compose.runtime.livedata.R$string",
+     "androidx.compose.runtime.livedata.R$styleable",
+     "androidx.lifecycle.CompatMediatorLiveData",
+     "androidx.lifecycle.CompatMediatorLiveData$Source",
+     "androidx.lifecycle.ComputableLiveData",
+     "androidx.lifecycle.ComputableLiveData$_liveData$1",
+     "androidx.lifecycle.CoroutineLiveData",
+     "androidx.lifecycle.CoroutineLiveData$clearSource$1",
+     "androidx.lifecycle.CoroutineLiveData$emitSource$1",
+     "androidx.lifecycle.CoroutineLiveDataKt"
+    ]
+   },
+   "analytics": {
+    "count": 662,
+    "sample": [
+     "com.bytedance.analytics.R$drawable",
+     "com.bytedance.analytics.R$id",
+     "com.bytedance.analytics.R$string",
+     "com.bytedance.analytics.R$styleable",
+     "com.bytedance.analytics.page.TrackerProcessLifecycleObserver",
+     "com.bytedance.analytics.util.BTMInstrumentationProxy",
+     "com.bytedance.analytics.util.BtmPageSourceConfigModel",
+     "com.bytedance.analytics.util.SwitchToBDBTMModel",
+     "com.bytedance.android.live.liveinteract.competition.game.event.BeansRequestLoadStatisticsEvent",
+     "com.bytedance.android.live.liveinteract.multilive.model.GetShareRevenueInfoParams",
+     "com.bytedance.android.live.liveinteract.multilive.model.GetShareRevenueInfoResponse",
+     "com.bytedance.android.live.liveinteract.multilive.model.GetShareRevenueInfoResponse$ResponseData"
+    ]
+   }
+  }
+ },
+ "tokopedia-seller": {
+  "total": 69032,
+  "groups": {
+   "cart": {
+    "count": 0,
+    "sample": []
+   },
+   "checkout": {
+    "count": 0,
+    "sample": []
+   },
+   "order": {
+    "count": 104,
+    "sample": [
+     "androidx.collection.OrderedScatterSet",
+     "androidx.collection.OrderedScatterSet$toString$1",
+     "androidx.collection.OrderedScatterSetKt",
+     "androidx.collection.OrderedSetWrapper",
+     "androidx.collection.OrderedSetWrapper$iterator$1",
+     "com.tiktokshop.seller.business.chatting.pigeon.detail.component.api.OrderInfoComponentApi",
+     "com.tiktokshop.seller.business.chatting.pigeon.detail.component.impl.OrderInfoComponent",
+     "com.tiktokshop.seller.business.chatting.pigeon.detail.component.impl.OrderInfoComponent$a",
+     "com.tiktokshop.seller.business.chatting.search_net.chunk.OrderChunk",
+     "com.tiktokshop.seller.business.ordertask.ExploreFragment",
+     "com.tiktokshop.seller.business.ordertask.ExploreFragment$a",
+     "com.tiktokshop.seller.business.ordertask.ExploreFragment$b"
+    ]
+   },
+   "payment": {
+    "count": 109,
+    "sample": [
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SettingPaymentMiddlePageBinding",
+     "com.google.android.gms.fido.fido2.api.common.GoogleThirdPartyPaymentExtension",
+     "common.OrderPayment",
+     "common.OrderPayment$a",
+     "common.PaymentElement",
+     "common.PaymentElement$a",
+     "common.PaymentMethod",
+     "common.PaymentMethod$a",
+     "common.PaymentMethodInfo",
+     "common.PaymentMethodInfo$a",
+     "common.PaymentMethodPolicy",
+     "common.PaymentMethodPolicy$a"
+    ]
+   },
+   "wallet": {
+    "count": 12,
+    "sample": [
+     "androidx.camera.core.impl.utils.ExifData$WhiteBalanceMode",
+     "com.bytedance.ies.nle.editor_jni.NLESegmentAudioLoudnessBalanceFilter",
+     "com.ss.android.vesdk.filterparam.VEAudioLoudnessBalanceFilter",
+     "com.ss.android.vesdk.filterparam.VEAudioLoudnessBalanceFilter$a",
+     "payment.GetBalanceData",
+     "payment.GetBalanceData$a",
+     "payment.QueryBalanceDetailData",
+     "payment.QueryBalanceDetailData$a",
+     "payment.data.BalanceDetail",
+     "payment.data.BalanceDetail$a",
+     "seller.PipoWalletAccount",
+     "seller.PipoWalletAccount$a"
+    ]
+   },
+   "shipping": {
+    "count": 149,
+    "sample": [
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageTypeLogisticDetailCardBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageTypeUserSendLogisticCardBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SettingDeliveryLayoutBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SettingDeliveryLayoutPlatformBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SettingDeliveryLayoutPlatformItemBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SettingDeliveryLayoutSellerBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SettingDeliveryProviderItemBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SettingDeliveryProviderLayoutBinding",
+     "com.tiktokshop.seller.business.chatting.conversation_detail.card.LogisticDetailCard",
+     "com.tiktokshop.seller.business.chatting.conversation_detail.card.LogisticDetailCard$a",
+     "com.tiktokshop.seller.business.chatting.conversation_detail.card.LogisticDetailCard$b",
+     "com.tiktokshop.seller.business.chatting.conversation_detail.cell.UserSendLogisticsMessageCell"
+    ]
+   },
+   "address": {
+    "count": 174,
+    "sample": [
+     "androidx.core.text.util.FindAddress",
+     "androidx.core.text.util.FindAddress$ZipRange",
+     "com.bytedance.i18n.location.api.internal.GsonHelper$AddressTypeAdapter",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddAddressFragmentBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressActivityBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressCardBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressCardGbBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressCardSgBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressCardUsBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressEditActivityBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressEditCardBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressEditCardEsBinding"
+    ]
+   },
+   "wishlist": {
+    "count": 4,
+    "sample": [
+     "com.ss.ugc.effectplatform.model.net.FetchFavoriteListResponse",
+     "com.ss.ugc.effectplatform.model.net.FetchFavoriteListResponse$Data",
+     "com.ss.ugc.effectplatform.model.net.ModfifyFavoriteResponse",
+     "com.twitter.sdk.android.core.services.FavoriteService"
+    ]
+   },
+   "review": {
+    "count": 205,
+    "sample": [
+     "android.hardware.Camera$PreviewCallback",
+     "android.media.Rating",
+     "android.support.v4.media.RatingCompat",
+     "android.support.v4.media.RatingCompat$a",
+     "android.view.TextureView",
+     "android.view.TextureView$SurfaceTextureListener",
+     "android.widget.RatingBar",
+     "androidx.activity.result.contract.ActivityResultContracts$TakePicturePreview",
+     "androidx.appcompat.widget.AppCompatRatingBar",
+     "androidx.camera.camera2.internal.compat.quirk.CaptureIntentPreviewQuirk",
+     "androidx.camera.camera2.internal.compat.quirk.Preview3AThreadCrashQuirk",
+     "androidx.camera.camera2.internal.compat.quirk.PreviewDelayWhenVideoCaptureIsBoundQuirk"
+    ]
+   },
+   "voucher": {
+    "count": 48,
+    "sample": [
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageElementVoucherBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatVoucherListActivityBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatVoucherListCellBinding",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity$a",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity$b",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity$c",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity$d",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity$e",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity$f",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity$g",
+     "com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity$h"
+    ]
+   },
+   "promotion": {
+    "count": 51,
+    "sample": [
+     "com.appsflyer.share.CrossPromotionHelper",
+     "common.FlashSale",
+     "common.FlashSale$a",
+     "common.Promotion",
+     "common.Promotion$a",
+     "product.data.PromotionInfo",
+     "product.data.PromotionInfo$a",
+     "seller.CampaignRewardDetail",
+     "seller.CampaignRewardDetail$a",
+     "seller.CampaignStatusLabel",
+     "seller.CampaignStatusLabel$a",
+     "seller.CompetitionCampaign"
+    ]
+   },
+   "search": {
+    "count": 286,
+    "sample": [
+     "android.app.SearchManager",
+     "android.app.SearchableInfo",
+     "android.support.v4.media.MediaBrowserCompat$SearchResultReceiver",
+     "android.view.SearchEvent",
+     "androidx.appcompat.widget.SearchView",
+     "androidx.appcompat.widget.SearchView$1",
+     "androidx.appcompat.widget.SearchView$10",
+     "androidx.appcompat.widget.SearchView$2",
+     "androidx.appcompat.widget.SearchView$3",
+     "androidx.appcompat.widget.SearchView$4",
+     "androidx.appcompat.widget.SearchView$5",
+     "androidx.appcompat.widget.SearchView$6"
+    ]
+   },
+   "category": {
+    "count": 144,
+    "sample": [
+     "android.icu.util.ULocale$Category",
+     "client.CategoryDetail",
+     "client.CategoryDetail$a",
+     "client.PullMessageByCategoryV2Data",
+     "client.PullMessageByCategoryV2Data$a",
+     "client.PullTaskMsgByCategoryData",
+     "client.PullTaskMsgByCategoryData$a",
+     "com.bytedance.i18n.magellan.business.message.impl.databinding.MessageCategoryActivityLayoutBinding",
+     "com.bytedance.i18n.magellan.business.message.impl.databinding.MessageCategoryCellFallbackBinding",
+     "com.bytedance.i18n.magellan.business.message.impl.databinding.MessageCategoryCellFullBinding",
+     "com.bytedance.i18n.magellan.business.message.impl.databinding.MessageCategoryCellLoadingFooterBinding",
+     "com.bytedance.i18n.magellan.business.message.impl.databinding.MessageCategoryCellSummaryBinding"
+    ]
+   },
+   "product": {
+    "count": 268,
+    "sample": [
+     "base_info.GetShopInfoByProductIdReq",
+     "base_info.GetShopInfoByProductIdReq$a",
+     "buyer.buyer_base_info.BuyerGetShopInfoByProductIdReq",
+     "buyer.buyer_base_info.BuyerGetShopInfoByProductIdReq$a",
+     "buyer.buyer_product.BuyerGetProductDetailReq",
+     "buyer.buyer_product.BuyerGetProductDetailReq$a",
+     "buyer.buyer_product.BuyerGetProductDetailResp",
+     "buyer.buyer_product.BuyerGetProductDetailResp$a",
+     "buyer.buyer_product.RealBuyerGetProductDetailResp",
+     "buyer.buyer_product.RealBuyerGetProductDetailResp$a",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageElementProductBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageElementProductListBinding"
+    ]
+   },
+   "variant": {
+    "count": 27,
+    "sample": [
+     "androidx.constraintlayout.widget.ConstraintLayoutStates$Variant",
+     "androidx.constraintlayout.widget.StateSet$Variant",
+     "com.google.android.material.color.utilities.Variant",
+     "common.SKUPrice",
+     "common.SKUPrice$a",
+     "common.SKUSaleProp",
+     "common.SKUSaleProp$a",
+     "common.SkuCard",
+     "common.SkuCard$a",
+     "im.cs.data.Sku",
+     "im.cs.data.Sku$a",
+     "logistics.data.OrderSKU"
+    ]
+   },
+   "inventory": {
+    "count": 35,
+    "sample": [
+     "com.bytedance.pumbaa.inventory.AggregatedEvent",
+     "com.bytedance.pumbaa.inventory.AggregatedEvent$Companion$myGson$1",
+     "com.bytedance.pumbaa.inventory.AggregatedEvent$Companion$myGson$2",
+     "com.bytedance.pumbaa.inventory.AggregatedEvent$a",
+     "com.bytedance.pumbaa.inventory.ApiCallingActionInvoker",
+     "com.bytedance.pumbaa.inventory.ApiCallingActionInvoker$a",
+     "com.bytedance.pumbaa.inventory.ApiCallingActionInvoker$b",
+     "com.bytedance.pumbaa.inventory.ApiCallingActionNewArchInvoker",
+     "com.bytedance.pumbaa.inventory.ApiCallingActionNewArchInvoker$a",
+     "com.bytedance.pumbaa.inventory.ApiCallingActionNewArchInvoker$b",
+     "com.bytedance.pumbaa.inventory.ApiCallingConfig",
+     "com.bytedance.pumbaa.inventory.ApiCallingFieldDefineProvider"
+    ]
+   },
+   "seller": {
+    "count": 8889,
+    "sample": [
+     "com.bytedance.i18n.magellan.business.link_account.impl.databinding.LinkAccountChooseTypePersonalSellerBinding",
+     "com.bytedance.i18n.magellan.business.link_account.impl.databinding.LinkAccountLinkEstablishedAccountSheetPersonalSellerBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerActivitySettingsBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAccountInfoActivityBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddAddressFragmentBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddTaxInfoFragmentBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressActivityBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressCardBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressCardGbBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressCardSgBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressCardUsBinding",
+     "com.bytedance.i18n.magellan.business.setting.impl.databinding.SellerInfoAddressEditActivityBinding"
+    ]
+   },
+   "store": {
+    "count": 422,
+    "sample": [
+     "base_info.GetShopInfoByOrderIdReq",
+     "base_info.GetShopInfoByOrderIdReq$a",
+     "base_info.GetShopInfoByProductIdReq",
+     "base_info.GetShopInfoByProductIdReq$a",
+     "base_info.GetShopInfoByShopIdReq",
+     "base_info.GetShopInfoByShopIdReq$a",
+     "base_info.GetShopInfoResp",
+     "base_info.GetShopInfoResp$a",
+     "base_info.ShopInfo",
+     "base_info.ShopInfo$a",
+     "buyer.buyer_base_info.BuyerGetShopInfoByOrderIdReq",
+     "buyer.buyer_base_info.BuyerGetShopInfoByOrderIdReq$a"
+    ]
+   },
+   "refund": {
+    "count": 18,
+    "sample": [
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatMessageTypeUserSendRefundCardBinding",
+     "com.tiktokshop.seller.business.chatting.conversation_detail.cell.UserSendRefundMessageCell",
+     "com.tiktokshop.seller.business.chatting.conversation_detail.cell.UserSendRefundMessageCell$a",
+     "com.tiktokshop.seller.business.chatting.conversation_detail.cell.UserSendRefundMessageCell$b",
+     "reverse.data.RetryRefundDetail",
+     "reverse.data.RetryRefundDetail$a",
+     "reverse.data.RetryRefundResponse",
+     "reverse.data.RetryRefundResponse$a",
+     "reverse.serv.RefundItem",
+     "reverse.serv.RefundItem$a",
+     "reverse.serv.RefundItemPreview",
+     "reverse.serv.RefundItemPreview$a"
+    ]
+   },
+   "notification": {
+    "count": 218,
+    "sample": [
+     "android.app.Notification",
+     "android.app.Notification$Action",
+     "android.app.Notification$Action$Builder",
+     "android.app.Notification$BigPictureStyle",
+     "android.app.Notification$BigTextStyle",
+     "android.app.Notification$BubbleMetadata",
+     "android.app.Notification$BubbleMetadata$Builder",
+     "android.app.Notification$Builder",
+     "android.app.Notification$CallStyle",
+     "android.app.Notification$DecoratedCustomViewStyle",
+     "android.app.Notification$DecoratedMediaCustomViewStyle",
+     "android.app.Notification$InboxStyle"
+    ]
+   },
+   "chat": {
+    "count": 2409,
+    "sample": [
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatBeginnersGuideBubbleLayoutBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatBottomActionDialogLayoutBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatCommonFooterLoadmoreBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatCommonLoadmoreBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatConversationAssignDialogBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatConversationAutoTagDialogBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatConversationBlockUserDialogBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatConversationCellBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatConversationContainerSkeletonBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatConversationCustomerDetailBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatConversationCustomerDetailInsightsBinding",
+     "com.bytedance.i18n.magellan.business.chatting.impl.databinding.ChatConversationCustomerDetailInsightsElementBinding"
+    ]
+   },
+   "auth": {
+    "count": 789,
+    "sample": [
+     "android.accounts.AuthenticatorException",
+     "android.content.DialogInterface",
+     "android.content.DialogInterface$OnCancelListener",
+     "android.content.DialogInterface$OnClickListener",
+     "android.content.DialogInterface$OnDismissListener",
+     "android.content.DialogInterface$OnKeyListener",
+     "android.content.DialogInterface$OnMultiChoiceClickListener",
+     "android.content.DialogInterface$OnShowListener",
+     "android.hardware.fingerprint.FingerprintManager$AuthenticationCallback",
+     "android.hardware.fingerprint.FingerprintManager$AuthenticationResult",
+     "android.webkit.HttpAuthHandler",
+     "androidx.core.content.ContextCompat$RegisterReceiverFlags"
+    ]
+   },
+   "live": {
+    "count": 524,
+    "sample": [
+     "androidx.camera.camera2.internal.Camera2CameraInfoImpl$RedirectableLiveData",
+     "androidx.camera.core.impl.LiveDataObservable",
+     "androidx.camera.core.impl.LiveDataObservable$LiveDataObserverAdapter",
+     "androidx.camera.core.impl.LiveDataObservable$Result",
+     "androidx.camera.view.ForwardingLiveData",
+     "androidx.lifecycle.CompatMediatorLiveData",
+     "androidx.lifecycle.CompatMediatorLiveData$Source",
+     "androidx.lifecycle.ComputableLiveData",
+     "androidx.lifecycle.ComputableLiveData$_liveData$1",
+     "androidx.lifecycle.CoroutineLiveData",
+     "androidx.lifecycle.CoroutineLiveData$1",
+     "androidx.lifecycle.CoroutineLiveData$clearSource$1"
+    ]
+   },
+   "analytics": {
+    "count": 24,
+    "sample": [
+     "com.bytedance.geckox.statistic.model.EventMessageModel",
+     "com.bytedance.geckox.statistic.model.SyncEventModel",
+     "com.bytedance.pns.engine.DecisionStatistics",
+     "com.bytedance.pns.engine.InitStatistics",
+     "com.bytedance.pns.pns_ttmachine_adapter.TTMStateExecutionTimeStatistics",
+     "com.bytedance.pns.pns_ttmachine_adapter.TTMStatePreprocessTimeStatistics",
+     "com.google.firebase.analytics.FirebaseAnalytics",
+     "com.google.firebase.analytics.a",
+     "com.google.firebase.analytics.b",
+     "com.google.firebase.analytics.c",
+     "com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar",
+     "com.google.firebase.analytics.connector.internal.a"
+    ]
+   }
+  }
+ }
+}

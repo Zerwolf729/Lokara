@@ -1,0 +1,326 @@
+# AndroidManifest component inventory — tokopedia-seller
+# Generated: 2026-12-16T02:44:40.170Z
+# Source: 09-evidence/raw/tokopedia-seller/android-package.json
+# Generator: 09-evidence/tools/extract-manifest-components.mjs
+# Package: com.tiktokshop.seller 11.3.1
+# Scope: base APK manifest only; split APKs carry separate manifests.
+
+## Counts
+activity_total=141
+activity-alias_total=3
+service_total=26
+receiver_total=9
+provider_total=13
+activity_exported=8
+activity-alias_exported=3
+service_exported=2
+receiver_exported=2
+provider_exported=0
+activity_including_alias=144
+intent_filter_blocks=23
+
+## Application
+application.name=com.bytedance.i18n.magellan.infra.scaffold.BaseApplication
+application.theme=@style/MuxTheme.App.Light
+application.label=@string/app_name
+application.networkSecurityConfig=@xml/network_security_config_release
+application.allowBackup=false
+application.extractNativeLibs=true
+application.appComponentFactory=androidx.core.app.CoreComponentFactory
+
+## Launcher activities (MAIN + LAUNCHER)
+LAUNCHER com.tiktokshop.seller.AppLauncher
+
+## Exported components
+ACTIVITY com.tiktokshop.seller.SplashActivity
+ACTIVITY com.bytedance.sdk.account.platform.tiktok.TiktokEntryActivity
+ACTIVITY com.tokopedia.loginkit.view.LoginLauncherActivity
+ACTIVITY com.bytedance.pumbaa.offline.base.PumbaaOfflineEntry
+ACTIVITY com.bytedance.pumbaa.offline.base.dialog.PumbaaOfflineDialog
+ACTIVITY net.openid.appauth.RedirectUriReceiverActivity
+ACTIVITY com.facebook.CustomTabActivity
+ACTIVITY com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity
+ACTIVITY-ALIAS com.tiktokshop.seller.AppLauncher
+ACTIVITY-ALIAS com.tiktokshop.seller.AppLauncher.ID
+ACTIVITY-ALIAS com.tiktokshop.seller.AppLauncher.Default
+SERVICE com.ss.android.message.NotifyService
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService permission=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION
+RECEIVER com.google.firebase.iid.FirebaseInstanceIdReceiver permission=com.google.android.c2dm.permission.SEND
+RECEIVER androidx.profileinstaller.ProfileInstallReceiver permission=android.permission.DUMP
+
+## Activity-alias entries
+ALIAS com.tiktokshop.seller.AppLauncher target=com.tiktokshop.seller.SplashActivity exported=true
+ALIAS com.tiktokshop.seller.AppLauncher.ID target=com.tiktokshop.seller.SplashActivity exported=true
+ALIAS com.tiktokshop.seller.AppLauncher.Default target=com.tiktokshop.seller.SplashActivity exported=true
+
+## All components
+ACTIVITY com.tiktokshop.seller.business.main.MainActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.setting.SettingsActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.notification.NotificationActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.delivery.DeliveryActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.delivery.provider.DeliveryProviderActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.language.LanguageActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.shop.ShopActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.upgrade.AppUpgradeDialogActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.about.AboutInformationActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.errorpage.ExceptionPageActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.timezone.TimeZoneActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.timezone.TimeZoneNoPermissonActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.setting.holidaymode.HolidayModeActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.sellerinfo.accountinfo.AccountInfoActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.sellerinfo.address.AddressActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.sellerinfo.address.edit.NewAddressActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.sellerinfo.business_info.BusinessInfoActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.sellerinfo.address.recommend.AddressRecommendActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.sellerinfo.business_info.ConfirmAddressActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.AccountLoginRegisterActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.password.activity.CreatePasswordActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.password.activity.ResetAccountPasswordActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.password.activity.ResetPinPasswordActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.twosv.verify.TwoSVActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.info_input.phone.EditPhoneActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.identity.VerifyActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.info_input.email.EditEmailActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.twosv.setting.TwoSVSettingActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.twosv.setting.totp.SetTotpActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.seller_plus.login.TokoBindingLoginRegisterActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.seller_plus.fast_onboarding.TokoFastOnboardingActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.business.seller_plus.toko_binding.TokoBindingActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account.impl.v2.add_info.AddEmailOrPhoneForThirdPartyBindingActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.reward.RewardActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.missions.MissionsActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.ordertask.SellOnTikTokActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.ordertask.SellOnTikTokEntranceActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.SplashActivity exported=true
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.entrance_page.AccountEntranceActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialAccountActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialVerifyActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialUpdateActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.official_account_page.OfficialRenameActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.LinkedAccountActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.MarketingAccountDetailActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.marketing_account_page.LinkedNewAccountResultActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.official_account_new_c2b_page.NewOfficialAccountActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.linkaccount.page.official_account_page_v3.OfficialAccountPageV3Activity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account_delete.delete.first.AccountDeleteFirstVerifyStep exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account_delete.delete.second.AccountDeleteSecondCheckCriteriaStep exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account_delete.delete.third.AccountDeleteThirdSignAgreementStep exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account_delete.delete.third.AccountDeleteFinishedActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account_delete.notice.AccountDeleteNoticeFirstStepActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.account_delete.notice.AccountDeleteNoticeSecondStepActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.user.impl.business.welcome.WelcomeActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.user.impl.business.exception.ExceptionActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.setting.ChatGreetingActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyListActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.setting.ChatSavedReplyEditActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.conversation_detail.customer.CustomerDetailActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.setting.ChatSettingActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.conversation_detail.translation.setting.ConversationTranslationSettingActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.setting.PersonalInformationActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.conversation_detail.ConversationDetailActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.conversation_detail.report.SelectableMessageActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.search.ConversationSearchActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.search_net.ConversationSearchNetActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.search_net.ConversationSearchListActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.chatting.voucher.IMVoucherListActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.feedback.list.FAQListActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.feedback.search.FAQSearchActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.feedback.email_ticket.EmailTicketActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.auto_generate.view.activities.AutoGeneratePreviewActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.auto_generate.view.activities.AutoGenerateVideoPreviewActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.onelink.EmptyActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.entry.ShopVideoEntryActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.feed.VideoFeedActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.player.VideoPlayerFeedActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.view.TemplateActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.view.VideoPlayerTemplateActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.view.NewVideoPlayerTemplateActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.details.HashtagDetailActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.details.SongDetailActivity exported=unspecified
+ACTIVITY com.bytedance.i18n.magellan.business.gallery.impl.chooser.ImageChooserActivity exported=unspecified
+ACTIVITY com.bytedance.i18n.magellan.business.gallery.impl.utils.permission.GoPermissionSettingsActivity exported=unspecified
+ACTIVITY com.bytedance.i18n.magellan.business.gallery.impl.viewer.ImageViewerActivity exported=unspecified
+ACTIVITY com.bytedance.i18n.magellan.business.gallery.impl.video.VideoPlayActivity exported=unspecified
+ACTIVITY com.bytedance.i18n.magellan.business.gallery.impl.cropper.ImageCropperActivity exported=unspecified
+ACTIVITY com.bytedance.i18n.magellan.business.gallery.impl.edit.ImageEditActivity exported=unspecified
+ACTIVITY com.bytedance.i18n.magellan.business.gallery.impl.capture.CustomCaptureActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.common_jsb.impl.gallery.SysCameraActivity exported=unspecified
+ACTIVITY com.bytedance.hybrid.spark.page.SparkActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.common_jsb.impl.pipo.jumio.PipoVerifyMiddleActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.common_jsb.impl.pipo.singpass.SingpassVerifyMiddleActivity exported=unspecified
+ACTIVITY com.bytedance.sdk.account.platform.tiktok.TiktokEntryActivity exported=true
+ACTIVITY com.bytedance.i18n.magellan.infra.stability.protector.SafeModeActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.message.view.MessageCategoryActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.message.view.MessageActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.push.PushActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.scancode.impl.activity.ScanCodeActivity exported=unspecified
+ACTIVITY com.tiktokshop.seller.business.scancode.impl.activity.ScanCodeTriggerActivity exported=unspecified
+ACTIVITY com.orbu.debug.ui.RecordReplayActivity exported=unspecified
+ACTIVITY com.orbu.debug.ui.MockActivity exported=unspecified
+ACTIVITY com.orbu.debug.ui.EntryActivity exported=unspecified
+ACTIVITY com.orbu.debug.ui.SystemAPIMockActivity exported=unspecified
+ACTIVITY com.orbu.debug.ui.NetworkMockActivity exported=unspecified
+ACTIVITY com.orbu.debug.ui.TestCostActivity exported=unspecified
+ACTIVITY com.orbu.debug.ui.App2AppMockActivity exported=unspecified
+ACTIVITY com.orbu.debug.ui.IllegalDFIDDetailActivity exported=unspecified
+ACTIVITY com.tokopedia.loginkit.view.LoginLauncherActivity exported=true
+ACTIVITY com.bytedance.pipo.kyc.singpass.PipoMiddleActivity exported=unspecified
+ACTIVITY com.bytedance.ies.xbridge.system.activity.GetPermissionActivity exported=unspecified
+ACTIVITY com.bytedance.ies.xbridge.base.activity.GetPermissionActivity exported=unspecified
+ACTIVITY com.bytedance.scene.ui.SceneContainerActivity exported=unspecified
+ACTIVITY com.bytedance.pumbaa.offline.base.PumbaaOfflineEntry exported=true
+ACTIVITY com.bytedance.pumbaa.offline.base.dialog.PumbaaOfflineDialog exported=true
+ACTIVITY com.kakao.sdk.auth.TalkAuthCodeActivity exported=false
+ACTIVITY com.kakao.sdk.auth.AuthCodeHandlerActivity exported=unspecified
+ACTIVITY com.ss.android.ShowDialogActivity exported=unspecified
+ACTIVITY com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity exported=unspecified
+ACTIVITY com.tts.oecverify.twiceverify.TwiceVerifyWebActivity exported=unspecified
+ACTIVITY com.bytedance.ies.powerpermissions.FakeActivity exported=unspecified
+ACTIVITY net.openid.appauth.AuthorizationManagementActivity exported=false
+ACTIVITY net.openid.appauth.RedirectUriReceiverActivity exported=true
+ACTIVITY com.facebook.FacebookActivity exported=unspecified
+ACTIVITY com.facebook.CustomTabMainActivity exported=unspecified
+ACTIVITY com.facebook.CustomTabActivity exported=true
+ACTIVITY com.bytedance.bdinstall.migrate.MigrateDetectorActivity exported=unspecified
+ACTIVITY com.ss.android.deviceregister.AActivity exported=unspecified
+ACTIVITY com.bytedance.push.notification.PushActivity exported=false
+ACTIVITY com.google.android.gms.auth.api.signin.internal.SignInHubActivity exported=false
+ACTIVITY com.google.android.gms.common.api.GoogleApiActivity exported=false
+ACTIVITY com.vk.api.sdk.ui.VKWebViewAuthActivity exported=unspecified
+ACTIVITY com.vk.api.sdk.ui.VKCaptchaActivity exported=unspecified
+ACTIVITY com.vk.api.sdk.ui.VKConfirmationActivity exported=unspecified
+ACTIVITY com.twitter.sdk.android.core.identity.OAuthActivity exported=false
+ACTIVITY com.journeyapps.barcodescanner.CaptureActivity exported=unspecified
+ACTIVITY com.linecorp.linesdk.auth.internal.LineAuthenticationActivity exported=false
+ACTIVITY com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity exported=true
+ACTIVITY com.google.android.play.core.common.PlayCoreDialogWrapperActivity exported=false
+ACTIVITY-ALIAS com.tiktokshop.seller.AppLauncher exported=true
+ACTIVITY-ALIAS com.tiktokshop.seller.AppLauncher.ID exported=true
+ACTIVITY-ALIAS com.tiktokshop.seller.AppLauncher.Default exported=true
+SERVICE com.ss.android.socialbase.downloader.downloader.DownloadService exported=unspecified
+SERVICE com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService exported=false
+SERVICE com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService exported=unspecified
+SERVICE com.bytedance.ies.stark.framework.StarkService exported=false
+SERVICE androidx.camera.core.impl.MetadataHolderService exported=false
+SERVICE com.bytedance.apm6.traffic.TrafficTransportService exported=false
+SERVICE com.ss.android.message.NotifyService exported=true
+SERVICE com.ss.android.message.log.LogService exported=false
+SERVICE com.ss.android.push.DefaultService exported=unspecified
+SERVICE com.ss.android.newmedia.redbadge.RedbadgeHandler exported=false
+SERVICE com.ss.android.newmedia.redbadge.RedBadgePushProcessService exported=unspecified
+SERVICE com.bytedance.common.wschannel.server.WsChannelService exported=false
+SERVICE com.bytedance.common.wschannel.client.WsClientService exported=false
+SERVICE com.google.android.gms.auth.api.signin.RevocationBoundService exported=true
+SERVICE com.fcm.service.SSGcmListenerService exported=false
+SERVICE com.fcm.service.FcmRegistrationJobIntentService exported=false
+SERVICE com.google.firebase.messaging.FirebaseMessagingService exported=false
+SERVICE com.google.firebase.components.ComponentDiscoveryService exported=false
+SERVICE com.google.android.gms.measurement.AppMeasurementService exported=false
+SERVICE com.google.android.gms.measurement.AppMeasurementJobService exported=false
+SERVICE androidx.room.MultiInstanceInvalidationService exported=false
+SERVICE com.google.android.datatransport.runtime.backends.TransportBackendDiscovery exported=false
+SERVICE com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService exported=false
+SERVICE com.ss.android.socialbase.downloader.notification.DownloadNotificationService exported=unspecified
+SERVICE com.ss.android.socialbase.downloader.impls.DownloadHandleService exported=unspecified
+SERVICE com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService exported=unspecified
+RECEIVER com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver exported=false
+RECEIVER com.bytedance.applog.collector.Collector exported=false
+RECEIVER com.ss.android.push.DefaultReceiver exported=unspecified
+RECEIVER com.google.firebase.iid.FirebaseInstanceIdReceiver exported=true
+RECEIVER com.google.android.gms.measurement.AppMeasurementReceiver exported=false
+RECEIVER com.facebook.CurrentAccessTokenExpirationBroadcastReceiver exported=false
+RECEIVER com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver exported=false
+RECEIVER androidx.profileinstaller.ProfileInstallReceiver exported=true
+RECEIVER com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver exported=false
+PROVIDER androidx.core.content.FileProvider exported=false
+PROVIDER com.bytedance.apm.battery.dao.MonitorContentProvider exported=false
+PROVIDER com.bytedance.ies.powerpermissions.PermissionsProvider exported=false
+PROVIDER androidx.startup.InitializationProvider exported=false
+PROVIDER com.bytedance.bdinstall.BDInstallProvider exported=false
+PROVIDER com.bytedance.common.wschannel.WsChannelMultiProcessSharedProvider exported=false
+PROVIDER com.ss.android.pushmanager.setting.PushMultiProcessSharedProvider exported=false
+PROVIDER com.bytedance.push.settings.storage.PushProvider exported=false
+PROVIDER com.google.firebase.provider.FirebaseInitProvider exported=false
+PROVIDER com.facebook.internal.FacebookInitProvider exported=false
+PROVIDER com.vk.api.sdk.internal.VKInitProvider exported=false
+PROVIDER com.ss.android.token.AuthTokenMultiProcessSharedProvider exported=false
+PROVIDER com.bytedance.android.sdk.ticketguard.TicketGuardProvider exported=false
+
+## Intent filter schemes
+SCHEME @string/ss_scheme_snssdk
+SCHEME fbconnect
+SCHEME https
+SCHEME lineauth
+SCHEME neveruse
+SCHEME ttseller
+SCHEME ttselleroauth
+
+## Intent filter hosts
+HOST *
+HOST cct.com.tiktokshop.seller
+HOST response
+HOST tiktokseller.onelink.me
+
+## Intent filter path prefixes
+
+## Intent filter exact paths
+
+## Intent filter actions
+ACTION android.intent.action.MAIN
+ACTION android.intent.action.VIEW
+
+## Permissions
+USES_PERMISSION android.permission.ACCESS_ADSERVICES_AD_ID
+USES_PERMISSION android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+USES_PERMISSION android.permission.ACCESS_NETWORK_STATE
+USES_PERMISSION android.permission.ACCESS_WIFI_STATE
+USES_PERMISSION android.permission.CAMERA
+USES_PERMISSION android.permission.INTERNET
+USES_PERMISSION android.permission.POST_NOTIFICATIONS
+USES_PERMISSION android.permission.READ_EXTERNAL_STORAGE
+USES_PERMISSION android.permission.READ_MEDIA_IMAGES
+USES_PERMISSION android.permission.READ_MEDIA_VIDEO
+USES_PERMISSION android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+USES_PERMISSION android.permission.RECEIVE_BOOT_COMPLETED
+USES_PERMISSION android.permission.VIBRATE
+USES_PERMISSION android.permission.WAKE_LOCK
+USES_PERMISSION android.permission.WRITE_EXTERNAL_STORAGE
+USES_PERMISSION com.android.launcher.permission.INSTALL_SHORTCUT
+USES_PERMISSION com.android.launcher.permission.UNINSTALL_SHORTCUT
+USES_PERMISSION com.google.android.c2dm.permission.RECEIVE
+USES_PERMISSION com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+USES_PERMISSION com.google.android.gms.permission.AD_ID
+USES_PERMISSION com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA
+USES_PERMISSION com.tiktokshop.seller.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+
+## Declared permissions
+DECLARED_PERMISSION com.tiktokshop.seller.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+
+## Required hardware features
+USES_FEATURE android.hardware.camera
+USES_FEATURE android.hardware.camera.any
+USES_FEATURE android.hardware.camera.autofocus
+USES_FEATURE android.hardware.camera.flash
+USES_FEATURE android.hardware.camera.front
+USES_FEATURE android.hardware.screen.landscape
+USES_FEATURE android.hardware.wifi
+
+## Queried packages (<queries><package>)
+QUERIED_PACKAGE com.android.vending
+QUERIED_PACKAGE com.facebook.katana
+QUERIED_PACKAGE com.instagram.android
+QUERIED_PACKAGE com.kakao.onetalk
+QUERIED_PACKAGE com.kakao.talk
+QUERIED_PACKAGE com.kakao.talk.alpha
+QUERIED_PACKAGE com.kakao.talk.sandbox
+QUERIED_PACKAGE com.kasikorn.retail.mbanking.wap
+QUERIED_PACKAGE com.krungsri.kma
+QUERIED_PACKAGE com.lemon.lvoverseas
+QUERIED_PACKAGE com.nc.tiktok.usmain
+QUERIED_PACKAGE com.scb.phone
+QUERIED_PACKAGE com.ss.android.ugc.trill
+QUERIED_PACKAGE com.tokopedia.tkpd
+QUERIED_PACKAGE com.zhiliaoapp.musically
+QUERIED_PACKAGE ktbcs.netbank
+QUERIED_PACKAGE th.co.truemoney.wallet

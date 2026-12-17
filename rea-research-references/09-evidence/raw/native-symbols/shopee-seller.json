@@ -1,0 +1,2416 @@
+{
+  "summary": {
+    "generatedAt": "2026-12-16T14:55:32.358Z",
+    "ref": "shopee-seller",
+    "libraryDir": "C:\\CODES\\Campus-Project\\TAB\\lokara\\reverse-engineering-anything\\00-reference-apks\\shopee-seller\\decoded\\config.arm64_v8a\\lib\\arm64-v8a",
+    "totalEntries": 159,
+    "elfLibraries": 159,
+    "nonElfEntries": 0,
+    "librariesWithJni": 95,
+    "totalJniExports": 834,
+    "totalExportedFunctions": 65282,
+    "architectures": [
+      "ELF64/AArch64"
+    ]
+  },
+  "libraries": [
+    {
+      "library": "libGXAnalyzeAndroid.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 60,
+      "undefinedSymbols": 58,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libNornTarget.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 3,
+      "undefinedSymbols": 3,
+      "jniExportCount": 2,
+      "jniExports": [
+        "JNI_OnLoad",
+        "Java_com_shopee_norns_sample_target_SoTarget_getTargetString"
+      ]
+    },
+    {
+      "library": "libPNCT.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 6,
+      "undefinedSymbols": 6,
+      "jniExportCount": 2,
+      "jniExports": [
+        "Java_com_shopee_demoluban_portal_PortalTestDemo_testMMap",
+        "Java_com_shopee_demoluban_portal_PortalTestDemo_triggerNativeCrash"
+      ]
+    },
+    {
+      "library": "libSNNEngine.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1320,
+      "undefinedSymbols": 127,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libSargeras.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 36,
+      "undefinedSymbols": 414,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libSulfuras.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 26,
+      "undefinedSymbols": 209,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libaffinity.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 4,
+      "undefinedSymbols": 7,
+      "jniExportCount": 3,
+      "jniExports": [
+        "Java_com_shopee_affinity_SocAffinity_getAffinity",
+        "Java_com_shopee_affinity_SocAffinity_getCores",
+        "Java_com_shopee_affinity_SocAffinity_setAffinity"
+      ]
+    },
+    {
+      "library": "libalc_minimp4_muxer.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 4,
+      "undefinedSymbols": 46,
+      "jniExportCount": 4,
+      "jniExports": [
+        "Java_com_shopee_livenesscheckaurora_video_MiniMp4BitmapEncoder_nativeFinish",
+        "Java_com_shopee_livenesscheckaurora_video_MiniMp4BitmapEncoder_nativeWriteH264",
+        "Java_com_shopee_livenesscheckaurora_video_MiniMp4BitmapEncoder_nativeRelease",
+        "Java_com_shopee_livenesscheckaurora_video_MiniMp4BitmapEncoder_nativeInit"
+      ]
+    },
+    {
+      "library": "libanr.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 418,
+      "undefinedSymbols": 282,
+      "jniExportCount": 6,
+      "jniExports": [
+        "Java_com_shopee_luban_module_anr_business_AnrModule_dumpForSigQuit",
+        "Java_com_shopee_luban_module_anr_business_AnrCommon_getBuildId",
+        "Java_com_shopee_luban_module_anr_business_AnrCommon_getHookStatus",
+        "Java_com_shopee_luban_module_anr_business_AnrCommon_installAnrMonitor",
+        "Java_com_shopee_luban_module_nativecrash_business_NativeCrashModule_realGetinaryArch",
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libavif_android.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1117,
+      "undefinedSymbols": 73,
+      "jniExportCount": 12,
+      "jniExports": [
+        "Java_org_aomedia_avif_android_AvifDecoder_createDecoder",
+        "Java_org_aomedia_avif_android_AvifDecoder_nextFrame",
+        "Java_org_aomedia_avif_android_AvifDecoder_decode",
+        "Java_org_aomedia_avif_android_AvifDecoder_nthFrame",
+        "Java_org_aomedia_avif_android_AvifDecoder_versionString",
+        "JNI_OnLoad",
+        "Java_org_aomedia_avif_android_AvifDecoder_destroyDecoder",
+        "Java_org_aomedia_avif_android_AvifDecoder_isAvifImage",
+        "Java_org_aomedia_avif_android_AvifDecoder_decodeThreadPriority",
+        "Java_org_aomedia_avif_android_AvifDecoder_resultToString",
+        "Java_org_aomedia_avif_android_AvifDecoder_getInfo",
+        "Java_org_aomedia_avif_android_AvifDecoder_nextFrameIndex"
+      ]
+    },
+    {
+      "library": "libbinder_call.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 442,
+      "undefinedSymbols": 81,
+      "jniExportCount": 1,
+      "jniExports": [
+        "Java_com_shopee_luban_base_bindercall_BinderCall_init"
+      ]
+    },
+    {
+      "library": "libbsdiff-lib.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 35,
+      "undefinedSymbols": 29,
+      "jniExportCount": 1,
+      "jniExports": [
+        "Java_com_shopee_bsdiff_BSDiff_bsPatch"
+      ]
+    },
+    {
+      "library": "libbytehook.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 20,
+      "undefinedSymbols": 75,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libc++_shared.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1499,
+      "undefinedSymbols": 132,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libcpu.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 46,
+      "undefinedSymbols": 96,
+      "jniExportCount": 10,
+      "jniExports": [
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nFixStackTraceTimeout",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nGetStackTraceByTid",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nGetTidFromThread",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nFixThreadSuspendTimeout",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nDumpThreadTrace",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nGetThreadStatFromTid",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nGetTidsFromThreads",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nGetArtThreadId",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nReadAllThreadStats",
+        "Java_com_shopee_luban_cpu_CpuNativeImpl_nReadProcessCpuStats"
+      ]
+    },
+    {
+      "library": "libeuler.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 2169,
+      "undefinedSymbols": 350,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libeuler_engine_jni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1375,
+      "undefinedSymbols": 140,
+      "jniExportCount": 34,
+      "jniExports": [
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getStringArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_algorithmReset",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint3Result",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getFloatArrayArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint3FArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_disable",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getRectResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint2FResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getIntArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getImageResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getVersion",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_enableLogCat",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getFloatArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_prepare",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint2Result",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_setModel",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_setFloatParam",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint2ArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint3FResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint2FArrayArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_enable",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint2FArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getRectFResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint3ArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getRectFArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getRectArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getPoint3FArrayArrayResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_execute",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getErrorMessage",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getAbilityDependency",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getIntResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_setStringParam",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_getFloatResult",
+        "Java_com_shopee_sz_mmusdk_EulerEngine_setIntParam"
+      ]
+    },
+    {
+      "library": "libfabricjni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 4045,
+      "undefinedSymbols": 310,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libfastjsstack.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 388,
+      "undefinedSymbols": 111,
+      "jniExportCount": 7,
+      "jniExports": [
+        "Java_com_shopee_luban_fastjsstack_FastJSStack_init",
+        "Java_com_shopee_luban_fastjsstack_FastJSStack_nativeStartSampling",
+        "Java_com_shopee_luban_fastjsstack_FastJSStack_nativeGetJSStack",
+        "Java_com_shopee_luban_fastjsstack_FastJSStack_nativeGetTid",
+        "Java_com_shopee_luban_fastjsstack_FastJSStack_nativeSuspendSampling",
+        "Java_com_shopee_luban_fastjsstack_FastJSStack_nativeStopSampling",
+        "Java_com_shopee_luban_fastjsstack_FastJSStack_nativeDumpSampling"
+      ]
+    },
+    {
+      "library": "libfaststack.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1300,
+      "undefinedSymbols": 169,
+      "jniExportCount": 11,
+      "jniExports": [
+        "Java_com_shopee_luban_faststack_FastStack_nativeMonitoringBlockingGc",
+        "Java_com_shopee_luban_faststack_FastStack_nativeDumpMethod",
+        "Java_com_shopee_luban_faststack_FastStack_nativeFastJavaStacktrace1",
+        "Java_com_shopee_luban_faststack_FastStack_nativeFastJavaStacktrace2",
+        "Java_com_shopee_luban_faststack_FastStack_nativeFastJavaStacktrace3",
+        "Java_com_shopee_luban_faststack_FastStack_init",
+        "Java_com_shopee_luban_faststack_FastStack_nativeStopBlockingGc",
+        "Java_com_shopee_luban_faststack_FastStack_nativeStopSampling",
+        "Java_com_shopee_luban_faststack_FastStack_nativeDumpSampling",
+        "Java_com_shopee_luban_faststack_FastStack_nativeStartSampling",
+        "Java_com_shopee_luban_faststack_FastStack_nativeDumpBlockingGc"
+      ]
+    },
+    {
+      "library": "libfb.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 5,
+      "undefinedSymbols": 6,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libfb_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 5,
+      "undefinedSymbols": 6,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libfbjni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 237,
+      "undefinedSymbols": 79,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libfbjni_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 239,
+      "undefinedSymbols": 80,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libfeniks.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 607,
+      "undefinedSymbols": 120,
+      "jniExportCount": 4,
+      "jniExports": [
+        "Java_com_shopee_feniks_module_feniks_FeniksBridge_childDirectStartMonitor",
+        "Java_com_shopee_feniks_module_feniks_FeniksBridge_childIndirectStartMonitor",
+        "Java_com_shopee_feniks_module_feniks_FeniksBridge_setCode",
+        "Java_com_shopee_feniks_module_feniks_FeniksBridge_mainDirectStartMonitor"
+      ]
+    },
+    {
+      "library": "libffmpegsz.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 5851,
+      "undefinedSymbols": 221,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libffmpegsztool.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 81,
+      "undefinedSymbols": 355,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libfolly_json.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 415,
+      "undefinedSymbols": 154,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libfolly_runtime.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1026,
+      "undefinedSymbols": 242,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libfork_unwind.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 57,
+      "undefinedSymbols": 77,
+      "jniExportCount": 2,
+      "jniExports": [
+        "Java_com_shopee_luban_module_nativecrash_business_NativeCrashForkMain_dump",
+        "Java_com_shopee_luban_module_nativecrash_business_NativeCrashModule_realGetinaryArch"
+      ]
+    },
+    {
+      "library": "libfork_unwind_binary.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 2,
+      "undefinedSymbols": 75,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libglog.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 196,
+      "undefinedSymbols": 101,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libglog_init.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 8,
+      "undefinedSymbols": 41,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libglog_init_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 6,
+      "undefinedSymbols": 39,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libglog_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 159,
+      "undefinedSymbols": 130,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libhermes-executor-release.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 370,
+      "undefinedSymbols": 173,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libhermes.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 77,
+      "undefinedSymbols": 235,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libhermes_executor_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 230,
+      "undefinedSymbols": 190,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libhermesinstancejni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 26,
+      "undefinedSymbols": 43,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libhummer-hermes_new.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 249,
+      "undefinedSymbols": 143,
+      "jniExportCount": 30,
+      "jniExports": [
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_dumpRN",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_evaluateJavaScriptFileNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_dump",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_startTrackingHeapObjectStackTracesNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_DRERecycler_init",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_initWithBuildIn",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_createJSContextNativeWithInitHeapSize",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_destroyJSContextNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_TypeConvertor_JSValueUnProtect",
+        "Java_com_shopee_leego_js_core_instantmodule_InstantModuleManager_initModuleManager",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_evaluateJavaScriptBinaryNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_stopTrackingHeapObjectStackTracesNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_getHeapInfoNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_DREScheduler_runNativeTask",
+        "Java_com_shopee_leego_js_core_instantmodule_WorkletModule_initWorklet",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_TypeConvertor_JSValueSetProperty",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_DREScheduler_createNativeScheduler",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_TypeConvertor_JSFunctionCall",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_evaluateGlobalJSFuncNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_forceGcNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_TypeConvertor_JSFunctionCallByName",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_DREException_initJSException",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_TypeConvertor_enableFastConvert",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_BaseNativeObject_deleteNative",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_abort",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_DREBridge_initDREBridge",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_TypeConvertor_JSValueGetProperty",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_DRERecycler_release",
+        "Java_com_shopee_leego_js_core_engine_jsc_jni_JavaScriptRuntime_injectGlobalJSFuncNative",
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libiconv.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 9,
+      "undefinedSymbols": 25,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libifd-native-lib.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 79,
+      "undefinedSymbols": 105,
+      "jniExportCount": 11,
+      "jniExports": [
+        "Java_com_shopee_iv_inhousefacedetection_LogToFile_setFilePath",
+        "Java_com_shopee_iv_inhousefacedetection_IVInhouseFaceDetection_nativeReleaseFeedImage",
+        "Java_com_shopee_iv_inhousefacedetection_LogToFile_log",
+        "Java_com_shopee_iv_inhousefacedetection_FaceDetector_nativeFaceDetectorSetNmsBoxThreshold",
+        "Java_com_shopee_iv_inhousefacedetection_LandmarkDetector_nativeLandmarkDetectorInference",
+        "Java_com_shopee_iv_inhousefacedetection_FaceDetector_nativeFaceDetectorInference",
+        "Java_com_shopee_iv_inhousefacedetection_LandmarkDetector_nativeLandmarkDetectorIntialize",
+        "Java_com_shopee_iv_inhousefacedetection_FaceDetector_nativeFaceDetectorIntialize",
+        "Java_com_shopee_iv_inhousefacedetection_FaceDetector_nativeFaceDetectorSetPostNmsFaceConfThreshold",
+        "Java_com_shopee_iv_inhousefacedetection_FaceDetector_nativeFaceDetectorFinalize",
+        "Java_com_shopee_iv_inhousefacedetection_IVInhouseFaceDetection_nativeConvertToImageMatRGB"
+      ]
+    },
+    {
+      "library": "libimagepipeline.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1,
+      "undefinedSymbols": 9,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libio.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 19,
+      "undefinedSymbols": 54,
+      "jniExportCount": 1,
+      "jniExports": [
+        "Java_com_shopee_luban_module_io_business_IOTask_installIOMonitor"
+      ]
+    },
+    {
+      "library": "libjnihook.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1412,
+      "undefinedSymbols": 151,
+      "jniExportCount": 3,
+      "jniExports": [
+        "Java_com_shopee_hook_jnihook_NativeLib_printReferenceTables",
+        "JNI_OnLoad",
+        "Java_com_shopee_hook_jnihook_NativeLib_safeStackTrace"
+      ]
+    },
+    {
+      "library": "libjscexecutor_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 219,
+      "undefinedSymbols": 253,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libjscinstance.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 128,
+      "undefinedSymbols": 148,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libjserrorhandler.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 138,
+      "undefinedSymbols": 99,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libjsi.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 108,
+      "undefinedSymbols": 85,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libjsiexecutor.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 36,
+      "undefinedSymbols": 54,
+      "jniExportCount": 3,
+      "jniExports": [
+        "Java_com_shopee_sz_reactnative_SSZJSIExecutor_nativeCleanup",
+        "Java_com_shopee_sz_reactnative_SSZJSIExecutor_nativeEvaluateScript",
+        "Java_com_shopee_sz_reactnative_SSZJSIExecutor_nativeInitialize"
+      ]
+    },
+    {
+      "library": "libjsijniprofiler.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 23,
+      "undefinedSymbols": 43,
+      "jniExportCount": 6,
+      "jniExports": [
+        "Java_com_facebook_hermes_instrumentation_HermesRuntimeInstrumentation_dumpHermesHeapNative",
+        "JNI_OnLoad",
+        "Java_com_facebook_hermes_instrumentation_HermesRuntimeInstrumentation_stopTrackingHeapObjectStackTracesNative",
+        "Java_com_facebook_hermes_instrumentation_HermesRuntimeInstrumentation_forceHermesGcNative",
+        "Java_com_facebook_hermes_instrumentation_HermesRuntimeInstrumentation_startTrackingHeapObjectStackTracesNative",
+        "Java_com_facebook_hermes_instrumentation_HermesRuntimeInstrumentation_getHeapInfoNative"
+      ]
+    },
+    {
+      "library": "libjsijniprofiler_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 9,
+      "undefinedSymbols": 34,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libjsinspector.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 28,
+      "undefinedSymbols": 34,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libjsinspector_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 25,
+      "undefinedSymbols": 36,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libjson.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 102,
+      "undefinedSymbols": 25,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libkef.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 132,
+      "undefinedSymbols": 121,
+      "jniExportCount": 13,
+      "jniExports": [
+        "Java_com_shopee_huatuo_kef_log_DisableLog_hookDisableLog",
+        "Java_com_shopee_huatuo_kef_verify_DisableVerifyClass_disableVerifyClass",
+        "Java_com_shopee_huatuo_kef_memory_ExcludeLargeObject_excludeLargeObjectOOM",
+        "Java_com_shopee_huatuo_kef_memory_ThreadStackShrink_shrinkThreadStackSize",
+        "Java_com_shopee_huatuo_kef_log_LogAssertProtector_installLogAssertProtector",
+        "Java_com_shopee_huatuo_kef_binder_BinderOpt_hookBinderProxy",
+        "Java_com_shopee_huatuo_kef_log_DisableLog_unHookDisableLog",
+        "Java_com_shopee_huatuo_kef_binder_BinderOpt_hookBbBinder",
+        "Java_com_shopee_huatuo_kef_log_DisableLog_getLogStatistics",
+        "Java_com_shopee_huatuo_kef_KefUtils_initLog",
+        "Java_com_shopee_huatuo_kef_memory_ExcludeLargeObject_excludeLargeObjectAll",
+        "Java_com_shopee_huatuo_kef_fd_IncreaseSysLimit_increaseFdLimit",
+        "Java_com_shopee_huatuo_kef_memory_WVPreAllocRelease_install"
+      ]
+    },
+    {
+      "library": "libkoom-java.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 209,
+      "undefinedSymbols": 89,
+      "jniExportCount": 7,
+      "jniExports": [
+        "Java_com_shopee_luban_module_koom_business_dump_ForkJvmHeapDumper_exitProcess",
+        "Java_com_shopee_luban_module_koom_business_dump_StripHprofHeapDumper_hprofName",
+        "Java_com_shopee_luban_module_koom_business_dump_ForkJvmHeapDumper_suspendAndFork",
+        "Java_com_shopee_luban_module_koom_business_dump_StripHprofHeapDumper_initStripDump",
+        "Java_com_shopee_luban_module_koom_business_dump_ForkJvmHeapDumper_resumeAndWait",
+        "Java_com_shopee_luban_module_koom_business_dump_ForkJvmHeapDumper_init",
+        "Java_com_shopee_luban_module_koom_business_dump_StripHprofHeapDumper_isStripSuccess"
+      ]
+    },
+    {
+      "library": "liblinker.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 99,
+      "undefinedSymbols": 58,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "liblivpo.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 151,
+      "undefinedSymbols": 42,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "liblogger.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 2,
+      "undefinedSymbols": 3,
+      "jniExportCount": 1,
+      "jniExports": [
+        "Java_com_shopee_luban_base_logger_LLog_nativePrintCompleteLog"
+      ]
+    },
+    {
+      "library": "liblogger_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 9,
+      "undefinedSymbols": 34,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "liblooper.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 142,
+      "undefinedSymbols": 77,
+      "jniExportCount": 4,
+      "jniExports": [
+        "JNI_OnLoad",
+        "Java_com_shopee_luban_module_looper_business_monitor_TouchEventMonitor_startInputProtectorV3",
+        "Java_com_shopee_luban_module_looper_business_monitor_TouchEventMonitor_installTouchEventMonitor",
+        "Java_com_shopee_luban_module_looper_business_monitor_TouchEventMonitor_isListeningToFdV3"
+      ]
+    },
+    {
+      "library": "libluban-java-stacktrace.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1224,
+      "undefinedSymbols": 155,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libluban-nativeleak.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 5796,
+      "undefinedSymbols": 113,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libluban-unwind.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1374,
+      "undefinedSymbols": 204,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libmapbufferjni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 44,
+      "undefinedSymbols": 59,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libmarsxlog.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 58,
+      "undefinedSymbols": 111,
+      "jniExportCount": 12,
+      "jniExports": [
+        "Java_com_tencent_mars_xlog_Xlog_setLogLevel",
+        "Java_com_tencent_mars_xlog_Xlog_appenderOpen",
+        "JNI_OnLoad",
+        "Java_com_tencent_mars_xlog_Xlog_setConsoleLogOpen",
+        "Java_com_tencent_mars_xlog_Xlog_setAppenderMode",
+        "Java_com_tencent_mars_xlog_Xlog_getLogLevel",
+        "Java_com_tencent_mars_xlog_Xlog_logWrite",
+        "Java_com_tencent_mars_xlog_Xlog_appenderFlush",
+        "Java_com_tencent_mars_xlog_Xlog_setMaxFileSize",
+        "Java_com_tencent_mars_xlog_Xlog_appenderClose",
+        "Java_com_tencent_mars_xlog_Xlog_setMaxAliveTime",
+        "Java_com_tencent_mars_xlog_Xlog_logWrite2"
+      ]
+    },
+    {
+      "library": "libmedia_common.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 63,
+      "undefinedSymbols": 25,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libmedia_mmc.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 44,
+      "undefinedSymbols": 14,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libmedia_mmu.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 67,
+      "undefinedSymbols": 40,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libmedia_sdk.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 82,
+      "undefinedSymbols": 41,
+      "jniExportCount": 42,
+      "jniExports": [
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_restoreSavedState",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_extractNativeFileDescriptor",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_initTexImageDescriptor",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_stopDecoderThread",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_restoreRemainder",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getComment",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getAllocationByteCount",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_renderFrame",
+        "JNI_OnLoad",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_startDecoderThread",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getCurrentPosition",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_glTexSubImage2D",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getWidth",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_openDirectByteBuffer",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_openByteArray",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getMetadataByteCount",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_openNativeFileDescriptor",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getHeight",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getSavedState",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_reset",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_saveRemainder",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getSourceLength",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_setSpeedFactor",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getNativeErrorCode",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_isOpaque",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_isAnimationCompleted",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getCurrentFrameIndex",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_openStream",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_seekToTime",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_seekToFrame",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_seekToFrameGL",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getLoopCount",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_setOptions",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_setLoopCount",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_glTexImage2D",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getNumberOfFrames",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_getCurrentLoop",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_free",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_createTempNativeFileDescriptor",
+        "Java_com_shopee_sz_mediasdk_medianative_sdk_gif_GifInfoHandle_openFile"
+      ]
+    },
+    {
+      "library": "libmediatransportsdk.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 194,
+      "undefinedSymbols": 109,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libmessagedigestwrapper.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1355,
+      "undefinedSymbols": 128,
+      "jniExportCount": 8,
+      "jniExports": [
+        "Java_com_shopee_messagedigestwrapper_SHPMSGDIG_nativeDigestTitaniumStream",
+        "Java_com_shopee_messagedigestwrapper_SHPMSGDIG_nativeDigestDiamondStream",
+        "Java_com_shopee_messagedigestwrapper_SHPMSGDIG_nativeCreateDiamondStream",
+        "Java_com_shopee_messagedigestwrapper_SHPMSGDIG_nativeCreateTitaniumStream",
+        "JNI_OnLoad",
+        "Java_com_shopee_messagedigestwrapper_SHPMSGDIG_nativeUpdateDiamondStream",
+        "Java_com_shopee_messagedigestwrapper_SHPMSGDIG_nativeCreateSecureStream",
+        "Java_com_shopee_messagedigestwrapper_SHPMSGDIG_nativeUpdateTitaniumStream"
+      ]
+    },
+    {
+      "library": "libmmcafx.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 4016,
+      "undefinedSymbols": 190,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libmmcxlog.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1,
+      "undefinedSymbols": 27,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libmmkv.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 318,
+      "undefinedSymbols": 112,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libnative-aurora.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 506,
+      "undefinedSymbols": 143,
+      "jniExportCount": 3,
+      "jniExports": [
+        "Java_com_shopee_livenesscheckaurora_core_LivenessCheckProcessor_nativeReceiveDetection",
+        "Java_com_shopee_livenesscheckaurora_core_LivenessCheckProcessor_nativeDestroyInstance",
+        "Java_com_shopee_livenesscheckaurora_core_LivenessCheckProcessor_nativeCreateInstance"
+      ]
+    },
+    {
+      "library": "libnative-crash.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 165,
+      "undefinedSymbols": 232,
+      "jniExportCount": 4,
+      "jniExports": [
+        "Java_com_shopee_luban_module_nativecrash_business_NativeCrashCommon_testNativeCrash",
+        "JNI_OnLoad",
+        "Java_com_shopee_luban_module_nativecrash_business_NativeCrashCommon_installNativeCrashMonitor",
+        "Java_com_shopee_luban_module_nativecrash_business_NativeCrashModule_realGetinaryArch"
+      ]
+    },
+    {
+      "library": "libnative-filters.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1,
+      "undefinedSymbols": 11,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libnative-ic-auto-capture.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1099,
+      "undefinedSymbols": 181,
+      "jniExportCount": 13,
+      "jniExports": [
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeReceiveDetection",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeCreateInstance",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_00024Companion_nativeGetDefaultConfig",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeDeleteCacheSubDirectory",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeGetZipFilePath",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeGetCurrentConfig",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeGetImagePaths",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeGetCurrentCardCode",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeGetICFCResult",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeGetImagePath",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_00024Companion_nativeResultToText",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeDestroyInstance",
+        "Java_com_shopee_iv_icautocapture_AutoCaptureProcessor_nativeGetUuid"
+      ]
+    },
+    {
+      "library": "libnative-imagetranscoder.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 134,
+      "undefinedSymbols": 43,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libnative-silent-pw.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 282,
+      "undefinedSymbols": 128,
+      "jniExportCount": 6,
+      "jniExports": [
+        "Java_com_shopee_silentlivenesscheckpw_core_LivenessCheckProcessor_nativeDestroyInstance",
+        "Java_com_shopee_silentlivenesscheckpw_core_LivenessCheckProcessor_nativeReceiveDetection",
+        "Java_com_shopee_silentlivenesscheckpw_core_LivenessCheckProcessor_nativeGetFaceFilePath",
+        "Java_com_shopee_silentlivenesscheckpw_core_LivenessCheckProcessor_nativeGetUuid",
+        "Java_com_shopee_silentlivenesscheckpw_core_LivenessCheckProcessor_nativeCreateInstance",
+        "Java_com_shopee_silentlivenesscheckpw_core_LivenessCheckProcessor_nativeGetCurrentProminentFace"
+      ]
+    },
+    {
+      "library": "libnorn.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 2,
+      "undefinedSymbols": 30,
+      "jniExportCount": 1,
+      "jniExports": [
+        "Java_com_appsflyer_internal_AFz1zSDK_merge"
+      ]
+    },
+    {
+      "library": "libreact_codegen_rncore.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 618,
+      "undefinedSymbols": 127,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_config.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 11,
+      "undefinedSymbols": 10,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_debug.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1,
+      "undefinedSymbols": 4,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_nativemodule_core.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 222,
+      "undefinedSymbols": 144,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_newarchdefaults.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 162,
+      "undefinedSymbols": 111,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libreact_render_animations.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 98,
+      "undefinedSymbols": 106,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_attributedstring.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 61,
+      "undefinedSymbols": 41,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_componentregistry.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 39,
+      "undefinedSymbols": 58,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_core.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 227,
+      "undefinedSymbols": 110,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_debug.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 0,
+      "undefinedSymbols": 2,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_graphics.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 34,
+      "undefinedSymbols": 29,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_imagemanager.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 26,
+      "undefinedSymbols": 38,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_leakchecker.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 18,
+      "undefinedSymbols": 53,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_mapbuffer.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 33,
+      "undefinedSymbols": 43,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_mounting.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 232,
+      "undefinedSymbols": 165,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_runtimescheduler.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 58,
+      "undefinedSymbols": 67,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_scheduler.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 143,
+      "undefinedSymbols": 173,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_telemetry.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 53,
+      "undefinedSymbols": 40,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_templateprocessor.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 27,
+      "undefinedSymbols": 83,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_textlayoutmanager.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 103,
+      "undefinedSymbols": 119,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_render_uimanager.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 159,
+      "undefinedSymbols": 191,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreact_utils.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 8,
+      "undefinedSymbols": 5,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libreactnativeblob.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 2,
+      "undefinedSymbols": 60,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libreactnativeblob_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 2,
+      "undefinedSymbols": 57,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libreactnativejni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 892,
+      "undefinedSymbols": 213,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libreactnativejni_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1010,
+      "undefinedSymbols": 286,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libreactperfloggerjni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1,
+      "undefinedSymbols": 8,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libreflect.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 10,
+      "undefinedSymbols": 14,
+      "jniExportCount": 2,
+      "jniExports": [
+        "Java_com_shopee_luban_base_reflect_BootstrapClass_invoke",
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libreflect_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 3,
+      "undefinedSymbols": 5,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "librninstance.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 327,
+      "undefinedSymbols": 233,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "librrc_feeds.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 76,
+      "undefinedSymbols": 119,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_image.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 148,
+      "undefinedSymbols": 139,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_legacyviewmanagerinterop.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 15,
+      "undefinedSymbols": 33,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_native.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 21,
+      "undefinedSymbols": 40,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_root.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 34,
+      "undefinedSymbols": 56,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_scrollview.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 139,
+      "undefinedSymbols": 132,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_text.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 226,
+      "undefinedSymbols": 190,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_textinput.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 176,
+      "undefinedSymbols": 166,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_unimplementedview.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 88,
+      "undefinedSymbols": 74,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librrc_view.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 297,
+      "undefinedSymbols": 206,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "librtc_voice_engine.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 503,
+      "undefinedSymbols": 247,
+      "jniExportCount": 130,
+      "jniExports": [
+        "Java_com_rtc_voiceengine_api_setUserRole",
+        "Java_com_rtc_voiceengine_NativeEngine_setServerMode",
+        "Java_com_rtc_voiceengine_api_kickOtherFromChannel",
+        "Java_com_rtc_voiceengine_api_setRecordingTimeMs",
+        "Java_com_rtc_voiceengine_api_getMagicVoiceEffectEnabled",
+        "Java_com_rtc_voiceengine_api_getBackgroundMusicVolume",
+        "Java_com_rtc_voiceengine_NativeEngine_setBrand",
+        "Java_com_rtc_voiceengine_api_setAudioEffectType",
+        "Java_com_rtc_voiceengine_api_setMagicVoiceEnable",
+        "Java_com_rtc_voiceengine_api_getChannelUserList",
+        "Java_com_rtc_voiceengine_api_isInChannel",
+        "Java_com_rtc_voiceengine_api_setForceDisableAGC",
+        "Java_com_rtc_voiceengine_api_setFarendVoiceLevelCallback",
+        "Java_com_rtc_voiceengine_api_setBackgroundMusicVolume",
+        "Java_com_rtc_voiceengine_api_playEffect",
+        "Java_com_rtc_voiceengine_api_setMagicVoiceInfo",
+        "Java_com_rtc_voiceengine_api_setMicLevelCallback",
+        "Java_com_rtc_voiceengine_api_pauseBackgroundMusic",
+        "Java_com_rtc_voiceengine_api_init",
+        "Java_com_rtc_voiceengine_api_speakToChannel",
+        "Java_com_rtc_voiceengine_api_isJoined",
+        "Java_com_rtc_voiceengine_NativeEngine_setDocumentPath",
+        "Java_com_rtc_voiceengine_api_setUseMobileNetworkEnabled",
+        "Java_com_rtc_voiceengine_api_requestRestApi",
+        "Java_com_rtc_voiceengine_api_getSpeakerMute",
+        "Java_com_rtc_voiceengine_api_setOutputToSpeaker",
+        "Java_com_rtc_voiceengine_api_setEffectVolume",
+        "Java_com_rtc_voiceengine_api_joinChannelSingleMode__Ljava_lang_String_2Ljava_lang_String_2I",
+        "Java_com_rtc_voiceengine_NativeEngine_onNetWorkChanged",
+        "JNI_OnLoad",
+        "Java_com_rtc_voiceengine_api_responseInviteMic",
+        "Java_com_rtc_voiceengine_api_getVolume",
+        "Java_com_rtc_voiceengine_api_unInit",
+        "Java_com_rtc_voiceengine_NativeEngine_setServerIpPort",
+        "Java_com_rtc_voiceengine_NativeEngine_setCPUChip",
+        "Java_com_rtc_voiceengine_api_stopEffect",
+        "Java_com_rtc_voiceengine_NativeEngine_getSoVersion",
+        "Java_com_rtc_voiceengine_api_setForceDisableAEC",
+        "Java_com_rtc_voiceengine_api_setMicrophoneMute",
+        "Java_com_rtc_voiceengine_api_getMicrophoneMute"
+      ]
+    },
+    {
+      "library": "librtmp.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 120,
+      "undefinedSymbols": 78,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libruntimeexecutor.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 0,
+      "undefinedSymbols": 2,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libscannative.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 3631,
+      "undefinedSymbols": 158,
+      "jniExportCount": 9,
+      "jniExports": [
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_sharpen",
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_removeMoirePattern",
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_imageRotate",
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_adaptiveBinary",
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_multiBarcodeDetect",
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_imageResize",
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_QuadFitting",
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_setModel",
+        "Java_com_huawei_hms_scankit_util_OpencvJNI_QRCornerDetect"
+      ]
+    },
+    {
+      "library": "libshadowhook.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 31,
+      "undefinedSymbols": 69,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libshadowhook_nothing.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 0,
+      "undefinedSymbols": 0,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libshook.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 344,
+      "undefinedSymbols": 69,
+      "jniExportCount": 8,
+      "jniExports": [
+        "Java_com_shopee_shook_opt_ShookJNI_stopGcSuppression",
+        "Java_com_shopee_shook_opt_ShookJNI_unHookSetStopped",
+        "JNI_OnLoad",
+        "Java_com_shopee_shook_opt_ShookJNI_startGcSuppression",
+        "Java_com_shopee_shook_opt_ShookJNI_hookSetStopped",
+        "Java_com_shopee_shook_opt_ShookJNI_setNativeDebug",
+        "Java_com_shopee_shook_opt_ShookJNI_disableNativeAllocGc",
+        "Java_com_shopee_shook_opt_ShookJNI_excludeLOSFromHeap"
+      ]
+    },
+    {
+      "library": "libshopee_rn_jsi.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 438,
+      "undefinedSymbols": 66,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libshopeeaegis.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 179,
+      "undefinedSymbols": 41,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libshp_weaknetwork.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1404,
+      "undefinedSymbols": 123,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libshpssdk.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1,
+      "undefinedSymbols": 243,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad@@VERS_1.0"
+      ]
+    },
+    {
+      "library": "libspxlog.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 48,
+      "undefinedSymbols": 134,
+      "jniExportCount": 16,
+      "jniExports": [
+        "Java_com_shopee_mars_xlog_Xlog_setAppenderMode",
+        "Java_com_shopee_mars_xlog_Xlog_setMaxAliveTime",
+        "Java_com_shopee_mars_xlog_Xlog_getXlogInstance",
+        "Java_com_shopee_mars_xlog_Xlog_logWrite2",
+        "JNI_OnLoad",
+        "Java_com_shopee_mars_xlog_Xlog_setLogLevel",
+        "Java_com_shopee_mars_xlog_Xlog_newXlogInstance",
+        "Java_com_shopee_mars_xlog_Xlog_appenderClose",
+        "Java_com_shopee_mars_xlog_Xlog_getLogLevel",
+        "Java_com_shopee_mars_xlog_Xlog_setMaxFileSize",
+        "Java_com_shopee_mars_xlog_Xlog_nativeAppenderOpen",
+        "Java_com_shopee_mars_xlog_Xlog_logWrite2New",
+        "Java_com_shopee_mars_xlog_Xlog_setConsoleLogOpen",
+        "Java_com_shopee_mars_xlog_Xlog_releaseXlogInstance",
+        "Java_com_shopee_mars_xlog_Xlog_logWrite",
+        "Java_com_shopee_mars_xlog_Xlog_appenderFlush"
+      ]
+    },
+    {
+      "library": "libsrt.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1132,
+      "undefinedSymbols": 145,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libsszenc.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 106,
+      "undefinedSymbols": 70,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libsszffmpegdec.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 92,
+      "undefinedSymbols": 59,
+      "jniExportCount": 26,
+      "jniExports": [
+        "Java_com_shopee_sz_ffmpeg_FfmpegLibrary_ffmpegHasDecoder",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegVideo_nativeStop",
+        "Java_com_shopee_sz_ffmpeg_FfmpegExoVideoDecoder_flushing",
+        "Java_com_shopee_sz_ffmpeg_FfmpegAudioDecoder_ffmpegAudioRelease",
+        "Java_com_shopee_sz_ffmpeg_FfmpegExoVideoDecoder_ffmpegVideoInitialize",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegAudio_nativeStop",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegVideo_nativeFlush",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegVideo_nativeQueueInputBuffer",
+        "Java_com_shopee_sz_ffmpeg_FfmpegExoVideoDecoder_exoRenderFrame",
+        "Java_com_shopee_sz_ffmpeg_FfmpegAudioDecoder_ffmpegAudioGetSampleRate",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegAudio_nativeRealse",
+        "Java_com_shopee_sz_ffmpeg_FfmpegLibrary_ffmpegGetVersion",
+        "Java_com_shopee_sz_ffmpeg_FfmpegExoVideoDecoder_ffmpegVideoExoReceiveFrame",
+        "Java_com_shopee_sz_ffmpeg_FfmpegExoVideoDecoder_ffmpegVideoReset",
+        "Java_com_shopee_sz_ffmpeg_FfmpegExoVideoDecoder_ffmpegVideoSendPacket",
+        "Java_com_shopee_sz_ffmpeg_FfmpegAudioDecoder_ffmpegAudioReset",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegVideo_nativeRealse",
+        "Java_com_shopee_sz_ffmpeg_FfmpegAudioDecoder_ffmpegAudioInitialize",
+        "Java_com_shopee_sz_ffmpeg_FfmpegAudioDecoder_ffmpegAudioDecode",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegVideo_nativeInit",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegAudio_nativeInit",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegAudio_nativeQueueInputBuffer",
+        "Java_com_shopee_sz_ffmpeg_FfmpegExoVideoDecoder_ffmpegVideoRelease",
+        "Java_com_shopee_sz_ffmpeg_SZFfmpegAudio_nativeFlush",
+        "Java_com_shopee_sz_ffmpeg_FfmpegAudioDecoder_ffmpegAudioGetChannelCount",
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libsszgraphicbuffer.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 2,
+      "undefinedSymbols": 19,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libsszhardwarebuffer.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 2,
+      "undefinedSymbols": 19,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libsszmediasdk.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 280,
+      "undefinedSymbols": 158,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libsszrtmp.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 459,
+      "undefinedSymbols": 106,
+      "jniExportCount": 112,
+      "jniExports": [
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_writeVideoWithSei2",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SSZRtmpClient_nativeClose",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_read",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_close",
+        "Java_com_shopee_sz_yasea_qos_SSZCaptureFrameDropper_native_1leak",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_write_1flv_1header",
+        "Java_com_shopee_sz_yasea_qos_SSZQosControllerRefactor_native_1init",
+        "Java_com_shopee_sz_yasea_qos_SSZQosControllerRefactor_native_1stop",
+        "Java_com_shopee_sz_yasea_qos_SSZQosControllerRefactor_setLogCallback",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SSZRtmpClient_seek",
+        "Java_com_shopee_sz_yasea_qos_SSZCaptureFrameDropper_native_1fill",
+        "Java_com_shopee_sz_yasea_qos_SSZPreviewSpeedTest_nativeDestroy",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_openStream2",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_requestNetSocketInfo",
+        "Java_com_shopee_sz_yasea_qos_SSZPreviewSpeedTest_nativeStart2",
+        "Java_com_shopee_sz_yasea_qos_SSZQosControllerRefactor_native_1updateFpsInfo",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_open",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_openStream",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_updateSrtStatistics",
+        "Java_com_shopee_sz_yasea_qos_SSZCaptureFrameDropper_native_1setRate",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_setSrtVbrBandwidth",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_connect2",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_writeAudio",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SSZRtmpClient_nativeWrite",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_getServerIp",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_initAudioFormat2",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_initAudioFormat",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_updateSrtNetworkStatus",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_getSrtTargetBandwidth2",
+        "Java_com_shopee_sz_yasea_qos_SSZPreviewSpeedTest_nativeStop",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_writeVideoWithSei",
+        "Java_com_shopee_sz_yasea_qos_SSZPreviewSpeedTest_nativeCreate2",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_isConnected2",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_connect",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_getServerIp2",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_updateSrtSampleRateConfig",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_writeVideo",
+        "Java_com_shopee_sz_yasea_szlibrtmp_SZRtmpFlvMuxerV2_file_1open",
+        "Java_com_shopee_sz_yasea_qos_SSZQosControllerRefactor_native_1updateNetInfo",
+        "Java_com_shopee_sz_yasea_qos_SSZPreviewSpeedTest_setLogCallback"
+      ]
+    },
+    {
+      "library": "libstacklens.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1454,
+      "undefinedSymbols": 174,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libtoolChecker.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 3,
+      "undefinedSymbols": 6,
+      "jniExportCount": 2,
+      "jniExports": [
+        "Java_com_scottyab_rootbeer_RootBeerNative_setLogDebugMessages",
+        "Java_com_scottyab_rootbeer_RootBeerNative_checkForRoot"
+      ]
+    },
+    {
+      "library": "libtracker-mmap.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 155,
+      "undefinedSymbols": 61,
+      "jniExportCount": 6,
+      "jniExports": [
+        "Java_com_shopee_shopeetracker_data_mmap_MMAPProcessor_nativeClearData",
+        "Java_com_shopee_shopeetracker_data_mmap_MMAPProcessor_nativeCheckAvailable",
+        "Java_com_shopee_shopeetracker_data_mmap_MMAPProcessor_nativeInitSuccess",
+        "Java_com_shopee_shopeetracker_data_mmap_MMAPProcessor_nativeInsertData",
+        "Java_com_shopee_shopeetracker_data_mmap_MMAPProcessor_nativeCreateMMAPFile",
+        "Java_com_shopee_shopeetracker_data_mmap_MMAPProcessor_nativeQueryData"
+      ]
+    },
+    {
+      "library": "libturbomodulejsijni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 123,
+      "undefinedSymbols": 91,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libuimanagerjni.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 57,
+      "undefinedSymbols": 65,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libun7zip.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 113,
+      "undefinedSymbols": 25,
+      "jniExportCount": 3,
+      "jniExports": [
+        "Java_com_hzy_lib7z_Z7Extractor_nGetLzmaVersion",
+        "Java_com_hzy_lib7z_Z7Extractor_nExtractFile",
+        "Java_com_hzy_lib7z_Z7Extractor_nExtractAsset"
+      ]
+    },
+    {
+      "library": "libunwind-android-base.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1987,
+      "undefinedSymbols": 246,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libvad-native-lib.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 51,
+      "undefinedSymbols": 88,
+      "jniExportCount": 7,
+      "jniExports": [
+        "Java_com_shopee_mpidspeechtotext_audio_VADNativeBridge_release",
+        "Java_com_shopee_mpidspeechtotext_audio_VADNativeBridge_initialize",
+        "Java_com_shopee_mpidspeechtotext_audio_VADNativeBridge_isInitialized",
+        "Java_com_shopee_mpidspeechtotext_audio_VADNativeBridge_setConfig",
+        "Java_com_shopee_mpidspeechtotext_audio_VADNativeBridge_reset",
+        "Java_com_shopee_mpidspeechtotext_audio_VADNativeBridge_forceGetAll",
+        "Java_com_shopee_mpidspeechtotext_audio_VADNativeBridge_processAudioData"
+      ]
+    },
+    {
+      "library": "libvideoperf-trace-jsi.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 121,
+      "undefinedSymbols": 63,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libvideoperf-trace.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 70,
+      "undefinedSymbols": 191,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad@@LIBAPP"
+      ]
+    },
+    {
+      "library": "libvideoperf.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 4,
+      "undefinedSymbols": 5,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libxdl.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 10,
+      "undefinedSymbols": 34,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libyoga.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 229,
+      "undefinedSymbols": 44,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libyoga_v2.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 231,
+      "undefinedSymbols": 52,
+      "jniExportCount": 1,
+      "jniExports": [
+        "JNI_OnLoad"
+      ]
+    },
+    {
+      "library": "libyuv.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 1031,
+      "undefinedSymbols": 14,
+      "jniExportCount": 0,
+      "jniExports": []
+    },
+    {
+      "library": "libzbar.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 288,
+      "undefinedSymbols": 55,
+      "jniExportCount": 48,
+      "jniExports": [
+        "Java_com_yanzhenjie_zbar_Symbol_getType",
+        "Java_com_yanzhenjie_zbar_Image_setCrop__IIII",
+        "Java_com_yanzhenjie_zbar_SymbolSet_destroy",
+        "Java_com_yanzhenjie_zbar_Symbol_getLocationSize",
+        "Java_com_yanzhenjie_zbar_Symbol_getDataBytes",
+        "Java_com_yanzhenjie_zbar_Image_setCrop___3I",
+        "Java_com_yanzhenjie_zbar_Image_setSize__II",
+        "Java_com_yanzhenjie_zbar_Image_create",
+        "Java_com_yanzhenjie_zbar_Symbol_getComponents",
+        "Java_com_yanzhenjie_zbar_SymbolSet_firstSymbol",
+        "Java_com_yanzhenjie_zbar_Symbol_getData",
+        "Java_com_yanzhenjie_zbar_ImageScanner_create",
+        "Java_com_yanzhenjie_zbar_ImageScanner_init",
+        "Java_com_yanzhenjie_zbar_Image_destroy",
+        "Java_com_yanzhenjie_zbar_ImageScanner_destroy",
+        "Java_com_yanzhenjie_zbar_SymbolSet_init",
+        "Java_com_yanzhenjie_zbar_Image_getSymbols",
+        "Java_com_yanzhenjie_zbar_Symbol_getLocationX",
+        "Java_com_yanzhenjie_zbar_Symbol_getLocationY",
+        "JNI_OnLoad",
+        "Java_com_yanzhenjie_zbar_ImageScanner_enableCache",
+        "Java_com_yanzhenjie_zbar_ImageScanner_getResults",
+        "Java_com_yanzhenjie_zbar_Image_setData___3B",
+        "Java_com_yanzhenjie_zbar_Image_setData___3I",
+        "Java_com_yanzhenjie_zbar_Symbol_init",
+        "Java_com_yanzhenjie_zbar_Image_getWidth",
+        "Java_com_yanzhenjie_zbar_Image_getFormat",
+        "Java_com_yanzhenjie_zbar_Image_setFormat",
+        "Java_com_yanzhenjie_zbar_Symbol_next",
+        "Java_com_yanzhenjie_zbar_ImageScanner_scanImage",
+        "Java_com_yanzhenjie_zbar_Symbol_getOrientation",
+        "Java_com_yanzhenjie_zbar_Image_init",
+        "Java_com_yanzhenjie_zbar_Image_setSize___3I",
+        "Java_com_yanzhenjie_zbar_Image_getData",
+        "Java_com_yanzhenjie_zbar_Image_getHeight",
+        "Java_com_yanzhenjie_zbar_ImageScanner_parseConfig",
+        "Java_com_yanzhenjie_zbar_Symbol_getCount",
+        "Java_com_yanzhenjie_zbar_Symbol_getQuality",
+        "Java_com_yanzhenjie_zbar_Symbol_getModifierMask",
+        "Java_com_yanzhenjie_zbar_Image_getSize"
+      ]
+    },
+    {
+      "library": "libzstd-jni-1.5.7-4.so",
+      "isElf": true,
+      "class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN",
+      "exportedFunctions": 719,
+      "undefinedSymbols": 32,
+      "jniExportCount": 148,
+      "jniExports": [
+        "Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_initCStream",
+        "Java_com_github_luben_zstd_ZstdInputStreamNoFinalizer_decompressStream",
+        "Java_com_github_luben_zstd_Zstd_chainLogMin",
+        "Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_endStream",
+        "Java_com_github_luben_zstd_Zstd_errDictionaryWrong",
+        "Java_com_github_luben_zstd_Zstd_trainFromBufferDirect0",
+        "Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_endStream",
+        "Java_com_github_luben_zstd_ZstdCompressCtx_setContentSize0",
+        "Java_com_github_luben_zstd_ZstdDecompressCtx_decompressDirectByteBufferStream0",
+        "Java_com_github_luben_zstd_ZstdDecompressCtx_loadDDictFast0",
+        "Java_com_github_luben_zstd_Zstd_getDictIdFromFrameBuffer",
+        "Java_com_github_luben_zstd_Zstd_setDecompressionLongMax",
+        "Java_com_github_luben_zstd_ZstdCompressCtx_free",
+        "Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_compressDirectByteBuffer",
+        "Java_com_github_luben_zstd_ZstdDictCompress_init",
+        "Java_com_github_luben_zstd_Zstd_errParameterOutOfBound",
+        "Java_com_github_luben_zstd_ZstdDecompressCtx_loadDDict0",
+        "Java_com_github_luben_zstd_Zstd_windowLogMax",
+        "Java_com_github_luben_zstd_Zstd_setCompressionHashLog",
+        "Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_resetCStream",
+        "Java_com_github_luben_zstd_ZstdDirectBufferDecompressingStreamNoFinalizer_freeDStreamNative",
+        "Java_com_github_luben_zstd_Zstd_decompressFastDict0",
+        "Java_com_github_luben_zstd_Zstd_setCompressionJobSize",
+        "Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_freeCStream",
+        "Java_com_github_luben_zstd_Zstd_decompressedDirectByteBufferSize",
+        "Java_com_github_luben_zstd_ZstdDecompressCtx_decompressByteArray0",
+        "Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_flushStream",
+        "Java_com_github_luben_zstd_Zstd_hashLogMax",
+        "Java_com_github_luben_zstd_Zstd_setCompressionOverlapLog",
+        "Java_com_github_luben_zstd_Zstd_setCompressionLevel",
+        "Java_com_github_luben_zstd_Zstd_getErrorName",
+        "Java_com_github_luben_zstd_Zstd_errDstSizeTooSmall",
+        "Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_createCStream",
+        "Java_com_github_luben_zstd_ZstdCompressCtx_setChecksum0",
+        "Java_com_github_luben_zstd_Zstd_setCompressionStrategy",
+        "Java_com_github_luben_zstd_ZstdCompressCtx_loadCDict0",
+        "Java_com_github_luben_zstd_Zstd_registerSequenceProducer",
+        "Java_com_github_luben_zstd_Zstd_defaultCompressionLevel",
+        "Java_com_github_luben_zstd_Zstd_decompressedSize0",
+        "Java_com_github_luben_zstd_Zstd_searchLogMin"
+      ]
+    }
+  ]
+}

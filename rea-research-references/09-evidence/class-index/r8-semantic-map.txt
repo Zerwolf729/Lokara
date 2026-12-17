@@ -1,0 +1,144 @@
+# R8 semantic field map — Tokopedia Seller
+
+Generated: 2026-12-16T14:05:05.332Z
+Generator: 09-evidence/tools/recover-r8-semantics.mjs
+
+Method: match each obfuscated field name to the semantic key printed by the
+class's own `toString()` method. R8 renames the field but keeps the string
+literal, so the original semantic name is recoverable without the mapping
+file. This is structural inference from the class's own code, not a guess.
+
+## Summary
+
+| Class | Fields | Mapped | Unmapped |
+|---|---:|---:|---:|
+| product/data/SKU.smali | 8 | 7 | 0 |
+| product/data/Product.smali | 35 | 34 | 0 |
+| product/data/Price.smali | 9 | 8 | 0 |
+| trade/data/OrderDetailResponse.smali | 4 | 3 | 0 |
+| fulfillment/data/Package.smali | 18 | 17 | 0 |
+| fulfillment/data/LogisticDetail.smali | 2 | 1 | 0 |
+| reverse/data/ReverseSubmitDetail.smali | 16 | 15 | 0 |
+
+## Field semantics
+
+### product/data/SKU.smali
+
+| Obfuscated | Semantic | Type | Source |
+|---|---|---|---|
+| `a` | **id** | `Ljava/lang/String;` | toString |
+| `b` | **sellerSku** | `Ljava/lang/String;` | toString |
+| `c` | **basePrice** | `Lproduct/data/Price;` | toString |
+| `d` | **regionPrices** | `Ljava/util/List;` | toString |
+| `e` | **quantities** | `Ljava/util/List;` | toString |
+| `f` | **properties** | `Ljava/util/List;` | toString |
+| `g` | **createTime** | `Ljava/lang/Long;` | toString |
+
+### product/data/Product.smali
+
+| Obfuscated | Semantic | Type | Source |
+|---|---|---|---|
+| `a` | **productId** | `Ljava/lang/String;` | toString |
+| `b` | **saleRegions** | `Ljava/util/List;` | toString |
+| `c` | **productName** | `Ljava/lang/String;` | toString |
+| `d` | **categories** | `Ljava/util/List;` | toString |
+| `e` | **brand** | `Lproduct/data/Brand;` | toString |
+| `f` | **model** | `Ljava/lang/String;` | toString |
+| `g` | **images** | `Ljava/util/List;` | toString |
+| `h` | **qualificationCodeImages** | `Ljava/util/List;` | toString |
+| `i` | **certificateImages** | `Ljava/util/List;` | toString |
+| `j` | **video** | `Lcommon/Video;` | toString |
+| `k` | **description** | `Ljava/lang/String;` | toString |
+| `l` | **warrantyPeriod** | `Lproduct/data/WarrantyPeriod;` | toString |
+| `m` | **warrantyPolicy** | `Ljava/lang/String;` | toString |
+| `n` | **packageWeight** | `Ljava/lang/String;` | toString |
+| `o` | **packageWidth** | `Ljava/lang/Integer;` | toString |
+| `p` | **packageHeight** | `Ljava/lang/Integer;` | toString |
+| `q` | **packageLength** | `Ljava/lang/Integer;` | toString |
+| `r` | **packingList** | `Ljava/lang/String;` | toString |
+| `s` | **keyProperties** | `Ljava/util/List;` | toString |
+| `t` | **saleProperties** | `Ljava/util/List;` | toString |
+| `u` | **skus** | `Ljava/util/List;` | toString |
+| `v` | **productStatus** | `Lk62/g;` | toString |
+| `w` | **auditStatus** | `Lk62/a;` | toString |
+| `x` | **salePriceRanges** | `Ljava/util/List;` | toString |
+| `y` | **promotionInfos** | `Ljava/util/List;` | toString |
+| `z` | **showcaseBindCount** | `Ljava/lang/Integer;` | toString |
+| `A` | **qualificationInfo** | `Ljava/util/List;` | toString |
+| `B` | **sizeChartImage** | `Lcommon/Image;` | toString |
+| `C` | **saleType** | `Lk62/h;` | toString |
+| `D` | **isCodOpen** | `Ljava/lang/Boolean;` | toString |
+| `E` | **productProperties** | `Ljava/util/List;` | toString |
+| `F` | **suspendReason** | `Lproduct/data/ProductSuspendReason;` | toString |
+| `G` | **productShowcase** | `Lproduct/data/ProductShowcase;` | toString |
+| `H` | **warehouse** | `Lcommon/Warehouse;` | toString |
+
+### product/data/Price.smali
+
+| Obfuscated | Semantic | Type | Source |
+|---|---|---|---|
+| `a` | **region** | `Ljava/lang/String;` | toString |
+| `b` | **currency** | `Ljava/lang/String;` | toString |
+| `c` | **listPrice** | `Ljava/lang/String;` | toString |
+| `d` | **listPriceDisplay** | `Ljava/lang/String;` | toString |
+| `e` | **salePrice** | `Ljava/lang/String;` | toString |
+| `f` | **salePriceDisplay** | `Ljava/lang/String;` | toString |
+| `g` | **localizedDutiablePrice** | `Ljava/lang/String;` | toString |
+| `h` | **localizedDutiablePriceDisplay** | `Ljava/lang/String;` | toString |
+
+### trade/data/OrderDetailResponse.smali
+
+| Obfuscated | Semantic | Type | Source |
+|---|---|---|---|
+| `a` | **code** | `I` | toString |
+| `b` | **message** | `Ljava/lang/String;` | toString |
+| `c` | **data** | `Ltrade/data/PackedOrder;` | toString |
+
+### fulfillment/data/Package.smali
+
+| Obfuscated | Semantic | Type | Source |
+|---|---|---|---|
+| `a` | **mainOrderId** | `Ljava/lang/String;` | toString |
+| `b` | **orderLineIds** | `Ljava/util/List;` | toString |
+| `c` | **packageId** | `Ljava/lang/String;` | toString |
+| `d` | **trackingNo** | `Ljava/lang/String;` | toString |
+| `e` | **invoiceNo** | `Ljava/lang/String;` | toString |
+| `f` | **logisticSupplier** | `Lfulfillment/data/LogisticSupplier;` | toString |
+| `g` | **logisticDetail** | `Lfulfillment/data/LogisticDetail;` | toString |
+| `h` | **itemList** | `Ljava/util/List;` | toString |
+| `i` | **orderLineAmount** | `I` | toString |
+| `j` | **deliveryOption** | `Ljava/lang/String;` | toString |
+| `k` | **failReason** | `Ljava/lang/String;` | toString |
+| `l` | **updateInfo** | `Lfulfillment/data/PackageUpdateInfo;` | toString |
+| `m` | **latestAging** | `Lfulfillment/data/LatestAging;` | toString |
+| `n` | **collectMethod** | `Lfulfillment/data/CollectMethodInfo;` | toString |
+| `o` | **fulfillUnitId** | `Ljava/lang/String;` | toString |
+| `p` | **mainOrderIds** | `Ljava/util/List;` | toString |
+| `q` | **predictDeliveryTimeText** | `Ljava/lang/String;` | toString |
+
+### fulfillment/data/LogisticDetail.smali
+
+| Obfuscated | Semantic | Type | Source |
+|---|---|---|---|
+| `a` | **trackList** | `Ljava/util/List;` | toString |
+
+### reverse/data/ReverseSubmitDetail.smali
+
+| Obfuscated | Semantic | Type | Source |
+|---|---|---|---|
+| `a` | **skus** | `Ljava/util/List;` | toString |
+| `b` | **price** | `Lcommon/BillSummary;` | toString |
+| `c` | **infoForm** | `Lcommon/InfoForm;` | toString |
+| `d` | **priceDescription** | `Ljava/lang/String;` | toString |
+| `e` | **phoneNumber** | `Ljava/lang/String;` | toString |
+| `f` | **cancelReasonList** | `Ljava/util/List;` | toString |
+| `g` | **seller** | `Lcommon/Seller;` | toString |
+| `h` | **metaInfo** | `Lreverse/data/ReverseOrderMetaInfo;` | toString |
+| `i` | **quantity** | `Ljava/lang/Integer;` | toString |
+| `j` | **cancelReason** | `Ljava/lang/String;` | toString |
+| `k` | **imageList** | `Ljava/util/List;` | toString |
+| `l` | **userNote** | `Ljava/lang/String;` | toString |
+| `m` | **reverseType** | `Ljava/lang/Integer;` | toString |
+| `n` | **quantityEditable** | `Ljava/lang/Boolean;` | toString |
+| `o` | **imageEditable** | `Ljava/lang/Boolean;` | toString |
+

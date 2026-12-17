@@ -1,0 +1,24 @@
+stateDiagram-v2
+    [*] --> pending : Payment initiated
+    pending --> processing : Provider indicates in-flight
+    pending --> paid : Verified provider event
+    pending --> failed : Verified failure
+    pending --> expired : Expiry reached
+    processing --> paid : Verified provider event
+    processing --> failed : Verified failure
+    processing --> cancelled : Cancellation before completion
+    paid --> partially_refunded : Partial refund succeeded
+    partially_refunded --> refunded : Remainder refunded
+    paid --> refunded : Full refund succeeded
+    failed --> cancelled : Provider/order cancellation
+    partially_refunded --> [*]
+    refunded --> [*]
+    failed --> [*]
+    expired --> [*]
+    cancelled --> [*]
+
+    note right of paid
+        paid triggers Order -> processing via trusted backend operation.
+        Provider events deduplicated by (provider, event_id) — DM-16.
+        Client success screen is NOT confirmation.
+    end note

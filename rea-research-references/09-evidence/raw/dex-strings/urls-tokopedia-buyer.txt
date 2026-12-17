@@ -1,0 +1,269 @@
+# URL and API path evidence — tokopedia-buyer
+# Source: DEX string table (static), 1394705 strings
+
+## Hosts (count = distinct string occurrences)
+  111  www.tiktok.com
+   55  lf16-gecko-source.tiktokcdn.com
+   54  sf16-sg.tiktokcdn.com
+   41  sf16-va.tiktokcdn.com
+   41  p16-images-comn-sg.tokopedia-static.net
+   34  oec-api.tiktokv.com
+   30  inapp.tiktokv.com
+   29  support.tiktok.com
+   25  sf-teko-source.tiktokcdn.com
+   22  lf-main-gecko-source.tiktokcdn.com
+   20  play.google.com
+   19  android.intent.action.VIEW
+   18  images.tokopedia.net
+   16  api-va.tiktokv.com
+   14  android.app.ActivityThread
+   13  android.permission.CAMERA
+   13  mon.isnssdk.com
+   12  sf16-va.tiktokcdn-us.com
+   11  android.os.SystemProperties
+   11  feedback.tiktokv.com
+   10  p16.tiktokcdn.com
+   10  www.googleapis.com
+   10  www.tokopedia.com
+    9  com.ss.android.ugc.aweme.main.MainActivity
+    9  api.tiktokv.com
+    9  lf19-gecko-source.tiktokcdn.com
+    8  com.android.vending
+    8  mon.tiktokv.com
+    8  java.lang.String
+    8  android.intent.category.BROWSABLE
+    8  sf16-muse-va.tiktokcdn-us.com
+    8  android.intent.action.SENDTO
+    8  ads.tiktok.com
+    8  p16-assets-sg.tokopedia-static.net
+    8  sf16-website-login.neutral.ttwstatic.com
+    7  sf-teko-source.tiktokcdn-eu.com
+    7  com.ss.android.ugc.aweme.splash.SplashActivity
+    7  android.intent.action.SEND
+    7  schemas.android.com
+    7  ro.build.version.emui
+    7  lf19-effect.tiktokcdn-us.com
+    7  sf16.tiktokcdn-us.com
+    7  p16-sg.tiktokcdn.com
+    7  activity.tiktok.com
+    7  ro.miui.ui.version.name
+    7  i.isnssdk.com
+    6  lf16-gecko-source.tiktokcdn-us.com
+    6  sf-teko-source.tiktokcdn-us.com
+    6  android.intent.action.MAIN
+    6  androidx.lifecycle.BundlableSavedStateRegistry.key
+    6  p16-tako-internal-common-sg.tiktokcdn.com
+    6  android.intent.action.DIAL
+    6  android.intent.action.PICK
+    6  p16-uploadpedia-sg.tokopedia-static.net
+    6  cv.iptc.org
+    6  p16-linkmic-img.tiktokcdn-us.com
+    5  com.ss.android.ugc.aweme.detail.ui.DetailActivity
+    5  android.intent.action.CHOOSER
+    5  com.google.android.gms
+    5  accounts.google.com
+
+## Sample API paths (first 200 alphabetical)
+/_cache_expire_timestamp
+/_last_popup_timestamp
+/_popup_show_cnt
+/_sec/cp_challenge/verify
+/...
+/../
+/.mini.hprof
+/.well-known/oauth/openid/keys/
+//__stem
+//about_activity
+//account_recover
+//account-linking-webview
+//account-setting
+//account-setting-fragment
+//account/2sv_upsell
+//account/authorize
+//account/country/list/mus
+//account/deleted
+//account/device_approval
+//account/email/consent
+//account/ftc
+//account/login/auth/two_step
+//account/login/auth/two_step_2046
+//account/login/auth/two_step_verification_management
+//account/login/flow/common
+//account/login/one_tap
+//account/login/signup_or_login
+//account/logout/dialog
+//account/org_accounts
+//account/org/manage/permissions
+//account/org/pin
+//account/passkey/management
+//account/passwordless/go_passwordless
+//account/passwordless/leaked_pw
+//account/phone_or_email/unbind
+//account/phone/bind_or_modify
+//account/recover_deleted
+//account/risk/notification
+//account/security/security_check_up
+//account/setting
+//account/setting/self
+//account/signup
+//account/signup/with_no_animation
+//account/sms/consent
+//account/verify/code
+//acshop/ucp/checkout
+//acshop/ucp/onestep_checkout
+//acshop/ucp/order_details
+//acshop/ucp/orders
+//acshop/ucp/shop
+//acshop/ucp/thankyou
+//acshop/ucppdp
+//ad_authorization/approval
+//ad_webview
+//ad/reminder
+//adbrowser/settings
+//add_yours/hub
+//add_yours/hub/
+//add-name-register
+//add-password
+//add-phone
+//add-pin
+//add-pin-complete
+//add-pin-from-2fa
+//add-pin-onboarding
+//addyours/topic_detail
+//ads/preview
+//adwebview/blankscreen/log
+//ai_creation/ai_theater
+//ai_remix/create
+//aigc/style
+//aime
+//aime/creation
+//aime/creation/camera
+//aime/creation/result
+//aime/hub
+//aime/hub/detail
+//aime/hub/new/algo/single
+//aime/hub/single
+//aime/style/detail
+//aime/style/result
+//aime/tab
+//airemix/chat_list/fullpage
+//aiuikit/image_preview
+//aivatar
+//aivatar/avatar
+//aivatar/intro/v2
+//aivatar/progress
+//ame/webview
+//ame/webview/
+//anchor_general_hybrid/create
+//anchor/create/select
+//anchor/link
+//anti_bullying_protection/common
+//anti_bullying_protection/extreme
+//assmusic/category
+//assmusic/kids/category
+//audiomode/instant_clone
+//authmanagement
+//aweme/ad/settings
+//aweme/challenge/detail
+//aweme/create
+//aweme/detail
+//aweme/detail/
+//aweme/detaillist
+//aweme/landscape
+//aweme/landscape270
+//aweme/photo_detail
+//aweme/saf/detail
+//aweme/scan
+//aweme/v2/detail
+//baautomessaging
+//biometric-offering
+//biometric-setting
+//bnpl/bill/detail
+//bnpl/bill/homepage
+//bnpl/bill/limit_increase_result
+//bnpl/bill/list
+//bnpl/bill/repayment
+//bnpl/bill/repayment_prepare
+//bnpl/bill/result
+//bnpl/entry
+//bnpl/independent_sign_agreement
+//bnpl/middle/cancel
+//bnpl/onboarding/collect_mobile_from_tt
+//bnpl/onboarding/intro
+//bnpl/onboarding/landing
+//bnpl/onboarding/step
+//bnpl/onboarding/tel
+//bnpl/transparent_entry
+//bulletin_board
+//cameo/profile/draft_detail
+//cameo/profile/draft_list
+//cameo/profile/record
+//caption/translate/creator_edit_caption
+//caption/translate/creator_edit_caption/new
+//celebration/create
+//challenge/detail
+//challenge/detail_fragment
+//challenge/detail/1572018483564545
+//change_account_region/kr_terms_conditions
+//change-inactive-phone
+//change-pin
+//chat
+//chat/center
+//chatcontrol/setting
+//chatcontrol/setting/keywords
+//chatting/message
+//children/setting/clearcache
+//choose-account
+//choose-account-fingerprint
+//choose-account-ocl
+//choosemusic/home
+//choosemusic/kids/home
+//collection/collaborative/list
+//collection/detail
+//comment/photo_detail
+//comment/photo_detail_v2
+//commentcontrol/setting
+//commercialize/ad_landing_page/fullscreen
+//commercialize/ad/reward
+//commercialize/ad/web
+//commercialize/compliance/advertiser
+//commercialize/compliance/disconnect_advertisers_page
+//commercialize/compliance/interacted_advertisers_page
+//commercialize/compliance/subscription/ad_free_subscription_uk
+//commercialize/cqr_code/fail
+//commercialize/splash
+//compliance/privacy_highlights_for_teens
+//compliance/privacy_highlights_for_teens_feed
+//compliance/screen_time/sleep_hour_manager_dialog
+//compliance/terms_consent
+//compliance/time_unlock
+//consent/country/list/mus
+//consent/withdrawal
+//consent/withdrawal-fragment
+//content_preferences/manage_topics
+//contentpreference
+//cotp
+//creation/ai_theater/profile
+//creation/chat/demo
+//creativetool/detail
+//creator_care_mode/settings
+//creator_care_mode/simplify_settings
+//creator_lynxview
+//creatorcenter
+//creatorcenter/settings
+//creatorstudioinapp
+//creatortools
+//crossplatform/image/choose
+//crossplatform/image/preview
+//crossplatform/image/upload
+//dark-mode-config
+//dark-mode-config-fragment
+//debug_tool/fcp_tool
+//debug/tako
+//deeplink/require_login
+//detail
+//digital/cart
+//digital/order
+
+Total distinct hosts: 11827
+Total API-like path strings: 4079
