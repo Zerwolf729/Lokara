@@ -1,30 +1,49 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:lokara/main.dart';
+import 'package:lokara/core/theme/app_colors.dart';
+import 'package:lokara/core/theme/app_theme.dart';
+import 'package:lokara/core/widgets/state_views.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  testWidgets('AppTheme builds Harbor Estuary color scheme', (tester) async {
+    final theme = AppTheme.build();
+    expect(theme.colorScheme.primary, AppColors.primary);
+    expect(theme.colorScheme.secondary, AppColors.secondary);
+    expect(theme.scaffoldBackgroundColor, AppColors.background);
+  });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+  testWidgets('EmptyStateView renders title and message', (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: EmptyStateView(
+            icon: Icons.inventory_2_outlined,
+            title: 'Belum ada produk',
+            message: 'Produk akan tampil di sini.',
+          ),
+        ),
+      ),
+    );
+    expect(find.text('Belum ada produk'), findsOneWidget);
+    expect(find.text('Produk akan tampil di sini.'), findsOneWidget);
+    expect(find.byIcon(Icons.inventory_2_outlined), findsOneWidget);
+  });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+  testWidgets('ErrorStateView exposes retry action', (tester) async {
+    var retried = false;
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: ErrorStateView(
+            message: 'Gagal memuat data.',
+            onRetry: () => retried = true,
+          ),
+        ),
+      ),
+    );
+    expect(find.text('Gagal memuat data.'), findsOneWidget);
+    await tester.tap(find.text('Coba lagi'));
+    expect(retried, isTrue);
   });
 }

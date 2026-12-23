@@ -1,0 +1,10 @@
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          generate_connect_constructor: false
+      json_serializable:
+        enabled: false
+      freezed:
+        enabled: false

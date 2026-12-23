@@ -1,93 +1,85 @@
 # 04 — UI/UX DESIGN SYSTEM
 
 **Project:** Lokara — Local Marketplace Application  
-**Document Type:** Master UI/UX and Frontend Experience Specification  
-**Status:** Implementation Baseline  
+**Phase:** 04 — UI/UX Design System and Frontend Experience  
+**Status:** Approved Phase 01–03 Baseline; Phase 04 Implementation Specification  
 **Primary Audience:** Flutter Engineers, UI/UX Designers, AI Coding Agents, and Review Agents  
 **Framework:** Flutter / Dart  
 **State Management:** Riverpod  
 **Navigation:** GoRouter  
 **Backend:** Supabase  
-**Design Direction:** Harbor Estuary — Light Theme  
+**Local Persistence:** Drift / SQLite  
+**Design System:** Harbor Estuary — Light Theme  
 **Related Specifications:** `01_FOUNDATION_REQUIREMENTS.md`, `02_DOMAIN_DATA_MODEL.md`, `03_DATABASE_BACKEND.md`
 
 ---
 
-# 1. PURPOSE AND AUTHORITY
+# 1. PURPOSE, AUTHORITY, AND SCOPE
 
 ## 1.1 Objective
 
-This document defines Lokara's visual identity, design tokens, navigation structure, responsive layouts, reusable components, interaction behavior, accessibility requirements, and UI implementation standards.
+Define Lokara's frontend experience, including:
 
-The objective is to provide a consistent, responsive, accessible, and reliable marketplace experience for:
+- Application shells and role-based navigation.
+- Screen structure and user journeys.
+- Responsive layouts.
+- Shared components and interactions.
+- Forms and client-side validation.
+- Loading, empty, error, success, and offline states.
+- Accessibility, localization, and UI performance.
+- Frontend-to-backend integration requirements.
+- UI verification and acceptance criteria.
 
-- Guest users.
-- Buyers.
-- Sellers.
-- Administrators.
+The goal is a consistent, responsive, accessible, and reliable marketplace experience for Guest, Buyer, Seller, and Admin users.
 
-The UI must make product discovery, purchasing, store management, and transaction monitoring understandable without unnecessary interaction complexity.
+## 1.2 Specification Authority
 
-## 1.2 Source-of-Truth Hierarchy
-
-Follow this order when implementing or reviewing UI:
+Follow this hierarchy:
 
 1. Latest explicit Product Owner decisions.
-2. Approved `01_FOUNDATION_REQUIREMENTS.md`.
-3. Approved `02_DOMAIN_DATA_MODEL.md`.
-4. The coordinated backend contracts in `03_DATABASE_BACKEND.md`.
-5. This document (`04_UI_UX_DESIGN_SYSTEM.md`).
-6. Supporting UI context and REA research.
-7. Agent recommendations.
+2. `01_FOUNDATION_REQUIREMENTS.md` — approved product scope and business requirements.
+3. `02_DOMAIN_DATA_MODEL.md` — approved entities, relationships, invariants, and lifecycles.
+4. `03_DATABASE_BACKEND.md` — authoritative backend contracts and security behavior.
+5. This document — screen, navigation, interaction, and frontend requirements.
+6. `UI_CONTEXT.md` — official visual identity and shared design tokens.
+7. `PROJECT_OVERVIEW.md`, `ARCHITECTURE_CONTEXT.md`, `CODE_STANDARDS.md`, `AGENTS.md`, and `AI_WORKFLOW_RULES.md`.
+8. `PROJECT_GUIDANCE.md` and `PROGRESS_TRACKER.md` for current implementation status and evidence.
+9. Research findings and agent recommendations.
 
-Do not allow competitor research or an implementation preference to override an approved product or domain decision.
+When documents conflict, do not silently change an approved requirement. Identify the conflict, explain its impact, and request a decision where necessary.
 
-## 1.3 Specification Responsibilities
+## 1.3 Specification Boundaries
 
-| Specification | Responsibility |
+| Document | Owns |
 |---|---|
-| 01 Foundation Requirements | Product scope, roles, features, user journeys, and business rules |
-| 02 Domain Data Model | Entities, relationships, aggregate boundaries, invariants, and lifecycles |
-| 03 Database Backend | PostgreSQL, Supabase, RLS, storage, migrations, and backend contracts |
-| 04 UI/UX Design System | Visual language, navigation, responsive layouts, components, and interactions |
+| 01 Foundation | Product scope, roles, user journeys, and business rules |
+| 02 Domain | Entities, relationships, invariants, and lifecycle definitions |
+| 03 Backend | Database, authorization, RLS, RPCs, Storage, transactions, and synchronization contracts |
+| 04 UI/UX | Screens, navigation, visual behavior, interactions, and responsive presentation |
 | 05 Feature Implementation | End-to-end feature implementation and orchestration |
-| 06 Quality Integration Release | Testing, integration, security verification, and release |
+| 06 Quality and Release | Integration, testing, security verification, and release |
 
-This document must not redefine database structures, authorization rules, or domain lifecycles.
+This document must not redefine database structures, backend authorization, transaction rules, or domain lifecycles.
 
-## 1.4 Phase 03 and Phase 04 Parallel Development
+## 1.4 Phase Dependency
 
-Phase 03 and Phase 04 may be authored and implemented in parallel after the approved Phase 01 and Phase 02 baselines.
+**Phase 01, Phase 02, and Phase 03 are the approved project baseline. Phase 04 consumes these decisions.**
 
-They have separate responsibilities but must coordinate through explicit UI-to-backend contracts.
+- Phase 01 defines what the product must do.
+- Phase 02 defines the domain concepts and valid business lifecycles.
+- Phase 03 provides the deployed backend contracts and authoritative data behavior.
+- Phase 04 defines how users interact with those capabilities.
 
-**Phase 03 owns:**
-- Database and API data contracts.
-- Query and mutation behavior.
-- Authorization and RLS.
-- Server-side validation.
-- Transaction and lifecycle enforcement.
-- Storage and upload contracts.
-- Synchronization behavior.
+Do not reopen, redesign, or independently modify Phase 01–03 decisions during UI implementation.
 
-**Phase 04 owns:**
-- Screen structure and visual hierarchy.
-- Navigation and route behavior.
-- User interactions.
-- Forms and client-side validation.
-- Loading, empty, error, success, and offline presentation.
-- Responsive and accessible layouts.
-- UI state presentation.
+If a genuine backend contract defect is discovered:
+1. Record the evidence and affected UI behavior.
+2. Identify the owning Phase 03 contract.
+3. Report it through `PROJECT_GUIDANCE.md`.
+4. Do not introduce a frontend workaround that weakens security or data integrity.
+5. Obtain approval before changing an accepted backend or domain decision.
 
-Coordination rules:
-
-1. Use the approved Phase 02 domain model as the shared vocabulary.
-2. Do not invent database fields or backend statuses inside UI widgets.
-3. When a backend contract is not yet available, define the required UI behavior and record the expected contract.
-4. Coordinate unresolved contracts with Phase 03 instead of implementing speculative data structures.
-5. Do not block visual development when a stable mock repository or fixture can safely represent the expected contract.
-6. Replace temporary fixtures with real repository data when the backend contract is implemented.
-7. Validate both phases together before declaring an end-to-end feature complete.
+Visual development may use clearly marked mock data for isolated widget work, but mocks must never be presented as live backend verification.
 
 ---
 
@@ -97,320 +89,194 @@ Coordination rules:
 
 Lokara is a local marketplace initially targeting Balikpapan, East Kalimantan, and Indonesia.
 
-The product experience must support product discovery, store discovery, shopping, order management, seller operations, and marketplace administration.
+The experience must support:
+- Product and store discovery.
+- Shopping and checkout.
+- Payment and order tracking.
+- Seller store and product management.
+- Order fulfillment.
+- Returns and simulated refunds.
+- Platform administration.
 
-The UI should communicate:
-
-- Trust.
-- Simplicity.
-- Local relevance.
-- Clear product information.
-- Reliable transaction feedback.
-- Consistent navigation.
-- Accessible interactions.
+The UI should communicate trust, simplicity, local relevance, clear product information, and reliable transaction feedback.
 
 ## 2.2 Core UX Principles
 
-### Clarity Before Decoration
+1. **Clarity before decoration:** Prioritize product identity, price, availability, store information, and transaction status.
+2. **Consistent interaction:** Similar actions must behave consistently across screens.
+3. **Progressive disclosure:** Show essential information first; place secondary details in appropriate detail views, tabs, dialogs, or sheets.
+4. **Low interaction cost:** Keep frequent actions discoverable and avoid unnecessary steps.
+5. **Trust and transparency:** Distinguish pending, confirmed, failed, and unavailable operations.
+6. **Responsive by design:** Adapt navigation and content without removing essential functionality.
+7. **Backend-consistent presentation:** Never fabricate successful transactions, stock changes, payment results, or verification states.
+8. **Accessible by default:** Support text scaling, semantic controls, keyboard navigation, and screen readers.
 
-Prioritize product identity, price, availability, store information, and transaction status over decorative elements.
+## 2.3 Marketplace Research
 
-### Consistent Interaction
-
-Similar actions must behave consistently across screens and roles.
-
-### Progressive Disclosure
-
-Show essential information first. Place secondary details in detail pages, expandable sections, tabs, dialogs, or bottom sheets.
-
-### Minimize Interaction Cost
-
-Make frequent actions easy to find and complete. Avoid unnecessary steps, duplicate confirmation screens, and confusing navigation.
-
-### Trust and Transparency
-
-Clearly communicate prices, stock availability, seller identity, payment status, order status, and operational errors.
-
-### Responsive by Design
-
-Adapt layouts and navigation to the available space without removing important functionality.
-
-### Backend-Consistent Presentation
-
-The UI must reflect actual backend state. It must not fabricate successful transactions, stock changes, payments, or seller verification.
-
-## 2.3 Marketplace Reference Research
-
-REA research of Shopee Buyer, Shopee Seller, Tokopedia Buyer, and TikTok Shop Seller provides structural evidence for:
+Research of Shopee Buyer, Shopee Seller, Tokopedia Buyer, and TikTok Shop Seller may inform:
 
 - Product discovery and search.
-- Product detail and variant selection.
-- Cart and checkout validation.
-- Address selection.
-- Payment and order flows.
-- Buyer order status organization.
-- Seller product management.
-- Seller order management.
-- Fulfillment and return-related operations.
-- Notifications and account settings.
+- Product details and variant selection.
+- Cart and checkout.
+- Address and payment flows.
+- Buyer order organization.
+- Seller product and order management.
+- Fulfillment, returns, notifications, and account settings.
 
-Lokara may ADOPT or ADAPT useful interaction patterns while preserving its own approved product scope.
+Adopt or adapt useful patterns, not competitor identity or proprietary implementation.
 
-Do not copy:
-- Competitor branding, assets, or proprietary UI.
-- Private endpoints or undocumented API contracts.
-- Unnecessary promotional complexity.
-- Live commerce or digital-product verticals excluded from Lokara's scope.
-- Native framework architecture from competitor applications.
+Do not:
+- Copy competitor branding, assets, or proprietary UI.
+- Treat undocumented APIs or static code findings as verified behavior.
+- Add live commerce, digital products, complex promotions, or other excluded features.
+- Introduce features only because competitors have them.
 
-**Evidence limitations:** REA navigation and workflow findings are primarily structural/static. Tokopedia Buyer had partial runtime navigation evidence, while Shopee Buyer and seller deep workflows had runtime limitations. Static class names do not prove that every screen is reachable or that a particular layout is used. Do not treat unobserved competitor layouts as verified design requirements.
+Research is supporting evidence, not product authority.
 
 ---
 
-# 3. OFFICIAL VISUAL IDENTITY — HARBOR ESTUARY
+# 3. VISUAL DESIGN SYSTEM
 
-## 3.1 Design Direction
+## 3.1 Official Identity
 
-Lokara uses the official **Harbor Estuary** visual identity.
+Use **Harbor Estuary — Light Theme** across Guest, Buyer, Seller, and Admin experiences.
 
-- Theme: Light Theme.
-- Primary identity: Muted Coastal Blue × Deep Jade Green.
-- Accent: Restrained Warm Amber.
-- Personality: Modern, trustworthy, elegant, fresh, approachable, and locally connected.
-- Inspiration: Balikpapan's coastal environment, harbor atmosphere, deep water, and tropical vegetation.
+The official palette, semantic colors, gradients, typography, spacing, radius, and component styling are defined in:
 
-Do not introduce a competing brand identity or dark-only interface.
+`UI_CONTEXT.md`
 
-## 3.2 Core Color Tokens
+That file is the single source of truth for shared visual tokens.
 
-These values are the official palette and must remain consistent across Buyer, Seller, and Admin interfaces.
+Requirements:
+- Preserve every approved Harbor Estuary color value.
+- Do not create a competing brand identity.
+- Do not introduce dark mode without approval.
+- Use centralized theme tokens instead of scattered HEX values.
+- Keep visual treatment consistent across all application roles.
+- Use gradients selectively and preserve text contrast.
+- Use a consistent icon family; do not use emoji as functional icons.
+- Use the official Google branding asset for Google authentication.
 
-| Token | HEX | Usage |
-|---|---|---|
-| Primary | `#245B78` | Main actions, links, active navigation, brand identity |
-| Primary Dark | `#16394B` | Pressed states and strong emphasis |
-| Primary Light | `#DCEBF1` | Selected and informational surfaces |
-| Secondary | `#287462` | Supporting actions and marketplace highlights |
-| Secondary Dark | `#1B5145` | Strong green emphasis |
-| Secondary Light | `#DCEFE8` | Soft supporting surfaces |
-| Accent | `#D69A45` | Limited promotions and highlights |
-| Background | `#F5F8F7` | Main application background |
-| Surface | `#FFFFFF` | Cards, dialogs, sheets, and content surfaces |
-| Text Primary | `#1E2C33` | Headings and main content |
-| Text Secondary | `#61717A` | Supporting information |
-| Border | `#DCE4E5` | Dividers and component outlines |
+## 3.2 Flutter Theme
 
-## 3.3 Semantic Colors
+Use the existing centralized Flutter theme and Material 3 where compatible.
 
-| Token | HEX | Usage |
-|---|---|---|
-| Success | `#287462` | Successful operations |
-| Warning | `#A96819` | Warnings and attention-required states |
-| Error | `#B94343` | Errors and destructive actions |
-| Info | `#245B78` | Informational messages |
-
-Never communicate a critical state through color alone. Include a text label, icon, or other meaningful indicator.
-
-## 3.4 Color Usage Rules
-
-1. Primary Blue is the dominant brand and interactive color.
-2. Secondary Green supports marketplace actions and positive highlights.
-3. Amber is an accent, not a competing primary color.
-4. White and near-white surfaces dominate the Light Theme.
-5. Keep semantic colors consistent across the application.
-6. Prefer solid colors for primary actions and essential information.
-7. Avoid excessive saturation and unnecessary gradients.
-8. Add a new color only when it has a documented semantic purpose.
-9. Recalculate contrast whenever a token changes.
-
-Suggested visual balance for colored UI elements:
-
-- Primary: 55%.
-- Secondary: 25%.
-- Neutral: 15%.
-- Accent: 5%.
-
-This is a visual guideline, not a mandatory pixel ratio.
-
-## 3.5 Gradient System
-
-Use gradients selectively.
-
-| Gradient | Colors | Usage |
-|---|---|---|
-| Brand Gradient | `#245B78` → `#287462` | Hero banners and selected highlights |
-| Deep Coastal Gradient | `#16394B` → `#245B78` → `#287462` | Special promotional areas |
-| Soft Surface Gradient | `#DCEBF1` → `#DCEFE8` | Subtle supporting surfaces |
-
-Rules:
-
-- Keep gradients subtle.
-- Do not use gradients on every card or button.
-- Preserve text contrast throughout the gradient.
-- Never reduce product or transaction information readability.
-- Prefer solid colors for essential actions.
-
----
-
-# 4. DESIGN TOKENS AND THEME IMPLEMENTATION
-
-## 4.1 Centralized Design Tokens
-
-All shared visual values must be centralized.
-
-Recommended logical structure:
-
-```text
-lib/
-  core/
-    theme/
-      app_theme.dart
-      app_colors.dart
-      app_typography.dart
-      app_spacing.dart
-      app_radii.dart
-      app_components.dart
-```
-
-This is a logical reference, not permission to restructure existing code without inspection.
-
-Required token groups:
-
-- Color.
+The theme must cover:
+- ColorScheme.
 - Typography.
-- Spacing.
-- Radius.
-- Elevation.
-- Borders.
-- Icon sizing.
-- Responsive breakpoints.
-- Component dimensions where consistency is required.
+- Buttons and form fields.
+- Cards and surfaces.
+- Dialogs and bottom sheets.
+- Navigation components.
+- Status indicators.
+- Focus, disabled, pressed, and loading states.
 
-Avoid hardcoded HEX values and arbitrary dimensions scattered throughout feature widgets.
+Inspect the existing implementation before adding or replacing theme files.
 
-## 4.2 Flutter Theme
+Do not create a second theme system or define shared component styles independently inside feature screens.
 
-Use Flutter Material 3 where compatible with the project architecture.
+## 3.3 Typography and Content
+
+Follow `UI_CONTEXT.md` for typography tokens.
+
+Requirements:
+- Maintain clear display, headline, title, body, label, and caption hierarchy.
+- Keep product names, prices, and transaction information readable.
+- Support system text scaling.
+- Prevent clipping and overflow.
+- Externalize user-facing strings.
+- Use Indonesian locale formatting for IDR, dates, times, and numbers.
+- Keep messages concise, neutral, and understandable.
+
+## 3.4 Shared Layout Tokens
+
+Use the centralized spacing and radius system in `UI_CONTEXT.md`.
+
+Do not introduce arbitrary spacing, radii, or elevation values when an existing token is suitable.
+
+Use subtle borders and shadows. Do not use elevation or color as the only indicator of hierarchy or state.
+
+---
+
+# 4. APPLICATION SHELL AND USER CAPABILITIES
+
+## 4.1 Supported Experiences
+
+| Experience | Purpose |
+|---|---|
+| Guest | Public marketplace browsing and authentication entry |
+| Buyer | Discovery, shopping, orders, and account management |
+| Seller | Store, product, inventory, and fulfillment operations |
+| Admin | Platform moderation and operational administration |
+
+One authenticated account may have both Buyer and Seller capabilities.
+
+Admin is a platform-level privilege and must never be self-assigned.
+
+## 4.2 Authentication Entry
+
+Follow the approved Phase 01 authentication scope:
+
+- Google OAuth.
+- Email and Password.
+
+Do not add Magic Link, Email OTP, or alternative authentication methods without approval.
+
+Expected entry flow:
+
+1. Display a splash or initialization state.
+2. Restore the authentication session.
+3. Resolve available capabilities.
+4. Restore the last valid application mode where appropriate.
+5. Navigate to an authorized destination.
+
+Handle expired sessions and authentication failures clearly.
+
+## 4.3 Guest Experience
+
+Guests may access public marketplace data permitted by backend policies.
+
+When a guest attempts an authenticated action:
+- Explain why authentication is required.
+- Preserve the intended destination or action when safe.
+- Navigate to the approved sign-in flow.
+- Return to the intended destination after successful authentication where supported.
+
+Never expose private Buyer, Seller, or Admin information.
+
+## 4.4 Buyer/Seller Mode Switching
 
 Requirements:
 
-1. Configure the official Light Theme centrally.
-2. Build `ColorScheme` from Harbor Estuary tokens.
-3. Customize buttons, text fields, cards, dialogs, navigation, and other Material components.
-4. Use `Theme.of(context)` and shared theme extensions.
-5. Avoid defining component styles independently in every screen.
-6. Keep the same design language across all roles.
-7. Do not introduce dark mode unless separately approved.
+1. Switching modes must not require logout.
+2. Display the current mode clearly.
+3. Provide a predictable mode-switching action.
+4. Preserve the authenticated session.
+5. Restore the last valid mode where approved.
+6. Resolve access from the authenticated capability state.
+7. Explain onboarding or verification requirements when Seller access is unavailable.
 
-## 4.3 Typography
+A frontend mode switch must never grant permissions or modify role assignments.
 
-Use a clean sans-serif typeface with good Indonesian language support.
+## 4.5 Admin Access
 
-Inspect existing dependencies and assets before introducing a new font package.
+Admin access must be determined by backend authorization.
 
-| Role | Usage |
-|---|---|
-| Display | Major promotional headings |
-| Headline | Page titles and prominent sections |
-| Title | Product names, cards, dialogs |
-| Body | Descriptions, forms, general content |
-| Label | Buttons, filters, navigation |
-| Caption | Timestamps and secondary metadata |
+- Do not show Admin as a normal Buyer/Seller mode.
+- Do not provide self-service Admin privilege assignment.
+- Protect Admin routes and data.
+- Treat route guards as navigation controls, not security enforcement.
+- Follow backend audit requirements for administrative actions.
 
-Rules:
-
-- Use a clear hierarchy.
-- Keep product names and prices readable.
-- Avoid unnecessarily small text.
-- Support system text scaling.
-- Prevent clipping and overflow.
-- Use consistent number alignment for prices and quantities.
-- Format currency, dates, and numbers using Indonesian locale conventions.
-- Externalize user-facing strings from the beginning.
-
-## 4.4 Spacing Scale
-
-Use a 4-point spacing system.
-
-| Token | Value |
-|---|---:|
-| XXS | 4 px |
-| XS | 8 px |
-| SM | 12 px |
-| MD | 16 px |
-| LG | 24 px |
-| XL | 32 px |
-| XXL | 48 px |
-
-Use these tokens consistently for screen padding, card spacing, form fields, and section separation.
-
-## 4.5 Radius and Surface
-
-| Component | Recommended Radius |
-|---|---:|
-| Small controls | 8–12 px |
-| Buttons and inputs | 12 px |
-| Cards and panels | 16 px |
-| Dialogs and large sheets | 20–24 px |
-
-Use subtle borders and restrained shadows.
-
-- Standard border: `#DCE4E5`.
-- Avoid heavy shadows.
-- Avoid excessive outlines.
-- Do not use elevation as the only hierarchy indicator.
-
-## 4.6 Iconography
-
-Use one consistent icon family and visual weight.
-
-Rules:
-
-- Use recognizable icons.
-- Pair unfamiliar or important actions with text labels.
-- Use consistent sizes and alignment.
-- Do not use emoji as a substitute for functional icons.
-- Provide tooltips or semantic labels where appropriate.
-- Use the official Google branding asset only for Google authentication.
+Admin is web-first through responsive Flutter Web/PWA layouts.
 
 ---
 
-# 5. APPLICATION SHELL AND NAVIGATION
+# 5. NAVIGATION AND ROUTE STRUCTURE
 
-## 5.1 Authentication Entry
+## 5.1 Buyer Navigation
 
-The application must respect the approved authentication decisions from Phase 01.
-
-The expected entry behavior is:
-
-1. Display a splash/loading state.
-2. Initialize the authentication session.
-3. Resolve the user's available capabilities.
-4. Restore the last valid application mode where applicable.
-5. Route the user to the appropriate destination.
-
-Authentication screens must support the approved Google OAuth and Email/Password flows.
-
-Do not add Magic Link, Email OTP, or alternative authentication methods unless approved.
-
-## 5.2 Guest Experience
-
-Guests may access public marketplace information permitted by the product and backend contracts.
-
-When a guest attempts an authenticated action:
-
-- Explain why authentication is required.
-- Preserve the intended destination or action when safe.
-- Navigate to the appropriate authentication flow.
-- Return to the intended destination after successful authentication when supported.
-
-Do not expose private Buyer, Seller, or Admin data to guests.
-
-## 5.3 Buyer Navigation
-
-Buyer navigation should prioritize discovery, shopping, and order management.
-
-Recommended primary destinations:
+Primary destinations:
 
 1. Home.
 2. Explore.
@@ -418,240 +284,125 @@ Recommended primary destinations:
 4. Account.
 
 Supporting actions:
+- Search.
 - Cart.
 - Notifications.
-- Search.
-- Wishlist or saved items where included in the approved requirements.
+- Wishlist, where included in the approved scope.
 
-Cart and notifications may be app-bar actions rather than permanent navigation destinations.
+Cart and notifications may be app-bar actions instead of permanent navigation destinations.
 
-### Home
+## 5.2 Seller Navigation
 
-Purpose:
-- Provide a useful marketplace overview.
-- Support quick product discovery.
-- Show relevant categories and product highlights.
-- Provide access to search and shopping actions.
-
-### Explore
-
-Purpose:
-- Search and browse products.
-- Filter and sort results.
-- Explore categories.
-- Open product and store details.
-
-### Orders
-
-Purpose:
-- View order history.
-- Filter orders by meaningful lifecycle status.
-- Open order details.
-- Access eligible order-related actions.
-
-### Account
-
-Purpose:
-- Manage profile and personal information.
-- Manage saved addresses.
-- Access account settings.
-- Switch between Buyer and Seller modes when the account has the required capability.
-- Access help and support features within approved scope.
-
-## 5.4 Seller Navigation
-
-Seller navigation must prioritize store operations and order fulfillment.
-
-Recommended primary destinations:
+Primary destinations:
 
 1. Dashboard.
 2. Orders.
 3. Products.
 4. Store.
 
-Supporting actions may include:
-- Notifications.
-- Account and mode switching.
-- Store settings.
-- Product creation.
-- Inventory management.
+Supporting actions may include notifications, account, mode switching, and product creation.
 
-Do not add every management capability as a permanent navigation item.
+Do not add every secondary management feature as a permanent navigation item.
 
-### Dashboard
-
-Display useful operational summaries, such as:
-- Store status.
-- Product/listing summary.
-- Order summary.
-- Pending seller tasks.
-- Quick actions.
-
-Do not display fabricated sales, revenue, or analytics data.
-
-### Orders
-
-Provide:
-- Order list.
-- Relevant status filters.
-- Order details.
-- Buyer and delivery information permitted to the Seller.
-- Eligible fulfillment actions.
-- Relevant cancellation or return information.
-
-### Products
-
-Provide:
-- Product listing.
-- Product creation and editing.
-- Variant management.
-- Image management.
-- Price and stock presentation.
-- Publication or moderation status.
-
-### Store
-
-Provide:
-- Store profile.
-- Store information.
-- Store images.
-- Store status.
-- Store-specific configuration permitted by the approved domain and backend contract.
-- Public storefront preview where applicable.
-
-## 5.5 Admin Navigation
-
-Admin experience should be web-first and responsive, using the approved Flutter Web/PWA direction.
+## 5.3 Admin Navigation
 
 Recommended areas:
 
 - Dashboard.
 - Users and Sellers.
-- Stores and Products moderation.
-- Transactions and operational monitoring.
-- Administrative settings where approved.
+- Store and Product Moderation.
+- Transactions and Operations.
 
 Use a sidebar or navigation rail on wider screens and a suitable compact navigation pattern on smaller screens.
 
-Admin controls must be determined by backend authorization, not merely by frontend navigation visibility.
-
-## 5.6 Buyer/Seller Mode Switching
-
-One account may have Buyer and Seller capabilities.
-
-Requirements:
-
-1. Switching modes must not require logging out.
-2. Display the current mode clearly.
-3. Provide a predictable mode-switching action.
-4. Preserve valid session state.
-5. Restore the last valid mode where approved.
-6. Resolve destination access from the authenticated capability state.
-7. Do not treat a frontend mode switch as permission escalation.
-8. If Seller capability is unavailable, explain the required onboarding or verification step.
-
-The UI must never create Admin privileges or modify role assignments directly.
-
-## 5.7 Navigation Implementation
+## 5.4 GoRouter Requirements
 
 Use GoRouter as the single navigation solution.
 
-Recommended principles:
-
 - Centralize route definitions.
-- Use named routes where useful.
+- Use named routes where appropriate.
 - Separate role-specific route groups.
-- Use route guards for authentication and capability checks.
-- Support deep links only for approved destinations.
-- Preserve relevant search, filter, and navigation state.
+- Apply authentication and capability guards.
 - Handle invalid and unauthorized routes safely.
-- Avoid deeply nested navigation without a clear UX reason.
+- Preserve relevant search, filter, and navigation state.
+- Support deep links only for approved destinations.
+- Avoid unnecessary nested navigation.
 
-A route guard improves navigation behavior but does not replace backend authorization or RLS.
+Do not access Supabase or Drift directly from route widgets.
+
+## 5.5 Navigation State
+
+Preserve state where it improves the user journey:
+
+- Search query and filters when returning to results.
+- Selected tab or order filter where appropriate.
+- Relevant scroll position.
+- Intended destination during authentication.
+- Unsaved form data after recoverable errors.
+
+Do not preserve stale or unauthorized data across account changes.
 
 ---
 
 # 6. RESPONSIVE AND ADAPTIVE DESIGN
 
-## 6.1 Supported Layout Classes
+## 6.1 Official Breakpoints
 
-The application must support:
+Use the approved breakpoints:
 
-- Compact mobile.
-- Standard mobile.
-- Large mobile.
-- Tablet.
-- Desktop and web.
-
-Use responsive constraints instead of assuming one fixed screen size.
-
-## 6.2 Initial Breakpoint Guidance
-
-Use centralized breakpoints and validate them against actual layouts.
-
-| Layout | Initial Width |
+| Layout | Width |
 |---|---:|
 | Compact | Below 600 px |
 | Medium | 600–839 px |
 | Expanded | 840 px and above |
 
-These values are starting points, not permission to force every screen into identical layouts.
+Use centralized breakpoint constants. Do not define competing breakpoint values in individual features.
 
-Use `LayoutBuilder` when the available component width is more important than the overall device width.
+Use `LayoutBuilder` when component constraints matter more than overall device width.
 
-## 6.3 Mobile Layout
-
-Requirements:
+## 6.2 Compact Layout
 
 - Use compact app bars.
-- Use bottom navigation for primary destinations where appropriate.
+- Use bottom navigation where appropriate.
 - Keep primary actions reachable.
 - Use scrollable content.
 - Avoid unnecessary multi-column forms.
 - Use adaptive product grids.
-- Keep controls usable with one hand where practical.
 - Respect system insets and keyboard visibility.
+- Keep touch targets comfortable.
 
-## 6.4 Tablet Layout
+## 6.3 Medium Layout
 
-Requirements:
-
-- Use wider content areas.
-- Increase product grid columns when appropriate.
+- Increase content width and grid columns where appropriate.
 - Consider navigation rails or drawers.
 - Keep forms readable.
 - Use split layouts only when they improve the task.
-- Avoid stretching mobile cards to excessive widths.
+- Avoid stretching cards beyond their useful reading width.
 
-## 6.5 Desktop and Web Layout
+## 6.4 Expanded Layout
 
-Requirements:
-
-- Use an appropriate sidebar or navigation rail.
-- Apply a maximum readable content width.
-- Use multi-column layouts where they improve information scanning.
-- Support mouse, keyboard, and touch interaction.
+- Use appropriate sidebars or navigation rails.
+- Apply maximum readable content widths.
+- Use multi-column layouts when they improve information scanning.
+- Support mouse, keyboard, and touch.
 - Provide visible hover and focus states.
-- Keep important actions discoverable.
 - Avoid excessive empty space.
-- Use denser tables and administrative views only when appropriate.
+- Use tables and denser layouts for Admin tasks where appropriate.
 
-## 6.6 Adaptive Product Grid
+## 6.5 Product Grid
 
-Product grid columns must respond to available width.
-
-Guidance:
+Adapt columns to available width:
 
 - Compact mobile: normally 2 columns.
-- Larger mobile: 2–3 columns where card width remains readable.
-- Tablet: 3–4 columns.
-- Desktop: use a flexible grid with a reasonable maximum card width.
+- Larger mobile: 2–3 columns when card content remains readable.
+- Tablet: normally 3–4 columns.
+- Desktop: flexible grid with a reasonable maximum card width.
 
-Do not hardcode a column count that causes clipping or unreadable cards.
+Never force a fixed column count that causes overflow or unreadable cards.
 
-## 6.7 Responsive Acceptance
+## 6.6 Responsive Verification
 
-Verify every important screen at representative widths, including:
+Inspect representative widths:
 
 - 360 px.
 - 390 px.
@@ -660,90 +411,530 @@ Verify every important screen at representative widths, including:
 - 1024 px.
 - 1280 px or wider.
 
-Test actual layout behavior, not only widget scaling.
+Verify actual layout, not only widget scaling.
 
 ---
 
-# 7. SHARED COMPONENT SYSTEM
+# 7. SCREEN AND FEATURE EXPERIENCE REQUIREMENTS
 
-## 7.1 Component Principles
+## 7.1 Guest Marketplace
 
-Build reusable widgets when they represent repeated patterns or meaningful interaction behavior.
+Provide:
+- Public Home and Explore.
+- Product and Store details permitted by visibility rules.
+- Search and category browsing.
+- Authentication entry points.
+- Clear restrictions for authenticated actions.
 
-Reuse components before creating duplicates.
+Do not expose unpublished products, private media, or restricted Store information.
 
-Do not introduce abstractions that add complexity without a clear benefit.
+## 7.2 Buyer Home
 
-Shared components should be:
+Purpose:
+- Provide a useful marketplace overview.
+- Support quick product discovery.
+- Show approved categories and product highlights.
+- Provide direct access to search and shopping.
 
+Keep promotional content secondary to useful product information.
+
+Do not fabricate recommendations, discounts, ratings, or stock.
+
+## 7.3 Explore and Search
+
+Support:
+- Search input and submission.
+- Query preservation.
+- Category browsing.
+- Approved filters and sorting.
+- Loading, empty, error, and retry states.
+- Navigation to Product and Store details.
+
+Search results must come from the repository/backend contract.
+
+Where supported by the backend, text and fuzzy matching may be used. Do not silently alter the user's query.
+
+Preserve search state when returning from a Product Detail screen where practical.
+
+## 7.4 Product Listing
+
+Prioritize:
+
+1. Product image.
+2. Product name.
+3. Current price.
+4. Valid discount information.
+5. Store identity.
+6. Availability.
+7. Rating or review summary when reliable and permitted.
+
+Use stable image dimensions and preserve source aspect ratios.
+
+Do not show fabricated discounts, savings, ratings, or availability.
+
+## 7.5 Product Detail
+
+Organize:
+- Product image gallery.
+- Product name and description.
+- Current price.
+- Variant and option selection.
+- Availability and stock information.
+- Store identity.
+- Review summary when available.
+- Quantity selection.
+- Add-to-cart action.
+
+Interaction rules:
+- Clearly show selected options.
+- Disable unavailable combinations.
+- Do not imply unavailable stock can be purchased.
+- Display the selected variant's actual price.
+- Revalidate price and stock through the backend before order creation.
+- Keep the primary purchase action accessible.
+
+Do not infer variant combinations that are absent from the domain model.
+
+## 7.6 Cart
+
+The approved MVP Cart belongs to one Store.
+
+Support:
+- Product and variant identity.
+- Quantity adjustment.
+- Item removal.
+- Current price summary.
+- Availability feedback.
+- Empty state.
+- Checkout entry point.
+
+Do not imply that Cart contents guarantee stock reservation.
+
+When prices or stock change:
+- Show validated information.
+- Explain relevant changes.
+- Require correction or confirmation where appropriate.
+
+Prevent duplicate mutations and checkout submissions.
+
+Do not silently combine different Stores into one Order.
+
+## 7.7 Checkout
+
+Present a clear sequence:
+
+1. Review selected items.
+2. Select or confirm the delivery address.
+3. Select an eligible shipping or pickup option.
+4. Review item subtotal and discounts.
+5. Review delivery charges.
+6. Review the final amount.
+7. Confirm order submission.
+8. Continue to payment.
+
+The backend remains authoritative for:
+- Product and variant availability.
+- Current prices.
+- Discounts.
+- Inventory reservations.
+- Address and fulfillment eligibility.
+- Final payable amount.
+- Order creation.
+
+Never calculate or trust the final payable amount solely in Flutter.
+
+Display validation failures clearly and preserve recoverable user input.
+
+Checkout requires online backend confirmation.
+
+## 7.8 Payment
+
+Approved MVP payment direction:
+
+- Midtrans Snap Sandbox only.
+- MockPaymentProvider may be used only for controlled local development and tests.
+- No production payment integration.
+- No real refund settlement.
+
+UI requirements:
+- Initiate payment through the approved backend contract.
+- Present the supported Midtrans Snap flow.
+- Show pending state clearly.
+- Handle success, failure, cancellation, expiration, timeout, and retry.
+- Refresh authoritative payment and order state after returning from the gateway.
+- Prevent duplicate payment initiation.
+- Never store or display sensitive payment credentials.
+
+**A gateway redirect, client callback, or success screen is not proof of payment.**
+
+Only a verified backend result may be presented as confirmed payment.
+
+The UI must not implement its own fraud-status or webhook settlement logic. Those decisions belong to the trusted backend.
+
+## 7.9 Buyer Orders
+
+Use the canonical Order lifecycle from Phase 02 and Phase 03.
+
+| Internal State | Buyer-Facing Label |
+|---|---|
+| `pending_payment` | Belum Dibayar |
+| `processing` | Sedang Diproses |
+| `ready_to_ship` | Siap Dikirim |
+| `shipped` | Dikirim |
+| `delivered` | Selesai |
+| `cancelled` | Dibatalkan |
+
+These labels are presentation mappings, not new backend states.
+
+Show:
+- Order reference.
+- Store.
+- Items and variants.
+- Historical item prices.
+- Total and financial breakdown.
+- Current status.
+- Relevant timestamps.
+- Available actions.
+
+Order details must use historical snapshots, not current Product values, for purchased item identity, price, address, shipping, and discount information.
+
+## 7.10 Order Timeline
+
+Display authoritative order status events chronologically.
+
+Distinguish:
+- Completed.
+- Current.
+- Upcoming, only when useful and clearly predictive.
+- Failed or cancelled events where supported.
+
+Use text and icons in addition to color.
+
+Never invent historical events or client-generated status transitions.
+
+## 7.11 Cancellation
+
+Show cancellation actions only when permitted by the current backend/domain state.
+
+- Explain the cancellation consequence.
+- Request confirmation for the action.
+- Show pending feedback while the operation runs.
+- Refresh Order, Payment, and relevant inventory presentation after the backend responds.
+- Display the confirmed result only after backend confirmation.
+
+Cancellation must not be treated as an automatic successful refund.
+
+The UI must not directly release reservations, alter payment status, or restore stock.
+
+## 7.12 Returns and Refunds
+
+Keep these concepts separate:
+
+- ReturnRequest: Buyer's return claim.
+- ReturnItem: affected purchased items and quantities.
+- Refund: financial reimbursement record.
+- Shipment: physical fulfillment information.
+
+Requirements:
+- Show return actions only when the backend confirms eligibility.
+- Follow the approved three-calendar-day return request window after delivery.
+- Display request status and permitted next actions.
+- Keep refund status separate from Order fulfillment status.
+- Support partial refund presentation when returned by the backend.
+- Explain that a return approval does not prove a refund has completed.
+
+**MVP refunds are simulated/manual.** Never present a simulated refund as money transferred to the Buyer, and never call a real provider refund endpoint.
+
+## 7.13 Reviews
+
+Follow the approved Review domain:
+
+- Authenticated eligible Buyer only.
+- Verified purchase required.
+- Review eligibility is based on the relevant completed/delivered purchase.
+- One eligible review per Buyer/Product under the approved MVP rule.
+- Validate rating and required content.
+- Prevent duplicate submissions.
+- Show published or saved state only after backend confirmation.
+
+Do not allow reviews for arbitrary products without purchase eligibility.
+
+---
+
+# 8. SELLER EXPERIENCE
+
+## 8.1 Seller Onboarding
+
+Present the approved onboarding and verification process.
+
+Possible presentation states must map to actual backend values, such as:
+- Not started.
+- Submitted.
+- Under review.
+- Approved.
+- Rejected or action required.
+
+Do not invent verification statuses.
+
+Explain why Seller functionality is unavailable when onboarding, approval, or Store requirements are incomplete.
+
+The UI must never grant Seller capability.
+
+## 8.2 Store Management
+
+MVP supports one primary active Store per Seller.
+
+Support approved operations:
+- View and edit Store profile.
+- Manage Store logo and cover image.
+- Manage description.
+- Manage address and location.
+- View Store status.
+- View verification or moderation status.
+- Configure approved operating information.
+- Preview the public Storefront where applicable.
+
+Do not introduce multi-Store management or unsupported fields.
+
+Store edits must follow backend ownership and authorization rules.
+
+## 8.3 Seller Dashboard
+
+Prioritize actionable operational information:
+
+- Store status.
+- Product/listing summary.
+- Orders requiring attention.
+- Recent activity.
+- Quick product creation.
+- Relevant operational alerts.
+
+Display metrics only when backed by actual data.
+
+Distinguish zero values from unavailable or failed queries.
+
+## 8.4 Product Management
+
+Support:
+- Product listing and search.
+- Product creation and editing.
+- Category selection.
+- Product images.
+- Product options and variants.
+- Price updates.
+- Stock presentation.
+- Publication and moderation status.
+- Product deactivation where permitted.
+
+Product and ProductVariant are separate domain concepts.
+
+Do not introduce fields or behavior absent from Phase 01–03.
+
+## 8.5 Inventory
+
+Display:
+- Available stock.
+- Variant-specific stock where applicable.
+- Low-stock warnings where supported.
+- Out-of-stock state.
+- Update feedback.
+
+Authoritative stock changes must use backend-authorized operations.
+
+Clients must not directly modify inventory balances, reservations, or stock movement history.
+
+Do not optimistically display an authoritative stock change before backend confirmation.
+
+## 8.6 Seller Orders
+
+Prioritize orders requiring Seller action.
+
+Provide:
+- Order list and meaningful filters.
+- Order details.
+- Permitted Buyer and delivery information.
+- Item and variant details.
+- Fulfillment information.
+- Available actions.
+- Relevant status history.
+
+Never expose Buyer information beyond the Seller's authorized access.
+
+## 8.7 Fulfillment
+
+The approved MVP supports:
+
+- Seller-defined flat-rate shipping.
+- Manual tracking entry.
+- Local pickup where supported.
+
+Display:
+- Selected fulfillment option.
+- Delivery address or pickup information.
+- Shipment status.
+- Tracking information when available.
+- Eligible Seller actions.
+
+Do not add courier aggregator integrations, automatic carrier tracking, or fabricated delivery estimates.
+
+Clearly distinguish manually entered tracking information from carrier-verified tracking.
+
+Only show fulfillment actions allowed by the authoritative Order/Shipment state.
+
+## 8.8 Seller Notifications
+
+Prioritize actionable events:
+- New orders.
+- Order changes.
+- Product moderation results.
+- Verification updates.
+- Store-related events.
+
+Do not expose unauthorized Buyer information.
+
+---
+
+# 9. ADMIN EXPERIENCE
+
+## 9.1 Admin Principles
+
+Admin screens prioritize operational clarity, data review, and controlled actions.
+
+Use denser information layouts than Buyer screens where they improve administrative work.
+
+Preserve the Harbor Estuary identity.
+
+## 9.2 Admin Dashboard
+
+Show only metrics supported by actual backend data.
+
+Possible sections:
+- User and Seller overview.
+- Store and Product moderation queue.
+- Transaction monitoring.
+- Operational alerts.
+- Recent administrative activity.
+
+Distinguish zero values from unavailable data.
+
+## 9.3 Moderation
+
+Provide:
+- Target entity identity.
+- Relevant submission details.
+- Current moderation status.
+- Supporting evidence where authorized.
+- Available actions.
+- Confirmation for high-impact decisions.
+- Result feedback after backend confirmation.
+
+Administrative actions must follow backend authorization and audit requirements.
+
+## 9.4 Transactions and Operations
+
+Use authoritative backend status for Orders, Payments, Returns, and Refunds.
+
+- Do not modify provider results from the UI.
+- Do not directly edit financial records.
+- Display history and permitted operational actions.
+- Distinguish simulated/manual refund operations from real financial settlement.
+- Do not imply that a pending or failed transaction is complete.
+
+## 9.5 Admin Responsive Layout
+
+Desktop:
+- Sidebar navigation.
+- Tables and filter panels.
+- Multi-column detail views.
+- Operational summaries.
+
+Mobile and tablet:
+- Preserve access to essential tasks.
+- Use adaptive cards or horizontally managed data views.
+- Avoid unusable wide tables.
+- Keep important actions accessible.
+
+---
+
+# 10. SHARED COMPONENTS AND INTERACTION RULES
+
+## 10.1 Component Principles
+
+Reuse existing components before creating new ones.
+
+Shared components must be:
 - Configurable.
-- Accessible.
 - Responsive.
 - Theme-aware.
+- Accessible.
+- Consistent with `UI_CONTEXT.md`.
 - Independent of unnecessary feature-specific business logic.
-- Covered by appropriate widget tests.
 
-## 7.2 Core Shared Components
+Do not create abstractions without meaningful reuse.
 
-Recommended component groups:
+## 10.2 Core Component Groups
 
 | Group | Examples |
 |---|---|
 | Buttons | Primary, secondary, outlined, text, destructive |
 | Inputs | Text field, search field, quantity input, dropdown |
-| Marketplace | Product card, store card, category tile |
+| Marketplace | Product card, Store card, category tile |
 | Product | Image gallery, variant selector, price display |
 | Shopping | Cart item, quantity stepper, checkout summary |
-| Transaction | Order status badge, order timeline, payment status |
-| Seller | Product listing row, inventory indicator, order action panel |
+| Transaction | Status badge, order timeline, payment summary |
+| Seller | Product row, inventory indicator, order action panel |
 | Feedback | Snackbar, banner, dialog, bottom sheet |
-| Data | Skeleton, pagination control, empty state, error state |
+| Data | Skeleton, pagination, empty state, error state |
 | Navigation | App bar, bottom navigation, rail, drawer |
 | Media | Image placeholder, upload preview, retry state |
 
-## 7.3 Buttons
+## 10.3 Buttons and Actions
 
 Every button must have:
-
 - Clear action wording.
 - Enabled and disabled states.
 - Pressed feedback.
-- Loading state where an asynchronous action is involved.
-- Appropriate touch target.
+- Loading state for asynchronous operations.
 - Accessible label.
+- Suitable touch target.
 
-Prevent repeated submissions while a non-idempotent operation is in progress.
+Prevent duplicate submissions while a request is in progress.
 
-Use destructive styling for irreversible actions.
+Use destructive styling for destructive actions.
 
-## 7.4 Forms and Inputs
+Do not disable an entire screen when only one action is pending.
+
+## 10.4 Forms and Inputs
 
 Forms must:
-
-- Use clear labels.
-- Explain required fields.
-- Validate input before submission.
+- Use clear labels and required-field indicators.
+- Explain expected input.
+- Validate basic input format.
 - Display field-specific errors.
 - Preserve valid input after recoverable failures.
-- Support keyboard navigation.
-- Handle focus and keyboard visibility.
-- Avoid losing unsaved data unexpectedly.
+- Support keyboard navigation and visibility.
+- Track meaningful unsaved changes.
+- Warn before discarding important unsaved data.
 
-Client-side validation improves UX but does not replace server-side validation.
+Client-side validation improves UX but never replaces backend validation.
 
-## 7.5 Cards
+Avoid aggressive validation while the user is still typing.
 
-Cards must have a clear purpose and consistent interaction behavior.
+## 10.5 Cards and Interactive Surfaces
 
-Do not make an entire card clickable when it contains conflicting independent actions unless the interaction is designed carefully.
+Cards must have a clear purpose.
 
-Use clear visual separation between:
-- Main card navigation.
+Avoid making an entire card clickable when it contains conflicting actions.
+
+Separate:
+- Main navigation.
 - Favorite actions.
 - Overflow menus.
 - Selection controls.
 
-## 7.6 Dialogs and Bottom Sheets
+Provide predictable focus, hover, pressed, and selected behavior.
+
+## 10.6 Dialogs and Bottom Sheets
 
 Use dialogs for:
 - Destructive confirmations.
@@ -754,440 +945,35 @@ Use bottom sheets for:
 - Filters.
 - Variant selection.
 - Quick actions.
-- Compact supplementary information.
+- Supplementary information.
 
-Do not use a dialog for every minor confirmation.
+Do not use a dialog for every minor action.
+
+## 10.7 Feedback
+
+Use consistent feedback patterns:
+- Snackbar for brief non-blocking results.
+- Inline messages for field and section errors.
+- Banners for important persistent information.
+- Dialogs for decisions requiring user attention.
+
+Never show success before the relevant operation is confirmed.
 
 ---
 
-# 8. BUYER MARKETPLACE EXPERIENCE
-
-## 8.1 Product Discovery
-
-Product discovery is a central Buyer workflow.
-
-The interface should support:
-
-- Home discovery.
-- Product search.
-- Category browsing.
-- Filter and sort.
-- Product detail.
-- Store information.
-- Product variants.
-- Product availability.
-- Wishlist or saved products where included in the approved scope.
-
-Keep search visible and easy to access.
-
-## 8.2 Search
-
-Search should provide:
-
-- Clear search input.
-- Search submission.
-- Query preservation.
-- Loading feedback.
-- Empty-result guidance.
-- Error and retry behavior.
-- Relevant filters and sorting.
-- Clear navigation to product details.
-
-Where supported by the backend, search may use text matching and fuzzy matching.
-
-Do not invent search results or silently change the user's query.
-
-Preserve the query when users open a result and return to the search list, where practical.
-
-## 8.3 Product Listing
-
-Each listing should present the most useful information first:
-
-1. Product image.
-2. Product name.
-3. Current price.
-4. Relevant discount, if valid.
-5. Store identity.
-6. Availability information.
-7. Rating or review summary when reliable and permitted.
-
-Avoid excessive metadata.
-
-Use stable image dimensions to prevent layout shifts.
-
-## 8.4 Product Detail
-
-The Product Detail screen should organize:
-
-- Product image gallery.
-- Product name.
-- Price.
-- Product description.
-- Variant and option selection.
-- Stock or availability information.
-- Store identity.
-- Relevant review summary.
-- Quantity selection.
-- Add-to-cart action.
-
-Rules:
-
-- Do not display a variant price before its selection when variants have different prices.
-- Reflect selected options clearly.
-- Disable unavailable selections.
-- Do not allow the UI to imply that unavailable stock can be purchased.
-- Revalidate price and stock through the backend before order creation.
-- Keep the main purchase action accessible.
-
-## 8.5 Product Images
-
-Requirements:
-
-- Preserve source aspect ratio.
-- Use suitable image fitting.
-- Use thumbnails for product grids.
-- Load larger images on detail screens when needed.
-- Cache images appropriately.
-- Display placeholders while loading.
-- Display a fallback after image failure.
-- Avoid unnecessary large downloads.
-- Prevent layout shifts.
-
-Do not assume that a product image upload or replacement has succeeded until the storage operation is confirmed.
-
-## 8.6 Product Variants
-
-Variant selection must be explicit.
-
-Display:
-- Option name.
-- Available values.
-- Selected value.
-- Price difference where applicable.
-- Availability where supported.
-
-Do not infer variant combinations that are not present in the domain model.
-
-The selected variant must be included in cart and checkout operations using the backend contract.
-
-## 8.7 Cart
-
-Cart UI must support:
-
-- Cart item listing.
-- Product and variant identity.
-- Quantity adjustment.
-- Item removal.
-- Price summary.
-- Availability feedback.
-- Empty state.
-- Checkout entry point.
-
-The UI must not assume that cart data guarantees stock reservation.
-
-When price or stock changes, show the latest validated information and explain relevant changes.
-
-Prevent duplicate quantity or checkout requests.
-
-## 8.8 Checkout
-
-Checkout should present a clear sequence:
-
-1. Review selected items.
-2. Select or confirm delivery address.
-3. Review fulfillment option.
-4. Review item subtotal and applicable charges.
-5. Review total amount.
-6. Confirm order submission.
-7. Continue to the payment flow.
-
-The exact fields and available fulfillment options must follow the approved Phase 01 requirements, Phase 02 domain model, and Phase 03 backend contract.
-
-Before payment initiation, the backend must validate the authoritative cart, price, inventory, address, and applicable fulfillment rules.
-
-The UI must display validation failures clearly and allow the user to correct the relevant information.
-
-Do not calculate a final authoritative payable amount solely in Flutter.
-
-## 8.9 Payment Experience
-
-The approved payment direction is Midtrans Snap Sandbox with a MockPaymentProvider fallback for controlled development and testing.
-
-Requirements:
-
-- Start payment through the approved backend contract.
-- Present the gateway flow using its supported integration method.
-- Show a clear pending state.
-- Handle success, failure, cancellation, timeout, and retry outcomes.
-- Refresh the authoritative payment and order state after returning from the gateway.
-- Never treat a client redirect as proof of payment.
-- Do not store or display sensitive payment credentials.
-- Prevent duplicate payment initiation where the backend contract requires idempotency.
-
-The UI must not independently mark an order as paid.
-
-## 8.10 Buyer Orders
-
-Organize orders using the canonical domain lifecycle from Phase 02.
-
-The UI may group orders into understandable user-facing filters, but it must not invent backend states.
-
-Show:
-
-- Order reference.
-- Store.
-- Items.
-- Total.
-- Current status.
-- Relevant timestamps.
-- Available next actions.
-
-Order detail should provide:
-- Order summary.
-- Item and variant details.
-- Financial summary.
-- Address snapshot.
-- Payment information permitted to the Buyer.
-- Fulfillment information.
-- Status timeline.
-- Eligible cancellation, return, or review actions.
-
-## 8.11 Order Timeline
-
-Use a clear chronological timeline.
-
-Each event should distinguish:
-- Completed.
-- Current.
-- Upcoming.
-- Failed or cancelled where applicable.
-
-Use text labels and icons in addition to color.
-
-Do not generate timeline events on the client that are not supported by backend data.
-
-## 8.12 Reviews
-
-Review UI must reflect the approved Review domain and eligibility rules.
-
-Requirements:
-
-- Show the review action only when eligible.
-- Validate rating and required content.
-- Display submission state.
-- Prevent duplicate submissions while processing.
-- Show confirmed review data after successful persistence.
-
-Do not imply that a review is published before the backend confirms the result.
-
----
-
-# 9. SELLER EXPERIENCE
-
-## 9.1 Seller Onboarding
-
-Seller onboarding must reflect the approved verification and capability rules.
-
-The UI should clearly distinguish:
-- Not started.
-- In progress.
-- Submitted.
-- Under review.
-- Approved.
-- Rejected or action required, where supported.
-
-Use only statuses defined by the backend contract.
-
-Explain why a feature is unavailable when Seller verification or approval is required.
-
-Do not allow frontend controls to grant Seller permissions.
-
-## 9.2 Seller Dashboard
-
-The dashboard should prioritize actionable operational information.
-
-Recommended sections:
-
-- Store status.
-- Product/listing summary.
-- Orders requiring attention.
-- Recent activity.
-- Quick product creation.
-- Relevant operational alerts.
-
-Do not show fabricated metrics or analytics.
-
-When data is unavailable, show an honest empty or unavailable state.
-
-## 9.3 Store Management
-
-The Store screen should support approved store operations.
-
-Depending on the approved domain and backend contract:
-
-- View store profile.
-- Create or edit store information.
-- Manage logo and cover images.
-- Manage description.
-- Manage address and location.
-- View verification or moderation status.
-- Preview the public storefront.
-- Manage supported operational settings.
-
-Do not introduce fields or capabilities that are absent from the approved domain model.
-
-## 9.4 Product Management
-
-Product management should support:
-
-- Product listing.
-- Search and filtering.
-- Product creation.
-- Product editing.
-- Product images.
-- Category selection.
-- Product options and variants.
-- Price updates.
-- Stock presentation.
-- Publication and moderation status.
-
-The UI must distinguish product identity from store-specific listing or offering data.
-
-Do not assume that changing one store's offer changes another store's offer.
-
-## 9.5 Inventory Presentation
-
-Show inventory in understandable terms.
-
-Provide:
-- Available stock.
-- Relevant low-stock warnings.
-- Out-of-stock state.
-- Variant-specific stock where applicable.
-- Update feedback.
-
-Stock changes must use backend-authorized operations.
-
-Do not optimistically present an authoritative stock update before the backend confirms it.
-
-## 9.6 Seller Orders
-
-Seller order screens should prioritize orders requiring action.
-
-Provide:
-- Order list.
-- Status filters.
-- Order details.
-- Buyer information permitted by policy.
-- Item and variant details.
-- Fulfillment information.
-- Available actions.
-- Relevant status history.
-
-Do not show Buyer-only private information beyond what the Seller needs and is authorized to access.
-
-## 9.7 Fulfillment
-
-Fulfillment UI must follow the approved shipping and fulfillment model.
-
-Show the relevant:
-- Fulfillment option.
-- Address or pickup information when applicable.
-- Shipment status.
-- Tracking information.
-- Eligible seller actions.
-
-Do not invent courier integrations, delivery estimates, or tracking events.
-
-Manual tracking information must be clearly distinguished from carrier-verified tracking.
-
-## 9.8 Seller Notifications
-
-Seller notifications should prioritize actionable events such as:
-- New orders.
-- Order changes.
-- Product moderation results.
-- Verification updates.
-- Important store-related events.
-
-Do not display notification content that exposes unauthorized Buyer information.
-
----
-
-# 10. ADMIN EXPERIENCE
-
-## 10.1 Admin Principles
-
-Admin screens prioritize operational clarity, data review, and controlled actions.
-
-Use a denser information layout than Buyer screens when it improves administrative work.
-
-Maintain the same Harbor Estuary visual identity.
-
-## 10.2 Admin Dashboard
-
-Display only metrics supported by actual backend data.
-
-Possible areas:
-- User and Seller overview.
-- Store and product moderation queue.
-- Transaction monitoring.
-- Operational alerts.
-- Recent administrative activity.
-
-Clearly distinguish zero values from unavailable data.
-
-## 10.3 Moderation
-
-Moderation screens should provide:
-
-- Target entity identity.
-- Relevant submission information.
-- Review status.
-- Evidence or supporting details where permitted.
-- Available moderation actions.
-- Confirmation for high-impact decisions.
-
-Every administrative action must follow backend authorization and audit requirements.
-
-## 10.4 Transactions and Operations
-
-Admin transaction views must use authoritative backend status.
-
-Do not allow the UI to directly alter payment provider results or financial records.
-
-Provide clear status, history, and permitted operational actions.
-
-## 10.5 Responsive Admin
-
-Desktop may use:
-- Sidebar navigation.
-- Tables.
-- Multi-column detail views.
-- Filter panels.
-
-Mobile and tablet must retain access to essential administrative tasks without creating unusable wide tables.
-
----
-
-# 11. UI STATE AND FEEDBACK STANDARD
-
-Every data-driven screen must explicitly handle the states relevant to its operation.
+# 11. UI STATES AND OFFLINE BEHAVIOR
 
 ## 11.1 Loading
 
-Use:
-- Skeletons for content-heavy screens.
-- Small progress indicators for local actions.
-- Full-screen loading only when the entire screen cannot safely be used.
-
-Avoid layout shifts.
-
-Disable only the controls that must not be used during the operation.
+- Use skeletons for content-heavy screens.
+- Use local progress indicators for individual actions.
+- Use full-screen loading only when the screen cannot safely be used.
+- Avoid layout shifts.
+- Prevent duplicate submissions.
 
 ## 11.2 Empty
 
-An empty state must explain:
+Explain:
 - What is empty.
 - Why it may be empty, when known.
 - What the user can do next.
@@ -1196,15 +982,14 @@ Examples:
 - No products found.
 - Cart is empty.
 - No orders yet.
-- No store created.
+- No Store created.
 - No notifications.
 
-Do not show an empty state when data loading actually failed.
+Do not display an empty state when the actual problem is a failed request.
 
 ## 11.3 Error
 
-Distinguish relevant error categories:
-
+Distinguish:
 - Network failure.
 - Validation failure.
 - Authentication failure.
@@ -1214,123 +999,288 @@ Distinguish relevant error categories:
 - Payment failure.
 - Synchronization failure.
 
-Use understandable messages and recovery actions.
+Use understandable messages and safe recovery actions.
 
-Never expose SQL errors, stack traces, internal tokens, or sensitive backend information.
+Never expose SQL errors, stack traces, internal function names, tokens, or secrets.
 
-## 11.4 Success
+Only offer retry when the operation is safe to retry.
 
-Provide clear feedback after meaningful operations.
+## 11.4 Success and Confirmation
 
-Examples:
-- Product saved.
-- Address updated.
-- Item added to cart.
-- Store information submitted.
+Show success only after the relevant operation is confirmed.
 
-Only show success after the relevant operation has been confirmed.
+Require confirmation for high-impact actions, such as:
+- Product deletion.
+- Important Store changes.
+- Eligible Order cancellation.
+- Administrative decisions.
 
-## 11.5 Confirmation
+Avoid unnecessary confirmation for minor reversible actions.
 
-Require confirmation for high-impact or destructive actions, such as:
-- Deleting a product.
-- Removing important store information.
-- Cancelling an order when permitted.
-- Submitting an irreversible administrative action.
+## 11.5 Hybrid Offline-First Presentation
 
-Avoid unnecessary confirmation dialogs for minor reversible interactions.
-
-## 11.6 Offline and Synchronization States
-
-Lokara uses a hybrid offline-first architecture.
+Supabase/PostgreSQL is the remote source of truth. Drift/SQLite provides local cache and explicitly permitted pending operations.
 
 The UI must distinguish:
-
-- Local cached data.
+- Cached local data.
 - Pending local changes.
 - Synchronization in progress.
 - Synchronization completed.
 - Synchronization failed.
 - Data unavailable offline.
 
-A local change must not be presented as a confirmed remote transaction.
+Show stale or last-updated information when relevant.
 
-For sensitive operations, follow the backend's authoritative response.
+Never present a local pending operation as a confirmed remote transaction.
 
-Do not assume payment, authorization, order confirmation, or final inventory operations can be completed offline.
+## 11.6 Online-Only Operations
+
+Require online backend confirmation for:
+- Checkout and Order creation.
+- Payment initiation and confirmation.
+- Inventory adjustment.
+- Order transitions.
+- Cancellation.
+- Refund simulation decisions.
+- Seller verification decisions.
+- Other privileged administrative actions.
+
+Do not queue these operations as if they were completed.
 
 ## 11.7 Stale Data
 
-When cached data is shown:
-- Preserve useful content.
-- Indicate stale or last-updated information where relevant.
+When cached data is displayed:
+- Preserve useful content where safe.
+- Indicate staleness when relevant.
 - Refresh when appropriate.
-- Avoid presenting old prices or stock as guaranteed current values.
+- Never present old prices or stock as guaranteed current values.
 
-The exact freshness behavior must follow the data contract from Phase 03.
+The UI must follow the freshness and synchronization contracts in Phase 03.
 
 ---
 
-# 12. FORMS, VALIDATION, AND USER INPUT
+# 12. MEDIA AND STORAGE INTERACTIONS
 
-## 12.1 Form Design
+## 12.1 Image Upload Flow
 
-Forms must be organized around the user's task.
+For Product and Store media:
 
-Use:
-- Clear field labels.
-- Helpful examples.
-- Required-field indicators.
-- Contextual validation.
-- Consistent spacing.
-- Logical field order.
-- Clear submission feedback.
-
-Avoid exposing internal database field names to users.
-
-## 12.2 Validation Timing
-
-Use appropriate validation timing:
-
-- Validate basic input format when the user leaves a field or submits.
-- Validate cross-field dependencies at form level.
-- Validate authoritative business rules on the backend.
-- Display server validation errors next to the relevant field or section.
-
-Do not repeatedly show aggressive errors while the user is still typing.
-
-## 12.3 Unsaved Changes
-
-For forms with meaningful data:
-- Track dirty state.
-- Warn before discarding important unsaved changes.
-- Preserve input after recoverable errors.
-- Avoid duplicate submission.
-
-## 12.4 Image Upload
-
-For product and store media:
-
-1. Allow the approved image selection method.
-2. Display local preview.
-3. Validate supported file type and size.
+1. Select an approved image.
+2. Display a local preview.
+3. Validate file type and configured size limits.
 4. Show upload progress.
-5. Handle cancellation where supported.
-6. Show upload failure and retry.
-7. Confirm successful storage before displaying the media as persisted.
-8. Follow the storage path and authorization contract from Phase 03.
+5. Support cancellation where implemented.
+6. Handle failure and safe retry.
+7. Confirm Storage success before presenting the image as persisted.
+8. Refresh the relevant record after successful upload.
 
-Do not expose private storage paths or bypass backend upload rules.
+Use the existing Storage service and approved backend object-path contract.
+
+## 12.2 Storage Security
+
+Follow the deployed Phase 03 Storage configuration and policies.
+
+- The current Storage implementation uses private image-only buckets.
+- Respect configured MIME types and size limits.
+- Do not assume that an object is publicly readable.
+- Do not construct public URLs for private objects.
+- Use authorized signed-URL or repository access where required.
+- Never bypass Storage RLS or ownership checks.
+- Do not treat a successful local preview as a successful upload.
+- Do not expose private verification or evidence media to unauthorized users.
+
+Do not rename buckets or change object paths through UI work.
+
+## 12.3 Image Presentation
+
+- Preserve source aspect ratio.
+- Use `BoxFit.cover` for suitable thumbnails.
+- Use appropriate image resolution for the display context.
+- Cache images where supported.
+- Provide loading and failure placeholders.
+- Avoid unnecessarily large downloads.
+- Prevent layout shifts.
+- Provide semantic labels where images convey useful information.
 
 ---
 
-# 13. ACCESSIBILITY AND INCLUSIVE DESIGN
+# 13. BACKEND AND DOMAIN CONTRACT
 
-## 13.1 Target Standard
+## 13.1 Architecture Boundary
+
+Use the approved architecture:
+
+**Presentation → Application → Domain → Data**
+
+Responsibilities:
+
+- Presentation: screens, widgets, UI state, and interaction.
+- Application: use cases and workflow orchestration.
+- Domain: business concepts and rules.
+- Data: repositories, remote/local data sources, and mapping.
+
+Requirements:
+- Presentation widgets must not access Supabase or Drift directly.
+- Riverpod exposes application state to the UI.
+- GoRouter handles navigation.
+- Repositories and services own data access.
+- Do not duplicate backend business rules in Flutter.
+
+## 13.2 Authoritative Status
+
+Use canonical statuses from Phase 02 and deployed Phase 03 contracts.
+
+Important examples:
+
+**Order states**
+- `pending_payment`
+- `processing`
+- `ready_to_ship`
+- `shipped`
+- `delivered`
+- `cancelled`
+
+**Payment states**
+- `pending`
+- `processing`
+- `paid`
+- `failed`
+- `expired`
+- `cancelled`
+- `partially_refunded`
+- `refunded`
+
+Payment and Order are separate state machines.
+
+Presentation labels may be localized, but must map to the authoritative values.
+
+Do not create a second state machine for convenience.
+
+## 13.3 Transaction and Inventory Integrity
+
+The backend owns:
+- Checkout validation.
+- Inventory reservation.
+- Inventory consumption and release.
+- Payment settlement.
+- Order transitions.
+- Cancellation.
+- Refund simulation.
+
+The UI must:
+- Display pending versus confirmed operations clearly.
+- Refresh authoritative data after mutations.
+- Handle rejected or stale operations.
+- Avoid direct stock manipulation.
+- Avoid optimistic confirmation of financial or inventory changes.
+
+The deployed payment processing path enforces atomic inventory consumption. A partial failure must not be presented as a successful payment or stock update.
+
+## 13.4 Payment and Webhook Integrity
+
+The deployed Midtrans webhook verifies provider authenticity and processes events idempotently.
+
+UI rules:
+- Never process webhook logic in Flutter.
+- Never trust a client redirect as payment confirmation.
+- Never infer `paid` from a local callback.
+- Refresh the authoritative Payment and Order state.
+- Handle delayed or out-of-order results without regressing the displayed state.
+- Keep retry behavior consistent with the backend idempotency contract.
+
+The UI must not implement fraud-status acceptance rules.
+
+## 13.5 Cancellation and Reservation Integrity
+
+Cancellation is a backend-controlled operation.
+
+- Display cancellation only when currently eligible.
+- Do not directly release reservations.
+- Do not assume cancellation means a refund succeeded.
+- Refresh Order, Payment, and relevant availability after the operation.
+- Display the final state returned by the backend.
+
+## 13.6 Refund Integrity
+
+MVP refund operations are simulated/manual.
+
+- Do not call a real Midtrans refund endpoint.
+- Do not display a simulated refund as a completed transfer of funds.
+- Display partial or full refund state only from backend data.
+- Keep ReturnRequest, Refund, Payment, and Order information distinct.
+- Do not infer stock restoration from refund status.
+
+## 13.7 Accepted Platform Limitation
+
+The PostGIS `public.spatial_ref_sys` RLS finding is an accepted platform-owned limitation documented in Phase 03.
+
+It does not authorize frontend changes.
+
+Never:
+- Weaken application RLS or grants to solve UI issues.
+- Expose PostGIS system tables through application screens.
+- Add broad client-side database access.
+- Modify PostGIS or its dependent objects as part of Phase 04.
+
+---
+
+# 14. LOCALIZATION AND CONTENT
+
+## 14.1 Language
+
+- Indonesian is the primary user-facing language.
+- English is the secondary supported language.
+- Externalize user-facing strings using the approved localization approach.
+- Do not hardcode user-facing text throughout widgets.
+
+## 14.2 Currency and Numbers
+
+Use Indonesian Rupiah conventions.
+
+Requirements:
+- Consistent IDR formatting.
+- Clear separation between item prices and additional charges.
+- Consistent thousands and decimal separators.
+- Readable quantity and stock values.
+- No fabricated discounts or savings.
+
+Use `intl` or the existing localization utility.
+
+## 14.3 Date and Time
+
+Use localized date and time formatting.
+
+Distinguish:
+- Order creation time.
+- Payment confirmation time.
+- Shipment update time.
+- Return/refund update time.
+- Review time.
+- Last data update time.
+
+Do not substitute one timestamp for another.
+
+## 14.4 Content Tone
+
+Use concise, helpful, and neutral wording.
+
+Avoid:
+- Misleading promotional claims.
+- Unclear technical jargon.
+- Excessive exclamation marks.
+- Ambiguous payment or transaction messages.
+
+Use consistent labels for important statuses and actions.
+
+---
+
+# 15. ACCESSIBILITY
+
+## 15.1 Target Standard
 
 Target WCAG 2.2 AA where applicable to Flutter and supported platforms.
 
-## 13.2 Contrast
+## 15.2 Contrast
 
 | Element | Minimum Contrast |
 |---|---:|
@@ -1338,42 +1288,32 @@ Target WCAG 2.2 AA where applicable to Flutter and supported platforms.
 | Large text | 3:1 |
 | Meaningful UI boundaries and graphical indicators | 3:1 where applicable |
 
-Known palette guidance:
-
-| Combination | Approximate Contrast |
-|---|---:|
-| White text on Primary Blue | 7.39:1 |
-| White text on Secondary Green | 5.58:1 |
-| Dark text on Accent Amber | 5.85:1 |
-| White text on Accent Amber | 2.45:1 |
+Use the contrast guidance in `UI_CONTEXT.md`.
 
 Do not use white text on Accent Amber for normal-sized text.
 
-## 13.3 Accessibility Requirements
+Recheck contrast when tokens, overlays, or gradients change.
+
+## 15.3 Requirements
 
 - Provide semantic labels for interactive elements.
 - Support screen readers.
-- Support text scaling.
+- Support system text scaling.
 - Avoid clipped content at larger text sizes.
 - Use adequate touch targets.
 - Provide visible focus states.
-- Do not communicate meaning through color alone.
 - Maintain logical focus order.
+- Do not communicate meaning through color alone.
+- Support keyboard navigation on web and desktop.
 - Respect reduced-motion preferences.
-- Ensure dialogs and bottom sheets are accessible.
-- Provide meaningful labels for product images when appropriate.
+- Make dialogs and bottom sheets accessible.
+- Provide meaningful labels for informative images.
 
-## 13.4 Touch and Keyboard
-
-Mobile controls must have comfortable touch targets.
-
-Web and desktop interfaces must support keyboard navigation and visible focus.
-
-Do not make important actions accessible only through hover.
+Do not claim WCAG compliance without actual verification.
 
 ---
 
-# 14. MOTION AND ANIMATION
+# 16. MOTION AND ANIMATION
 
 Animations should communicate interaction and state changes, not decorate every screen.
 
@@ -1387,10 +1327,9 @@ Recommended durations:
 | Highlight transition | 250–350 ms |
 
 Rules:
-
 - Prefer Flutter implicit animations when sufficient.
 - Use explicit animation controllers only when justified.
-- Avoid continuous decorative animation.
+- Avoid continuous decorative animations.
 - Avoid expensive animation rebuilds.
 - Maintain smooth performance on lower-end devices.
 - Respect reduced-motion preferences.
@@ -1398,310 +1337,136 @@ Rules:
 
 ---
 
-# 15. UI PERFORMANCE
+# 17. UI PERFORMANCE
 
-The UI must remain responsive on realistic mobile devices and network conditions.
+The UI must remain responsive on realistic devices and network conditions.
 
-Requirements:
-
-1. Use `const` constructors where appropriate.
-2. Use lazy builders for large lists and grids.
-3. Avoid unnecessary widget rebuilds.
-4. Keep expensive computations outside frequently rebuilt widgets.
-5. Cache images appropriately.
-6. Avoid unnecessarily large media downloads.
-7. Use pagination or incremental loading for large datasets.
-8. Prevent duplicate network requests.
-9. Avoid blocking the UI thread.
-10. Preserve stable placeholders during loading.
-11. Use Riverpod providers at appropriate scopes.
-12. Dispose controllers and resources correctly.
-13. Avoid unnecessary nested scrollables.
-14. Profile expensive screens before applying speculative optimizations.
+- Use `const` constructors where appropriate.
+- Use lazy builders for large lists and grids.
+- Avoid unnecessary widget rebuilds.
+- Keep expensive computations outside frequently rebuilt widgets.
+- Cache images appropriately.
+- Avoid unnecessarily large media downloads.
+- Use pagination or incremental loading for large datasets.
+- Prevent duplicate network requests and submissions.
+- Avoid blocking the UI thread.
+- Preserve stable placeholders during loading.
+- Dispose controllers and resources correctly.
+- Avoid unnecessary nested scrollables.
+- Profile expensive screens before speculative optimization.
 
 Do not introduce complex caching or state-management abstractions without a demonstrated need.
 
 ---
 
-# 16. UI AND BACKEND CONTRACT
+# 18. UI PLUGIN AND TOOL COLLABORATION
 
-## 16.1 Architecture Boundary
+Use the plugin inventory and availability documented in `AGENTS.md`.
 
-Presentation widgets must not directly access Supabase or Drift.
+Plugins support the workflow; they do not override approved specifications or the existing Flutter architecture.
 
-Use the established architecture:
+| Tool / Plugin | Responsibility |
+|---|---|
+| Mobbin | Research real marketplace UI and interaction patterns |
+| UI/UX Pro Max | Evaluate UX patterns, layout, typography, and accessibility |
+| Frontend Design | Improve visual hierarchy and frontend quality |
+| Impeccable | Review and refine visual consistency and usability |
+| Figma | Inspect approved design files, components, variables, and design context |
+| VLMKit | Assist supported screenshot-based visual inspection |
+| Dart and Flutter | Apply Flutter-specific implementation practices |
+| Playwright | Verify browser rendering, responsive behavior, and interactions |
+| Chrome DevTools | Inspect runtime layout, console errors, and performance |
+| Context7 | Verify current Flutter and package documentation |
 
-**Presentation → Application → Domain → Data**
+Rules:
+1. Verify a plugin, skill, MCP server, or command is available before relying on it.
+2. Do not invoke every plugin for every task.
+3. Use Mobbin as research, not as a replacement for Lokara's visual identity.
+4. Use UI/UX Pro Max and Frontend Design to improve the approved design, not redefine it.
+5. Use Impeccable for targeted critique, not uncontrolled redesign.
+6. Use Figma assets and components only when they match the approved design.
+7. Use VLMKit for supported visual inspection; visual analysis does not override specifications.
+8. Use Playwright and Chrome DevTools for browser verification.
+9. Do not let multiple plugins independently redefine the same palette, typography, or component system.
+10. Record material design decisions in the appropriate project documentation.
 
-Responsibilities:
+### Figma Skill Requirements
 
-- Presentation: widgets, screens, UI state, and user interaction.
-- Application: use cases and workflow orchestration.
-- Domain: business concepts and rules.
-- Data: repositories, remote/local data sources, and model mapping.
+Before using Figma MCP, follow the required skills:
 
-Riverpod should expose application state to the UI.
+- `figma-use` before every `use_figma` call.
+- `figma-generate-design` alongside `figma-use` for composed screens and visible design changes.
+- `figma-design-to-code` before `get_design_context` when implementing a Figma design in code.
+- `figma-generate-library` with `figma-use` for reusable design-system foundations and library components.
+- Load prototyping or motion skills only when the task requires them.
 
-GoRouter handles navigation.
+Inspect existing components, variables, styles, and assets before creating replacements.
 
-Repositories and services own data access.
-
-## 16.2 Backend Contract Coordination
-
-Every data-driven screen must know:
-
-- Required data.
-- Loading behavior.
-- Empty behavior.
-- Error behavior.
-- User action.
-- Expected mutation.
-- Authorization dependency.
-- Refresh or synchronization behavior.
-
-Coordinate these contracts with Phase 03.
-
-Do not duplicate database business rules in Flutter.
-
-## 16.3 Authoritative Status
-
-The UI must use the canonical states from Phase 02 and Phase 03.
-
-Examples of presentation requirements:
-
-- Order state must reflect the authoritative Order lifecycle.
-- Payment state must reflect verified backend results.
-- Fulfillment state must reflect Shipment or relevant fulfillment data.
-- Store verification state must reflect backend decisions.
-- Product availability must reflect validated inventory data.
-
-Never create a second state machine solely for presentation convenience.
-
-## 16.4 Optimistic UI
-
-Optimistic updates may be used only when the operation is safe and the UI can reconcile failure.
-
-Suitable examples may include:
-- Temporary button feedback.
-- Local selection state.
-- Non-authoritative preference changes.
-
-Use caution for:
-- Inventory.
-- Orders.
-- Payment.
-- Refunds.
-- Seller verification.
-- Administrative actions.
-
-For high-impact operations, wait for authoritative confirmation or clearly distinguish pending state from confirmed state.
-
-## 16.5 Error Mapping
-
-Convert technical failures into user-facing messages through a consistent error-mapping layer.
-
-Do not expose:
-- Database exception text.
-- Internal function names.
-- RLS policy details.
-- Access tokens.
-- Secret keys.
-- Raw stack traces.
-
-Provide a retry action only when retrying is safe.
+Do not modify shared Figma libraries or files without authorization.
 
 ---
 
-# 17. LOCALIZATION AND CONTENT
+# 19. IMPLEMENTATION WORKFLOW
 
-## 17.1 Language
+Before implementing a UI feature:
 
-Indonesian is the primary user-facing language.
-
-English is the secondary supported language.
-
-Externalize user-facing strings from the beginning using the project's approved localization approach.
-
-Do not hardcode user-facing text throughout widgets.
-
-## 17.2 Currency and Numbers
-
-Use Indonesian Rupiah conventions.
-
-Requirements:
-- Consistent currency formatting.
-- Clear separation between item prices and additional charges.
-- Consistent decimal and thousands separators.
-- No fabricated discounts or savings.
-- Readable quantity and stock values.
-
-Use `intl` or the established localization utility.
-
-## 17.3 Date and Time
-
-Use localized date and time formatting.
-
-Show timestamps in a way that users can understand.
-
-Distinguish:
-- Order creation time.
-- Payment confirmation time.
-- Shipment update time.
-- Review time.
-- Last data update time.
-
-Do not substitute one timestamp for another.
-
-## 17.4 Content Tone
-
-Use concise, helpful, and neutral language.
-
-Avoid:
-- Misleading promotional claims.
-- Unclear technical jargon.
-- Excessive exclamation marks.
-- Ambiguous transaction messages.
-
-Use consistent wording for important statuses and actions.
-
----
-
-# 18. TESTING AND UI VERIFICATION
-
-## 18.1 Widget Tests
-
-Test reusable components and important screen states.
-
-Minimum coverage should include:
-- Enabled and disabled controls.
-- Loading states.
-- Empty states.
-- Error states.
-- Success feedback.
-- Form validation.
-- Text overflow.
-- Accessibility semantics.
-- Navigation actions.
-
-## 18.2 Screen Tests
-
-Test the main screens for:
-
-- Correct content hierarchy.
-- Correct route behavior.
-- Correct role visibility.
-- Loading and error behavior.
-- Responsive layout.
-- Long product names.
-- Long store names.
-- Large prices.
-- Missing images.
-- Empty datasets.
-- Large text scaling.
-
-## 18.3 Integration Tests
-
-Verify important user journeys:
-
-### Buyer
-- Guest marketplace browsing.
-- Authentication.
-- Product discovery.
-- Product detail and variant selection.
-- Cart operations.
-- Checkout validation.
-- Payment handoff and return.
-- Order history and detail.
-- Eligible review flow.
-
-### Seller
-- Seller onboarding and access restrictions.
-- Mode switching.
-- Store management.
-- Product creation and editing.
-- Variant and inventory presentation.
-- Seller order management.
-- Fulfillment actions.
-
-### Admin
-- Authorized route access.
-- Moderation workflows.
-- Transaction monitoring.
-- Administrative action feedback.
-
-Use test data and the approved backend test environment.
-
-## 18.4 Responsive Verification
-
-At minimum, inspect:
-
-- 360 px.
-- 390 px.
-- 600 px.
-- 768 px.
-- 1024 px.
-- 1280 px or wider.
-
-Check:
-- Overflow.
-- Clipping.
-- Navigation adaptation.
-- Product grid behavior.
-- Form usability.
-- Dialog sizing.
-- Table usability.
-- Text scaling.
-
-## 18.5 Accessibility Verification
-
-Verify:
-- Contrast.
-- Screen-reader labels.
-- Focus order.
-- Keyboard navigation.
-- Touch targets.
-- Text scaling.
-- Reduced motion.
-- Semantic status indicators.
-
-Do not claim WCAG compliance solely because the palette has been checked.
-
----
-
-# 19. IMPLEMENTATION WORKFLOW FOR AI CODING AGENTS
-
-Before implementing a UI feature, follow this sequence.
-
-## Step 1 — Inspect
+## Step 1 — Read Context
 
 Read:
 - `PROJECT_GUIDANCE.md`.
 - `PROGRESS_TRACKER.md`.
+- `PROJECT_OVERVIEW.md`.
+- `ARCHITECTURE_CONTEXT.md`.
+- `CODE_STANDARDS.md`.
+- `AI_WORKFLOW_RULES.md`.
+- `AGENTS.md`.
+- `UI_CONTEXT.md`.
 - `01_FOUNDATION_REQUIREMENTS.md`.
 - `02_DOMAIN_DATA_MODEL.md`.
 - `03_DATABASE_BACKEND.md`.
 - This document.
-- Relevant feature and architecture context.
+- Relevant Phase 05 requirements when implementing an end-to-end feature.
 
-Inspect the existing Flutter implementation before modifying files.
+Do not assume old progress notes are current. Check the latest verified status.
 
-## Step 2 — Trace Requirements
+## Step 2 — Inspect Existing Implementation
+
+Inspect:
+- Existing routes and navigation.
+- Theme and design tokens.
+- Shared widgets.
+- Feature screens.
+- Riverpod providers.
+- Application use cases.
+- Repository interfaces and implementations.
+- DTOs and domain models.
+- Existing tests.
+
+Reuse existing implementation where appropriate.
+
+Do not restructure unrelated code.
+
+## Step 3 — Trace the Requirement
 
 Identify:
-- Relevant requirement IDs.
+- Requirement ID.
 - User role and capability.
 - User journey.
 - Domain entities.
-- Lifecycle states.
-- Backend contracts.
-- Navigation dependencies.
+- Canonical lifecycle states.
+- Backend contract.
+- Required data.
+- User actions.
+- Authorization dependency.
+- Navigation destinations.
+- Offline behavior.
 - Responsive requirements.
 
-Do not create a screen merely because a competitor application contains one.
+Do not create a screen merely because a competitor has one.
 
-## Step 3 — Define the Screen Contract
+## Step 4 — Define the Screen Contract
 
-For each screen, record:
+For each screen, document:
 
 - Purpose.
 - Entry point.
@@ -1712,98 +1477,208 @@ For each screen, record:
 - Empty state.
 - Error state.
 - Success state.
-- Offline behavior.
+- Offline and stale-data behavior.
 - Authorization dependency.
 - Responsive behavior.
 
-## Step 4 — Reuse the Design System
+## Step 5 — Reuse the Design System
 
 Use existing:
-- Theme.
-- Color tokens.
-- Typography.
-- Spacing.
-- Components.
+- Theme and tokens.
+- Typography and spacing.
+- Shared components.
 - Navigation patterns.
-- State presentation.
+- UI state components.
+- Localization utilities.
 
 Do not introduce local styling that conflicts with Harbor Estuary.
 
-## Step 5 — Implement by Vertical Slice
+## Step 6 — Implement a Vertical Slice
 
-Implement a complete user-visible workflow in a controlled scope:
+Implement a controlled user-visible workflow:
 
 1. Screen and route.
 2. UI state.
 3. Application interaction.
-4. Repository contract.
+4. Repository integration.
 5. Loading and failure handling.
-6. Responsive layout.
-7. Tests.
+6. Responsive behavior.
+7. Accessibility.
+8. Relevant tests.
 
-Use mocks only when the real Phase 03 contract is not ready. Mark mock data clearly and keep it replaceable.
+Use mocks only for isolated development when required. Clearly identify mock data and keep it replaceable.
 
-## Step 6 — Validate
+## Step 7 — Verify
 
 Run relevant:
-- `dart analyze`.
+- `dart format .`
+- `dart analyze`
+- `flutter test`
 - Widget tests.
-- Unit tests.
 - Integration tests where available.
-- Responsive checks.
-- Accessibility checks.
+- Browser verification for Flutter Web.
+- Responsive and accessibility checks.
 
 Do not claim a test passed unless it was actually executed.
 
-## Step 7 — Review and Document
+## Step 8 — Review and Document
 
 Check:
-- Requirement compatibility.
-- Domain compatibility.
-- Backend contract compatibility.
+- Phase 01 requirement compatibility.
+- Phase 02 domain compatibility.
+- Phase 03 backend contract compatibility.
 - Design consistency.
-- Security and authorization assumptions.
+- Authorization assumptions.
 - Responsive behavior.
 - Accessibility.
 - Performance.
 
-Update the relevant progress documentation with actual changes and verification evidence.
+Update `PROGRESS_TRACKER.md` with actual changes, test results, evidence, and remaining blockers.
+
+Do not change Phase 01–03 documents to make a UI implementation appear compliant.
 
 ---
 
-# 20. UI QUALITY ACCEPTANCE CHECKLIST
+# 20. TESTING AND UI VERIFICATION
 
-A UI task is complete only when the relevant criteria pass.
+## 20.1 Widget Tests
+
+Test shared components and important states:
+
+- Enabled and disabled controls.
+- Loading states.
+- Empty states.
+- Error states.
+- Success feedback.
+- Form validation.
+- Text overflow.
+- Accessibility semantics.
+- Navigation actions.
+
+## 20.2 Screen Tests
+
+Verify:
+- Correct content hierarchy.
+- Correct route behavior.
+- Correct capability visibility.
+- Loading and error behavior.
+- Responsive layout.
+- Long Product and Store names.
+- Large prices and quantities.
+- Missing images.
+- Empty datasets.
+- Large text scaling.
+- Pending versus confirmed transaction states.
+
+## 20.3 Buyer Journey
+
+Verify:
+- Guest marketplace browsing.
+- Authentication.
+- Product discovery.
+- Product detail and variant selection.
+- Cart operations.
+- Checkout validation.
+- Payment handoff and return.
+- Authoritative payment refresh.
+- Order history and detail.
+- Eligible cancellation.
+- Return/refund presentation.
+- Eligible review flow.
+
+## 20.4 Seller Journey
+
+Verify:
+- Seller onboarding and access restrictions.
+- Buyer/Seller mode switching.
+- Store management.
+- Product creation and editing.
+- Image upload and failure recovery.
+- Variant and inventory presentation.
+- Seller order management.
+- Fulfillment actions.
+- Manual tracking presentation.
+
+## 20.5 Admin Journey
+
+Verify:
+- Authorized route access.
+- Moderation workflows.
+- Transaction monitoring.
+- Administrative action feedback.
+- Unauthorized access denial.
+
+## 20.6 Responsive Verification
+
+At minimum inspect:
+- 360 px.
+- 390 px.
+- 600 px.
+- 768 px.
+- 1024 px.
+- 1280 px or wider.
+
+Check:
+- Overflow and clipping.
+- Navigation adaptation.
+- Product grid behavior.
+- Form usability.
+- Dialog sizing.
+- Table usability.
+- Text scaling.
+- Keyboard and focus behavior.
+
+## 20.7 Backend Integration Verification
+
+UI tests do not replace backend security or transaction tests.
+
+Phase 03 has deployed critical and major remediation, including payment amount validation, atomic inventory processing, payment idempotency, webhook event handling, refund consistency, and application function security.
+
+The Phase 03 acceptance suite passed 24/24. However:
+
+- Full Midtrans Sandbox settlement E2E remains dependent on authorized test fixtures.
+- Do not claim full payment E2E verification from widget tests or gateway redirects.
+- PostGIS `spatial_ref_sys` remains a documented platform-owned limitation.
+- Do not weaken RLS or grants to make a UI query work.
+
+Use the latest `PROJECT_GUIDANCE.md`, `PROGRESS_TRACKER.md`, and Phase 03 evidence for the actual verification status.
+
+---
+
+# 21. UI QUALITY ACCEPTANCE
+
+A UI task is complete only when its relevant criteria pass.
 
 ## Visual System
-- [ ] Uses Harbor Estuary.
-- [ ] Uses the official Light Theme.
-- [ ] Uses centralized design tokens.
-- [ ] Maintains consistent typography and spacing.
-- [ ] Uses consistent icons and component styles.
+- [ ] Uses Harbor Estuary and the official Light Theme.
+- [ ] Preserves official palette and semantic tokens.
+- [ ] Uses centralized typography, spacing, radius, and component styles.
+- [ ] Maintains visual consistency across roles.
 
 ## Navigation and Interaction
-- [ ] Correct role-specific navigation.
-- [ ] Correct route guards and destination behavior.
-- [ ] Buyer/Seller mode switching behaves correctly.
+- [ ] Uses approved role-specific navigation.
+- [ ] Uses GoRouter consistently.
+- [ ] Enforces correct authentication and capability navigation.
+- [ ] Buyer/Seller mode switching preserves the session.
 - [ ] Actions provide appropriate feedback.
 - [ ] Destructive actions are handled safely.
 
 ## Data and State
-- [ ] Uses the approved domain vocabulary.
-- [ ] Uses the Phase 03 backend contract.
+- [ ] Uses approved Phase 02 domain vocabulary.
+- [ ] Uses deployed Phase 03 backend contracts.
 - [ ] Does not fabricate dynamic data.
 - [ ] Handles loading, empty, error, and success states.
 - [ ] Distinguishes pending and confirmed operations.
-- [ ] Handles offline and synchronization states where applicable.
+- [ ] Handles offline and stale data correctly.
+- [ ] Does not claim unverified payment or refund success.
 
 ## Responsive Design
 - [ ] Works on compact mobile.
-- [ ] Works on standard mobile.
-- [ ] Works on tablet.
-- [ ] Works on desktop/web where supported.
+- [ ] Works on medium layouts.
+- [ ] Works on expanded layouts.
 - [ ] No unintended overflow or clipping.
-- [ ] Navigation adapts appropriately.
+- [ ] Navigation and grids adapt appropriately.
+- [ ] Web and desktop support keyboard interaction.
 
 ## Accessibility
 - [ ] Sufficient contrast.
@@ -1816,55 +1691,48 @@ A UI task is complete only when the relevant criteria pass.
 
 ## Engineering Quality
 - [ ] Reuses components appropriately.
-- [ ] Avoids unnecessary dependencies.
-- [ ] Avoids direct database access from widgets.
+- [ ] Preserves the approved architecture.
+- [ ] No direct Supabase/Drift access from widgets.
 - [ ] Uses Riverpod and GoRouter consistently.
 - [ ] Avoids unnecessary rebuilds and large media downloads.
-- [ ] Relevant tests have been executed.
+- [ ] Relevant tests were actually executed.
 - [ ] Progress and verification evidence are recorded.
 
 ---
 
-# 21. CHANGE MANAGEMENT
+# 22. CHANGE MANAGEMENT
 
-Changes to this design system must be controlled.
+Changes to this specification must be controlled.
 
-Before changing:
-- Official colors.
-- Typography.
+For changes to:
 - Navigation hierarchy.
-- Role-specific access presentation.
-- Responsive breakpoints.
+- Screen responsibilities.
 - Shared component behavior.
+- Responsive breakpoints.
 - Accessibility requirements.
+- Visual identity.
+- Role-specific presentation.
+- Transaction interaction flows.
 
 The agent must:
 
-1. Identify the reason for the change.
-2. Check affected approved requirements.
-3. Check domain and backend dependencies.
-4. Identify affected screens and roles.
-5. Evaluate accessibility and responsive impact.
-6. Update this specification when the change is a system-level decision.
-7. Update affected implementation and tests.
-8. Record the change and its verification.
+1. Identify the reason and affected requirements.
+2. Check Phase 01–03 dependencies.
+3. Identify affected screens and roles.
+4. Evaluate responsive and accessibility impact.
+5. Obtain approval for changes to established product decisions.
+6. Update this specification when a system-level decision changes.
+7. Update implementation and relevant tests.
+8. Record evidence in `PROGRESS_TRACKER.md`.
 
-Do not silently introduce new features or alter approved business behavior through UI changes.
+Do not silently add product features, alter business behavior, or modify backend contracts through UI changes.
 
 ---
 
-# 22. FINAL DESIGN PRINCIPLES
+# 23. FINAL DESIGN PRINCIPLE
 
-Lokara must deliver a marketplace experience that is:
+Lokara must deliver a clear, consistent, responsive, accessible, and trustworthy marketplace experience.
 
-- Clear rather than visually crowded.
-- Consistent rather than independently styled screen by screen.
-- Responsive rather than fixed to one device size.
-- Accessible rather than dependent on color or small text.
-- Reliable rather than optimistic about unconfirmed operations.
-- Modular rather than tightly coupled to presentation widgets.
-- Locally relevant without compromising the approved product scope.
+All Guest, Buyer, Seller, and Admin screens share the Harbor Estuary identity while adapting navigation, information density, and interaction patterns to their tasks.
 
-The Harbor Estuary design system is shared across Buyer, Seller, and Admin experiences. Each role may use different navigation, information density, and interaction patterns, but all must preserve the same visual identity and engineering standards.
-
-**Core Principle:** Every UI decision must improve usability, clarity, accessibility, and trust while remaining consistent with the approved Phase 01 requirements, Phase 02 domain model, and Phase 03 backend contracts.
+**Every UI decision must improve usability and clarity while remaining fully compatible with the approved Phase 01 requirements, Phase 02 domain model, and deployed Phase 03 backend contracts.**

@@ -2,1907 +2,456 @@
 
 **Project:** Lokara — Local Marketplace Application  
 **Phase:** 03 — Database and Backend  
-**Status:** Implementation Specification  
-**Upstream Specifications:**
-- `01_FOUNDATION_REQUIREMENTS.md`
-- `02_DOMAIN_DATA_MODEL.md`
-
-**Primary Stack:** Supabase, PostgreSQL, Supabase Auth, Row Level Security, Supabase Storage, Supabase Edge Functions, and Flutter.
+**Status:** Implemented Baseline — Final Verification Pending  
+**Upstream Dependencies:** `01_FOUNDATION_REQUIREMENTS.md`, `02_DOMAIN_DATA_MODEL.md`  
+**Primary Stack:** Supabase, PostgreSQL, Supabase Auth, RLS, Storage, Edge Functions, Flutter  
+**Region:** `ap-southeast-1`  
+**Project Ref:** `xjdninjkieutaqjswfdw`  
+**Last Live Review:** 2026-12-23
 
 ---
 
-# 1. PURPOSE AND AUTHORITY
+# 1. PURPOSE, AUTHORITY, AND SCOPE
 
 ## 1.1 Objective
 
-This specification translates the approved Foundation Requirements and Domain Data Model into an implementable database and backend architecture.
+This specification defines Lokara's authoritative database and backend contracts.
 
-It defines:
+It covers:
 
-- PostgreSQL schema and physical data model.
-- Entity-to-table mapping.
-- Column types, keys, constraints, and indexes.
-- Supabase Auth integration.
-- Role and resource authorization.
-- Row Level Security (RLS).
+- Supabase and PostgreSQL architecture.
+- Database schema, relationships, constraints, and indexes.
+- Authentication, authorization, RLS, and grants.
 - Database functions, triggers, and transactions.
-- Supabase Storage and access policies.
-- Edge Functions and external provider integrations.
-- Data consistency, idempotency, and concurrency handling.
-- Migration, testing, deployment, and operational procedures.
+- Catalog, inventory, cart, checkout, and orders.
+- Payment, Midtrans Sandbox, and webhook processing.
+- Shipping, fulfillment, returns, and simulated refunds.
+- Storage ownership and access policies.
+- Edge Functions and external integrations.
+- Flutter Data API, RPC, repositories, and offline synchronization.
+- Migrations, testing, security, and operational verification.
 
-The objective is to establish a secure and maintainable backend that supports Lokara's Buyer, Seller, and Admin workflows without introducing unnecessary complexity.
+This document must describe both the intended backend contract and the actual live implementation. Clearly distinguish implemented functionality from pending verification.
 
 ## 1.2 Specification Authority
 
 Follow this hierarchy:
 
-1. Approved Product Owner decisions.
+1. Explicit Product Owner decisions.
 2. `01_FOUNDATION_REQUIREMENTS.md`.
 3. `02_DOMAIN_DATA_MODEL.md`.
-4. This Phase 03 specification.
-5. REA research and technical references.
-6. Implementation assumptions explicitly documented and approved.
+4. This specification.
+5. `PROJECT_GUIDANCE.md`.
+6. `PROGRESS_TRACKER.md`.
+7. `AGENTS.md`.
+8. Verified implementation and official technical documentation.
 
-Phase 03 must not silently redefine Phase 01 or Phase 02.
+Live implementation evidence must be used to update technical status, not to silently redefine product or domain decisions.
 
-If an implementation conflict is discovered:
+When a conflict exists, identify its source, impact, and required correction. Do not change approved product/domain decisions without authorization.
 
-1. Identify the conflicting requirement or domain decision.
-2. Record its source and technical impact.
-3. Propose a correction.
-4. Obtain approval when a product or domain decision must change.
-5. Update the affected upstream specification before changing the backend design.
+## 1.3 Approved Product and Domain Decisions
 
-## 1.3 Research Usage and Evidence Discipline
-
-Shopee Buyer, Shopee Seller Center, Tokopedia Buyer, and Tokopedia Seller research provides supporting evidence for:
-
-- Product and variant management.
-- Cart and checkout validation.
-- Order and payment separation.
-- Inventory management.
-- Shipping and fulfillment.
-- Return and refund workflows.
-- Seller onboarding and verification.
-- Notifications and administrative operations.
-
-The REA archive contains static application analysis, DEX/class inventories, structural API findings, and limited runtime observations.
-
-Important limitations:
-
-- A class name does not prove that a workflow works exactly as inferred.
-- An endpoint string does not establish a complete API contract.
-- Static analysis does not establish actual database schemas.
-- Competitor request payloads and private endpoints must not be copied.
-- Runtime behavior that was not tested must not be described as verified.
-
-Use the research to validate domain requirements, not to reproduce competitor internals.
-
-## 1.4 Implementation Boundaries
-
-Phase 03 defines backend contracts and implementation methods.
-
-It does not authorize an AI coding agent to:
-
-- Reset the production database.
-- Delete existing Supabase data.
-- Apply unreviewed migrations remotely.
-- Expose secret keys to Flutter.
-- Bypass RLS for convenience.
-- Implement deferred features without approval.
-- Perform real financial refunds through the simulation-only MVP workflow.
-
----
-
-# 2. APPROVED BACKEND ARCHITECTURE
-
-## 2.1 Technology Responsibilities
-
-| Component | Technology | Responsibility |
-|---|---|---|
-| Mobile application | Flutter / Dart | User interface and application workflows |
-| Authentication | Supabase Auth | Account identity and authentication |
-| Database | PostgreSQL | Authoritative business data |
-| Authorization | PostgreSQL RLS | Resource and row access control |
-| Database logic | PostgreSQL functions | Atomic and data-intensive operations |
-| Backend orchestration | Supabase Edge Functions | Trusted workflows and external integrations |
-| File storage | Supabase Storage | Product media and private documents |
-| Push notifications | Firebase Cloud Messaging | Push delivery |
-| Payment | Midtrans Snap Sandbox | Payment testing and integration |
-| Development fallback | MockPaymentProvider | Deterministic payment testing |
-| Local persistence | Drift / SQLite | Cache and pending operations |
-| State management | Riverpod | Flutter state and dependency management |
-
-PostgreSQL is the authoritative source of truth for remote business records.
-
-Drift/SQLite is a local persistence layer. It must never be treated as proof that a remote transaction has succeeded.
-
-## 2.2 Architectural Boundaries
-
-Use the following logical architecture:
-
-```text
-Flutter Application
-       |
-       v
-Riverpod / Application Layer
-       |
-       v
-Feature Repository
-       |
-       +---------------------------+
-       |                           |
-       v                           v
-Supabase Client               Local Drift
-       |                           |
-       v                           v
-PostgREST / Storage           Cache / Pending Ops
-       |
-       +---------------------------+
-       |                           |
-       v                           v
-PostgreSQL                  Edge Functions
-       |                           |
-       v                           v
-RLS / RPC / Triggers       External Providers
-                                   |
-                     +-------------+-------------+
-                     |             |             |
-                     v             v             v
-                  Midtrans        FCM        Other Future
-                   Sandbox                    Adapters
-```
-
-### Responsibilities
-
-**Flutter:**
-- Collect user input.
-- Display authorized data.
-- Perform client-side validation for usability.
-- Submit requests through repositories.
-- Display server-confirmed results.
-- Maintain local cache and pending-operation metadata.
-
-**PostgreSQL:**
-- Enforce relational integrity.
-- Enforce database constraints.
-- Protect records using RLS.
-- Execute atomic database operations.
-- Maintain authoritative business state.
-- Record transaction and audit history.
-
-**Edge Functions:**
-- Authenticate and validate incoming requests.
-- Coordinate trusted workflows.
-- Communicate with external providers.
-- Verify external webhook authenticity.
-- Protect provider credentials.
-- Return safe results to Flutter.
-
-Do not move every business operation into an Edge Function. Use PostgreSQL for operations that require strong transactional consistency.
-
-## 2.3 Backend Design Principles
-
-1. Database constraints must protect critical data integrity.
-2. RLS must protect every exposed business table.
-3. Financial and inventory operations must execute through trusted operations.
-4. Related state changes must be atomic.
-5. External network requests must not run while database transactions hold locks.
-6. Every important transaction must support idempotent retries.
-7. Historical transaction snapshots must remain immutable.
-8. Provider-specific payloads must remain outside the core domain model.
-9. Authorization must use trusted backend data.
-10. Database migrations must be version-controlled.
-
----
-
-# 3. SUPABASE PROJECT AND ENVIRONMENT STRATEGY
-
-## 3.1 Existing Project
-
-Lokara already has a Supabase project.
-
-| Configuration | Value |
+| Area | Decision |
 |---|---|
+| Roles | Buyer, Seller, Admin |
+| Buyer/Seller | Both capabilities may coexist in one account |
+| Admin | Platform-level privilege; never self-assigned |
+| Store | One primary active Store per Seller in MVP |
+| Catalog | Product and ProductVariant are separate |
+| Inventory | InventoryBalance, InventoryReservation, StockMovement |
+| Cart | One Store per Cart in MVP |
+| Order | One Buyer and one Store per Order |
+| Checkout | Trusted backend transaction |
+| Order snapshots | Preserve historical item, price, address, shipping, and discount values |
+| Payment | Provider-neutral Payment domain |
+| Initial provider | Midtrans Snap Sandbox only |
+| Test fallback | MockPaymentProvider |
+| Shipping | Seller-defined flat-rate options |
+| Fulfillment | Manual tracking and local pickup |
+| Shipment | One Shipment per Order in MVP |
+| Returns | Request within three calendar days after delivery |
+| Refunds | Simulated/manual workflow; no real financial refund |
+| Reviews | Verified purchase; one review per Buyer/Product in MVP |
+| Discounts | Simple Store-level discount |
+| Language | Indonesian primary, English secondary |
+| Currency | IDR |
+| Persistence | Supabase source of truth; Drift/SQLite local cache |
+
+## 1.4 Scope
+
+Phase 03 covers backend foundations for identity, Store onboarding, catalog, moderation, inventory, checkout, orders, payments, fulfillment, returns, refunds, reviews, notifications, administration, and integrations.
+
+Do not introduce real payment settlement, real provider refunds, courier aggregator integration, or unrelated infrastructure.
+
+Phase 04–06 remain separate phases. This document defines their backend dependencies but does not authorize their implementation.
+
+---
+
+# 2. RESEARCH AND EVIDENCE RULES
+
+Competitor research is supporting evidence, not an implementation authority.
+
+Use it to validate marketplace workflows and domain boundaries. Do not copy private APIs, proprietary code, internal schemas, undocumented behavior, or competitor-specific architecture.
+
+Use these evidence labels:
+
+- `VERIFIED`: Directly supported by inspection or successful testing.
+- `IMPLEMENTED`: Code or migration exists.
+- `DEPLOYED`: Change exists in the remote project.
+- `OBSERVED`: Behavior or configuration was directly observed.
+- `INFERRED`: Reasonable interpretation, not directly verified.
+- `UNKNOWN`: Insufficient evidence.
+- `NOT_TESTED`: Required behavioral test has not been performed.
+- `PENDING`: Work remains.
+- `BLOCKED`: An external or technical dependency prevents completion.
+
+Never describe an inferred or untested behavior as verified.
+
+---
+
+# 3. APPROVED BACKEND ARCHITECTURE
+
+## 3.1 Technology Responsibilities
+
+| Component | Responsibility |
+|---|---|
+| Flutter/Dart | UI and client workflows |
+| Riverpod | State management and dependency injection |
+| GoRouter | Navigation and route guards |
+| Supabase Auth | Authentication |
+| PostgreSQL | Authoritative business data |
+| RLS and grants | Database authorization |
+| Database functions | Atomic domain operations |
+| Triggers | Database-enforced derived operations |
+| Edge Functions | Trusted orchestration and external integrations |
+| Supabase Storage | Product media and private evidence |
+| Drift/SQLite | Local cache and permitted pending operations |
+| FCM | Push notification delivery |
+| Midtrans Snap Sandbox | Initial payment adapter |
+| MockPaymentProvider | Deterministic payment tests |
+
+PostgreSQL is the remote source of truth. Drift must never be treated as proof that a remote transaction succeeded.
+
+Checkout, payment, inventory reservation, and other stock-sensitive operations require a successful backend connection.
+
+## 3.2 Architecture Rules
+
+- Flutter must not be authoritative for prices, stock, payment status, or privileged roles.
+- PostgreSQL must enforce integrity and transactional invariants.
+- RLS and database grants must enforce access restrictions.
+- Database functions must own operations requiring atomic multi-table changes.
+- Edge Functions must handle trusted orchestration, provider communication, secrets, and webhook verification.
+- Do not duplicate transactional database logic in Edge Functions.
+- Never expose privileged credentials to Flutter.
+
+---
+
+# 4. SUPABASE PROJECT AND LIVE ENVIRONMENT
+
+## 4.1 Existing Live Project
+
+The following values are the current known project baseline:
+
+| Configuration | Live Value |
+|---|---|
+| Project | Lokara |
 | Project Ref | `xjdninjkieutaqjswfdw` |
 | Region | `ap-southeast-1` |
-| Database | PostgreSQL |
+| Project Status | `ACTIVE_HEALTHY` |
+| PostgreSQL | `17.12.0.009` |
+| PostGIS | `3.3.7` |
 | Authentication | Supabase Auth |
-| API | Supabase Data API |
-| Backend | Supabase Edge Functions |
+| Backend | Supabase Data API and Edge Functions |
 
-Do not create a replacement project or assume that the existing remote database is empty.
+The project already contains application data, database objects, migrations, Storage configuration, and deployed Edge Functions.
 
-Before authoring implementation migrations, inspect the actual remote schema, migration history, enabled extensions, Data API configuration, Storage buckets, and existing policies.
+**Never treat the remote project as an empty database. Never create a replacement project to bypass an existing issue.**
 
-The initial specification work is not permission to mutate the remote project.
+Before any remote operation, inspect the actual state and dependencies.
 
-## 3.2 Environment Separation
-
-Use three logical environments:
+## 4.2 Environment Strategy
 
 | Environment | Purpose |
 |---|---|
-| Local | Development, migration testing, and automated tests |
-| Development | Integration testing with Supabase services |
-| Production | Approved application deployment |
+| Local | Migration development and automated tests |
+| Development/Test | Integration and behavioral testing |
+| Hosted project | Existing Lokara backend |
 
-A separate hosted staging project may be introduced when operationally necessary and approved.
+Do not assume that a separate staging project exists.
 
-Do not assume that the current project has a separate staging environment.
+Never run destructive tests against live application data.
 
-## 3.3 Flutter Environment Variables
+## 4.3 Client Configuration
 
-Flutter may use:
+Flutter may contain only the Supabase URL and publishable key.
 
-```env
-SUPABASE_URL=https://xjdninjkieutaqjswfdw.supabase.co
-SUPABASE_PUBLISHABLE_KEY=sb_publishable_xxxxx
-```
+Never place the following in Flutter:
 
-The publishable key is intended for client applications. It is not a replacement for RLS.
-
-Never place these credentials in Flutter:
-
-- Supabase Secret Key.
-- Legacy `service_role` key.
+- Supabase service-role or secret key.
 - Database password.
-- Midtrans server key.
+- Midtrans Server Key.
+- Webhook signature secret.
 - FCM service-account private key.
+- Other privileged credentials.
 
-Trusted credentials must be stored in the appropriate backend secret environment.
+A publishable key does not replace RLS or database privileges.
 
-## 3.4 Secret Management
+## 4.4 Secret Management
 
-Use Supabase Edge Function secrets for external service credentials.
+Use Supabase Edge Function secrets for provider credentials.
 
-Recommended secret names:
+Never print, commit, expose, or return secret values.
 
-```text
-MIDTRANS_SERVER_KEY
-MIDTRANS_CLIENT_KEY
-MIDTRANS_IS_PRODUCTION
-FCM_PROJECT_ID
-FCM_SERVICE_ACCOUNT
-```
+Use Sandbox credentials only. Do not silently switch between Sandbox and Production.
 
-Only configure secrets required by an implemented integration.
-
-Rules:
-
-- Never print secrets in logs.
-- Never include secrets in API responses.
-- Never commit `.env` files containing actual credentials.
-- Never expose server keys through Flutter configuration.
-- Rotate compromised credentials immediately.
-- Use separate Sandbox and Production credentials.
+Production payment mode is outside this project's scope.
 
 ---
 
-# 4. POSTGRESQL SCHEMA ORGANIZATION
+# 5. POSTGRESQL SCHEMA AND PHYSICAL DATA MODEL
 
-## 4.1 Schema Strategy
+## 5.1 Schema Rules
 
-Use `public` for application tables that must be accessible through the Supabase Data API.
+Use `public` for application tables unless a documented architectural reason requires another schema.
 
-Use a non-exposed schema such as `private` for internal database helpers and implementation details.
+Use the existing `extensions` schema for extensions already installed there. Do not move or recreate an extension without verifying ownership and dependencies.
 
-Recommended structure:
+The live project contains application tables, PostGIS objects, functions, triggers, indexes, and policies. The actual remote catalog is authoritative for deployment status.
 
-```text
-PostgreSQL
-│
-├── auth
-│   └── users
-│
-├── public
-│   ├── user_profiles
-│   ├── user_roles
-│   ├── stores
-│   ├── store_members
-│   ├── store_verifications
-│   ├── store_operating_hours
-│   ├── categories
-│   ├── products
-│   ├── product_variants
-│   ├── inventory_balances
-│   ├── carts
-│   ├── orders
-│   ├── payments
-│   ├── shipments
-│   └── other application tables
-│
-└── private
-    ├── authorization_helpers
-    ├── internal_validation
-    └── trusted_database_helpers
-```
+Do not assume that a conceptual table in this specification exists remotely. Verify it against the live schema and migration history.
 
-Do not create unnecessary schemas for every feature.
+## 5.2 Common Column Conventions
 
-A feature-first Flutter architecture does not require one PostgreSQL schema per feature.
+Use consistent conventions for:
 
-## 4.2 Auth User Mapping
+- UUID primary keys where appropriate.
+- `created_at` and `updated_at`.
+- Explicit ownership references.
+- Foreign keys and deletion behavior.
+- Status fields with controlled allowed values.
+- Monetary values using appropriate exact numeric types.
+- Explicit currency values.
+- Historical snapshots for transaction records.
 
-Supabase Auth owns authentication identity.
+Do not add redundant fields merely to simplify one UI screen.
 
-Use:
+## 5.3 Domain Table Inventory
 
-```text
-auth.users.id
-      |
-      +---- public.user_profiles.user_id
-      |
-      +---- public.user_roles.user_id
-      |
-      +---- public.stores.owner_id
-```
+Maintain the approved domain model and verify its physical implementation against the live database.
 
-Do not duplicate passwords, authentication tokens, or credential records in public application tables.
+Required domain areas include:
 
-`user_profiles` represents user-facing profile data, not a second authentication system.
+**Identity and authorization**
+- `user_profiles`
+- `user_roles`
 
-## 4.3 Common Column Conventions
+**Store management**
+- `stores`
+- `store_members`
+- `store_verifications`
+- `store_operating_hours`
+- `store_closures`
 
-Use consistent naming across tables.
+**Catalog**
+- `categories`
+- `products`
+- `product_variants`
+- `product_options`
+- `product_option_values`
+- `product_images`
+- `product_moderation_records`
 
-| Concept | PostgreSQL Type | Convention |
-|---|---|---|
-| Primary identifier | UUID | `id` |
-| Foreign identifier | UUID | `<entity>_id` |
-| Timestamp | TIMESTAMPTZ | UTC |
-| Money | BIGINT | Integer amount |
-| Currency | TEXT / CHAR(3) | ISO currency code |
-| Quantity | INTEGER | Positive integer |
-| Status | TEXT + CHECK | Canonical domain state |
-| Optional metadata | JSONB | Non-core flexible data |
-| Boolean | BOOLEAN | Explicit default |
-| Coordinates | Geography / numeric | Location-specific |
+**Inventory**
+- `inventory_balances`
+- `inventory_reservations`
+- `stock_movements`
 
-Recommended common fields:
+**Location and address**
+- `addresses`
+- Address snapshots
+- `service_areas`
 
-```sql
-id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
-updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
-```
+**Wishlist and cart**
+- `wishlists`
+- `wishlist_items`
+- `carts`
+- `cart_items`
 
-Only add `updated_at` to records that can legitimately change.
+**Orders and payments**
+- `orders`
+- `order_items`
+- `order_status_events`
+- `payments`
+- `payment_attempts`
+- `payment_events`
 
-Append-only records must not receive ordinary update behavior.
+**Fulfillment and financial adjustments**
+- `shipping_options`
+- `shipments`
+- `shipment_events`
+- `return_requests`
+- `return_items`
+- `refunds`
 
-## 4.4 UUID Strategy
+**Other application features**
+- `reviews`
+- `discounts`
+- `notifications`
+- `device_registrations`
+- `moderation_cases`
+- `admin_audit_logs`
 
-Use PostgreSQL-generated UUIDs as the default for persistent server records.
+This is the domain inventory, not a claim that every listed object has been verified in the current remote schema. Record missing, renamed, merged, or intentionally deferred objects explicitly.
 
-Use UUID values generated by Flutter only when an offline-first workflow explicitly requires a client-generated identifier.
+## 5.4 Existing Location and PostGIS Dependency
 
-Do not generate multiple unrelated identifiers for the same business entity.
+The live application uses PostGIS.
 
-Foreign keys must reference stable UUID identifiers.
+The known application dependency is:
 
-## 4.5 Timestamp Strategy
+- `public.stores.location` uses the `geography` type.
+- PostGIS is installed in the `public` schema.
+- The extension is owned by `supabase_admin`.
+- The live `public.spatial_ref_sys` object is extension-owned and currently reports RLS disabled.
 
-Use `TIMESTAMPTZ` for all real-world timestamps.
+This is an accepted platform limitation for the current project.
 
-Rules:
+**Mandatory restrictions:**
 
-- Store timestamps in UTC.
-- Convert to the user's or Store's timezone in the application.
-- Use the Store timezone for operating schedules.
-- Never store local timestamps without timezone context.
-- Use `DATE` for calendar dates when time-of-day is irrelevant.
-- Use `TIME` for recurring opening and closing times.
+- Do not drop or recreate PostGIS.
+- Do not use `DROP EXTENSION ... CASCADE`.
+- Do not remove or recreate `stores.location`.
+- Do not remove dependent indexes or functions.
+- Do not attempt ownership escalation using `SET ROLE supabase_admin`.
+- Do not use triggers or application workarounds to bypass extension ownership.
+- Do not repeatedly retry owner-only RLS or REVOKE operations on extension-owned objects.
+- Do not request a provider Support migration as a prerequisite for continuing the project.
 
-## 4.6 Money Strategy
-
-Never use `FLOAT` or `DOUBLE PRECISION` for money.
-
-Use:
-
-```sql
-amount BIGINT NOT NULL,
-currency TEXT NOT NULL DEFAULT 'IDR'
-```
-
-The integer represents the smallest supported currency unit. For the initial IDR-only market, one unit represents one Rupiah.
-
-All totals must be calculated by trusted backend logic.
-
-Use separate fields for:
-
-- Subtotal.
-- Shipping fee.
-- Discount.
-- Final total.
-- Refund amount.
-
-Do not combine unrelated financial amounts into one ambiguous column.
-
-## 4.7 Status and Enum Strategy
-
-Use canonical internal state names from Phase 02.
-
-Prefer `TEXT` with named `CHECK` constraints for lifecycle states that may evolve.
-
-Example:
-
-```sql
-order_status TEXT NOT NULL
-CHECK (
-  order_status IN (
-    'pending_payment',
-    'processing',
-    'ready_to_ship',
-    'shipped',
-    'delivered',
-    'cancelled'
-  )
-)
-```
-
-Advantages:
-
-- Easier controlled evolution.
-- Clear migration behavior.
-- Readable SQL.
-- Consistency with domain specifications.
-
-Do not introduce duplicate state names such as `unpaid` when `pending_payment` is the canonical domain state.
-
-Localized Indonesian labels belong in Flutter, not in PostgreSQL.
+Keep application-owned tables protected by their own RLS and grants. Treat the extension-owned `spatial_ref_sys` finding separately from application-table authorization.
 
 ---
 
-# 5. PHYSICAL DATABASE MODEL
-
-The following table mapping is the implementation baseline for the approved domain model.
-
-Do not create unrelated tables merely because they exist in competitor applications.
-
-## 5.1 Identity and Authorization
-
-### `user_profiles`
-
-Purpose: User-facing profile information.
-
-Core fields:
-
-```text
-user_id UUID PK -> auth.users.id
-display_name TEXT
-avatar_path TEXT NULL
-phone_number TEXT NULL
-preferred_locale TEXT
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Rules:
-
-- One profile per Auth user.
-- Profile information is not an authorization source.
-- Separate public profile information from sensitive personal information.
-- Do not store passwords or payment credentials.
-
-### `user_roles`
-
-Purpose: Trusted role assignments.
-
-Core fields:
-
-```text
-id UUID PK
-user_id UUID FK -> auth.users.id
-role TEXT
-granted_by UUID NULL
-granted_at TIMESTAMPTZ
-revoked_at TIMESTAMPTZ NULL
-```
-
-Allowed roles:
-
-```text
-buyer
-seller
-admin
-```
-
-Constraints:
-
-- One active assignment per `(user_id, role)`.
-- Buyer is the default capability.
-- Seller capability is granted through approved onboarding and verification.
-- Admin is granted only through trusted administrative authorization.
-- Users cannot insert or update their own role assignments.
-
-RoleAssignment is an authorization record, not a user-editable profile field.
-
-## 5.2 Store Management
-
-### `stores`
-
-Purpose: Seller business presence.
-
-Core fields:
-
-```text
-id UUID PK
-owner_id UUID FK -> auth.users.id
-name TEXT
-slug TEXT
-description TEXT NULL
-logo_path TEXT NULL
-banner_path TEXT NULL
-contact_information JSONB NULL
-location GEOGRAPHY(Point, 4326) NULL
-address_snapshot JSONB NULL
-store_status TEXT
-verification_status TEXT
-timezone TEXT
-holiday_mode BOOLEAN
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-closed_at TIMESTAMPTZ NULL
-```
-
-Store states:
-
-```text
-draft
-pending_verification
-active
-suspended
-closed
-```
-
-Rules:
-
-- One primary owner per Store.
-- One non-closed Store per Seller in MVP.
-- Draft Store creation is permitted before verification approval.
-- Draft or unverified Stores cannot publish purchasable products.
-- Suspended Stores cannot accept new purchases.
-- Historical Orders must remain accessible after Store suspension or closure.
-- Store ownership must never be inferred from a frontend mode selector.
-
-Use a partial unique index to enforce the one-open-Store rule.
-
-### `store_members`
-
-Purpose: Store membership and operational permissions.
-
-Core fields:
-
-```text
-id UUID PK
-store_id UUID FK -> stores.id
-user_id UUID FK -> auth.users.id
-member_role TEXT
-membership_status TEXT
-invited_by UUID NULL
-joined_at TIMESTAMPTZ
-revoked_at TIMESTAMPTZ NULL
-```
-
-Initial role direction:
-
-```text
-owner
-manager
-catalog_manager
-order_manager
-```
-
-MVP may expose owner operations only, but the model must preserve the membership boundary.
-
-Store membership never grants platform Admin privileges.
-
-### `store_verifications`
-
-Purpose: Seller verification submissions and Admin decisions.
-
-Core fields:
-
-```text
-id UUID PK
-store_id UUID FK -> stores.id
-submitted_by UUID FK -> auth.users.id
-verification_status TEXT
-submission_reference TEXT NULL
-reviewer_id UUID NULL
-reviewed_at TIMESTAMPTZ NULL
-rejection_reason TEXT NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-States:
-
-```text
-draft
-submitted
-under_review
-approved
-rejected
-resubmission_required
-```
-
-Rules:
-
-- Only authorized Admins may approve or reject verification.
-- Verification documents must remain private.
-- Verification decisions must be auditable.
-- Approval must update the Store's verification state through a trusted operation.
-- Seller capability must not be self-granted.
-
-### `store_operating_hours`
-
-Purpose: Recurring Store operating schedules.
-
-Core fields:
-
-```text
-id UUID PK
-store_id UUID FK -> stores.id
-weekday SMALLINT
-opening_time TIME NULL
-closing_time TIME NULL
-is_closed BOOLEAN
-timezone TEXT
-```
-
-Use a separate closure table for temporary holidays or exceptional closures.
-
-### `store_closures`
-
-Purpose: Temporary Store closures.
-
-Core fields:
-
-```text
-id UUID PK
-store_id UUID FK -> stores.id
-starts_at TIMESTAMPTZ
-ends_at TIMESTAMPTZ
-reason TEXT NULL
-created_by UUID
-created_at TIMESTAMPTZ
-```
-
-## 5.3 Catalog
-
-### `categories`
-
-Purpose: Marketplace product taxonomy.
-
-Core fields:
-
-```text
-id UUID PK
-parent_id UUID NULL FK -> categories.id
-name TEXT
-slug TEXT
-description TEXT NULL
-display_order INTEGER
-is_active BOOLEAN
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-MVP supports a controlled two-level category hierarchy.
-
-### `products`
-
-Purpose: Seller product listings.
-
-Core fields:
-
-```text
-id UUID PK
-store_id UUID FK -> stores.id
-category_id UUID FK -> categories.id
-name TEXT
-slug TEXT
-description TEXT
-product_status TEXT
-moderation_status TEXT
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-archived_at TIMESTAMPTZ NULL
-```
-
-Product lifecycle:
-
-```text
-draft
-active
-inactive
-out_of_stock
-suspended
-archived
-```
-
-Moderation lifecycle remains separate:
-
-```text
-pending
-approved
-rejected
-suspended
-```
-
-A product must not become publicly purchasable unless:
-
-- Its Store is permitted to sell.
-- Its moderation status permits publication.
-- It has at least one valid purchasable variant.
-- Its required product data is valid.
-
-### `product_variants`
-
-Purpose: Purchasable product configurations.
-
-Core fields:
-
-```text
-id UUID PK
-product_id UUID FK -> products.id
-sku TEXT
-variant_name TEXT
-price_amount BIGINT
-currency TEXT
-variant_attributes JSONB
-variant_status TEXT
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Rules:
-
-- ProductVariant is the purchasing unit.
-- SKU must be unique within its Store.
-- Price must be positive for purchasable variants.
-- Currency must be valid.
-- Variant attributes must be validated against the product options.
-- One active price per variant.
-- Historical OrderItems must not depend on the current variant price.
-
-### `product_options`
-
-Purpose: Product variant dimensions.
-
-Core fields:
-
-```text
-id UUID PK
-product_id UUID FK -> products.id
-name TEXT
-display_order INTEGER
-```
-
-### `product_option_values`
-
-Purpose: Values belonging to a product option.
-
-Core fields:
-
-```text
-id UUID PK
-option_id UUID FK -> product_options.id
-value TEXT
-display_order INTEGER
-```
-
-Example:
-
-```text
-Product: T-Shirt
-
-Option: Size
-  - S
-  - M
-  - L
-
-Option: Color
-  - Black
-  - White
-```
-
-Do not create a separate hardcoded database column for every possible variant attribute.
-
-### `product_images`
-
-Purpose: Product media metadata.
-
-Core fields:
-
-```text
-id UUID PK
-product_id UUID FK -> products.id
-storage_path TEXT
-image_type TEXT
-display_order INTEGER
-is_primary BOOLEAN
-alt_text TEXT NULL
-created_at TIMESTAMPTZ
-```
-
-Rules:
-
-- Store the Storage object path, not a permanent signed URL.
-- Enforce one primary image per product.
-- Validate file type and size.
-- Public access is restricted to eligible published products.
-- Draft product images must not be publicly accessible.
-
-### `product_moderation_records`
-
-Purpose: Product moderation history.
-
-Core fields:
-
-```text
-id UUID PK
-product_id UUID FK -> products.id
-reviewer_id UUID
-moderation_status TEXT
-reason TEXT NULL
-reviewed_at TIMESTAMPTZ
-created_at TIMESTAMPTZ
-```
-
-Moderation must not overwrite the commercial Product lifecycle.
-
-## 5.4 Inventory
-
-### `inventory_balances`
-
-Purpose: Current inventory balance for each ProductVariant.
-
-Core fields:
-
-```text
-variant_id UUID PK FK -> product_variants.id
-on_hand_quantity INTEGER
-reserved_quantity INTEGER
-updated_at TIMESTAMPTZ
-```
-
-Constraints:
-
-```text
-on_hand_quantity >= 0
-reserved_quantity >= 0
-reserved_quantity <= on_hand_quantity
-```
-
-Available stock:
-
-```text
-available_quantity = on_hand_quantity - reserved_quantity
-```
-
-One ProductVariant must have exactly one authoritative InventoryBalance.
-
-### `inventory_reservations`
-
-Purpose: Temporary stock reservations.
-
-Core fields:
-
-```text
-id UUID PK
-variant_id UUID FK -> product_variants.id
-order_id UUID NULL FK -> orders.id
-checkout_reference TEXT NULL
-quantity INTEGER
-reservation_status TEXT
-expires_at TIMESTAMPTZ
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-States:
-
-```text
-active
-consumed
-released
-expired
-```
-
-Rules:
-
-- Quantity must be positive.
-- Reservation cannot exceed available stock.
-- A reservation may be consumed or released only once.
-- Expired reservations must be released through trusted backend processing.
-- Duplicate payment events must never consume inventory twice.
-
-### `stock_movements`
-
-Purpose: Append-only inventory history.
-
-Core fields:
-
-```text
-id UUID PK
-variant_id UUID FK -> product_variants.id
-movement_type TEXT
-quantity_delta INTEGER
-reference_type TEXT NULL
-reference_id UUID NULL
-actor_id UUID NULL
-reason TEXT NULL
-created_at TIMESTAMPTZ
-```
-
-Examples:
-
-```text
-initial_stock
-manual_adjustment
-reservation_created
-reservation_released
-sale_confirmed
-return_restock
-```
-
-Never allow ordinary clients to edit or delete historical StockMovement records.
-
-## 5.5 Location and Address
-
-### `addresses`
-
-Purpose: Saved user addresses.
-
-Core fields:
-
-```text
-id UUID PK
-user_id UUID FK -> auth.users.id
-label TEXT
-recipient_name TEXT
-phone_number TEXT
-address_line TEXT
-province TEXT
-city TEXT
-district TEXT NULL
-subdistrict TEXT NULL
-postal_code TEXT NULL
-latitude NUMERIC NULL
-longitude NUMERIC NULL
-is_default BOOLEAN
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Rules:
-
-- One user owns an Address.
-- Users may manage only their own saved addresses.
-- Default address uniqueness must be enforced.
-- Coordinates must be validated when provided.
-- Historical orders must not change when an Address is edited.
-
-### `service_areas`
-
-Purpose: Store delivery and pickup coverage.
-
-Core fields:
-
-```text
-id UUID PK
-store_id UUID FK -> stores.id
-region_code TEXT NULL
-service_area_type TEXT
-is_active BOOLEAN
-created_at TIMESTAMPTZ
-```
-
-Keep regional delivery coverage extensible without introducing a courier aggregator in MVP.
-
-## 5.6 Wishlist
-
-### `wishlists`
-
-Purpose: Buyer favorites collection.
-
-Core fields:
-
-```text
-id UUID PK
-user_id UUID FK -> auth.users.id
-name TEXT
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-One default Wishlist is sufficient for MVP.
-
-### `wishlist_items`
-
-Purpose: Products saved by a Buyer.
-
-Core fields:
-
-```text
-id UUID PK
-wishlist_id UUID FK -> wishlists.id
-product_id UUID FK -> products.id
-added_at TIMESTAMPTZ
-```
-
-Enforce uniqueness on `(wishlist_id, product_id)`.
-
-## 5.7 Cart and Checkout
-
-### `carts`
-
-Purpose: Temporary Buyer selection.
-
-Core fields:
-
-```text
-id UUID PK
-user_id UUID FK -> auth.users.id
-store_id UUID FK -> stores.id
-cart_status TEXT
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-States:
-
-```text
-active
-abandoned
-converted
-```
-
-MVP constraint:
-
-- One active Cart per `(user_id, store_id)`.
-- One Cart belongs to one Store.
-- Multi-store checkout is deferred.
-
-### `cart_items`
-
-Purpose: Selected ProductVariants.
-
-Core fields:
-
-```text
-id UUID PK
-cart_id UUID FK -> carts.id
-variant_id UUID FK -> product_variants.id
-quantity INTEGER
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Rules:
-
-- Quantity must be positive.
-- One variant appears at most once per Cart.
-- Cart price is not authoritative.
-- Product and stock information must be revalidated at checkout.
-
-### CheckoutSession
-
-CheckoutSession is a logical domain boundary, not a mandatory physical table.
-
-P2-DEC-03 explicitly permits the implementation to avoid a dedicated CheckoutSession table.
-
-Use trusted checkout functions and idempotency records on the resulting Order and Payment workflows.
-
-Do not introduce a persistent checkout table without a demonstrated requirement.
-
-## 5.8 Orders
-
-### `orders`
-
-Purpose: Confirmed commercial transaction.
-
-Core fields:
-
-```text
-id UUID PK
-order_number TEXT UNIQUE
-buyer_id UUID FK -> auth.users.id
-store_id UUID FK -> stores.id
-order_status TEXT
-currency TEXT
-subtotal_amount BIGINT
-shipping_amount BIGINT
-discount_amount BIGINT
-total_amount BIGINT
-idempotency_key TEXT
-address_snapshot JSONB
-shipping_snapshot JSONB
-buyer_note TEXT NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-completed_at TIMESTAMPTZ NULL
-cancelled_at TIMESTAMPTZ NULL
-```
-
-Canonical states:
-
-```text
-pending_payment
-processing
-ready_to_ship
-shipped
-delivered
-cancelled
-```
-
-Rules:
-
-- One Order belongs to one Buyer and one Store.
-- One Cart may produce an Order for only its Store.
-- All totals are calculated by the backend.
-- Order financial fields are immutable after creation.
-- Address and shipping snapshots are immutable.
-- Order creation must be idempotent.
-- Payment and fulfillment state must remain independent.
-
-### `order_items`
-
-Purpose: Historical purchase line items.
-
-Core fields:
-
-```text
-id UUID PK
-order_id UUID FK -> orders.id
-product_id UUID NULL
-variant_id UUID NULL
-product_name_snapshot TEXT
-variant_name_snapshot TEXT
-sku_snapshot TEXT NULL
-unit_price_amount BIGINT
-quantity INTEGER
-line_subtotal BIGINT
-line_total BIGINT
-created_at TIMESTAMPTZ
-```
-
-Rules:
-
-- Quantity must be positive.
-- Preserve product and variant names at purchase time.
-- Preserve the unit price at purchase time.
-- Historical records must not be rewritten when catalog data changes.
-- Snapshots are authoritative for historical order display.
-
-### `order_status_events`
-
-Purpose: Order lifecycle history.
-
-Core fields:
-
-```text
-id UUID PK
-order_id UUID FK -> orders.id
-previous_status TEXT NULL
-new_status TEXT
-actor_id UUID NULL
-actor_type TEXT
-reason TEXT NULL
-metadata JSONB NULL
-occurred_at TIMESTAMPTZ
-```
-
-Insert an event for every meaningful status transition.
-
-Do not expose unrestricted status-event insertion to Flutter.
-
-## 5.9 Payment
-
-### `payments`
-
-Purpose: Payment settlement lifecycle.
-
-Core fields:
-
-```text
-id UUID PK
-order_id UUID FK -> orders.id
-payment_reference TEXT
-provider TEXT
-payment_method TEXT NULL
-payment_status TEXT
-amount BIGINT
-currency TEXT
-paid_at TIMESTAMPTZ NULL
-expired_at TIMESTAMPTZ NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Payment states:
-
-```text
-pending
-processing
-paid
-failed
-expired
-cancelled
-partially_refunded
-refunded
-```
-
-Payment status must never be combined with Order fulfillment status.
-
-### `payment_attempts`
-
-Purpose: Individual payment initiation attempts.
-
-Core fields:
-
-```text
-id UUID PK
-payment_id UUID FK -> payments.id
-attempt_number INTEGER
-provider_reference TEXT NULL
-request_idempotency_key TEXT
-attempt_status TEXT
-request_reference TEXT NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Enforce unique attempt numbers per Payment and unique idempotency keys.
-
-### `payment_events`
-
-Purpose: Verified provider event history.
-
-Core fields:
-
-```text
-id UUID PK
-payment_id UUID FK -> payments.id
-provider TEXT
-provider_event_id TEXT
-event_type TEXT
-verification_status TEXT
-received_at TIMESTAMPTZ
-processed_at TIMESTAMPTZ NULL
-payload_reference TEXT NULL
-created_at TIMESTAMPTZ
-```
-
-Constraints:
-
-- Unique `(provider, provider_event_id)`.
-- Never trust a client-side payment result.
-- Store only necessary provider metadata.
-- Avoid storing sensitive payment credentials.
-- Process events idempotently.
-
-## 5.10 Shipping and Fulfillment
-
-### `shipping_options`
-
-Purpose: Store-defined delivery and pickup options.
-
-Core fields:
-
-```text
-id UUID PK
-store_id UUID FK -> stores.id
-option_name TEXT
-shipping_method TEXT
-fee_amount BIGINT
-currency TEXT
-service_area_reference TEXT NULL
-estimated_min_days INTEGER NULL
-estimated_max_days INTEGER NULL
-is_active BOOLEAN
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-MVP methods:
-
-```text
-seller_delivery
-store_pickup
-```
-
-Rules:
-
-- Seller defines flat-rate delivery fees.
-- Local pickup is supported.
-- Shipping options must belong to the relevant Store.
-- The selected option must be valid at checkout.
-- Shipping fee must be calculated on the server.
-- Courier aggregator integration is deferred.
-
-### `shipments`
-
-Purpose: Physical fulfillment and tracking.
-
-Core fields:
-
-```text
-id UUID PK
-order_id UUID FK -> orders.id
-shipment_number TEXT UNIQUE
-shipping_method TEXT
-courier_name TEXT NULL
-tracking_number TEXT NULL
-shipment_status TEXT
-origin_snapshot JSONB
-destination_snapshot JSONB
-shipped_at TIMESTAMPTZ NULL
-delivered_at TIMESTAMPTZ NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-MVP cardinality:
-
-- One Shipment per Order.
-- Enforce `UNIQUE(order_id)`.
-- Keep the design extensible for future split shipments.
-
-For local pickup, preserve the pickup location in the fulfillment snapshot and use the appropriate pickup status.
-
-### `shipment_events`
-
-Purpose: Shipment tracking history.
-
-Core fields:
-
-```text
-id UUID PK
-shipment_id UUID FK -> shipments.id
-event_type TEXT
-description TEXT NULL
-location TEXT NULL
-source TEXT
-occurred_at TIMESTAMPTZ
-created_at TIMESTAMPTZ
-```
-
-Shipment events must be chronological and append-only.
-
-## 5.11 Returns and Refunds
-
-### `return_requests`
-
-Purpose: Buyer claim and return/refund request tracking.
-
-Core fields:
-
-```text
-id UUID PK
-order_id UUID FK -> orders.id
-buyer_id UUID FK -> auth.users.id
-return_status TEXT
-request_reason TEXT
-description TEXT NULL
-reviewed_by UUID NULL
-reviewed_at TIMESTAMPTZ NULL
-decision_reason TEXT NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-States:
-
-```text
-requested
-under_review
-approved
-rejected
-item_in_transit
-item_received
-inspection_required
-completed
-cancelled
-```
-
-### `return_items`
-
-Purpose: Item-level return information.
-
-Core fields:
-
-```text
-id UUID PK
-return_request_id UUID FK -> return_requests.id
-order_item_id UUID FK -> order_items.id
-requested_quantity INTEGER
-accepted_quantity INTEGER NULL
-inspection_result TEXT NULL
-restock_decision TEXT NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Rules:
-
-- Requested quantity cannot exceed eligible purchased quantity.
-- Accepted quantity cannot exceed requested quantity.
-- Restock decisions must be recorded.
-- Return lifecycle remains independent from payment status.
-
-### `refunds`
-
-Purpose: Refund tracking linked to a Payment.
-
-Core fields:
-
-```text
-id UUID PK
-payment_id UUID FK -> payments.id
-order_id UUID FK -> orders.id
-return_request_id UUID NULL FK -> return_requests.id
-refund_reference TEXT UNIQUE
-refund_amount BIGINT
-refund_status TEXT
-execution_mode TEXT
-reason TEXT NULL
-approved_by UUID NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Rules:
-
-- Refund references Payment.
-- ReturnRequest reference is optional.
-- Refund amount cannot exceed the eligible refundable amount.
-- Duplicate refund processing must be prevented.
-- Administrative decisions must be auditable.
-
-**Critical MVP restriction:**
-
-Cancellation and refund operations are simulation-only.
-
-The MVP may create requests, review decisions, update simulation states, and display the simulated result.
-
-It must not initiate an actual financial refund or transfer money.
-
-Do not call a real Midtrans refund endpoint from the simulation-only workflow.
-
-Store the execution mode explicitly so a simulated result cannot be mistaken for a real financial settlement.
-
-## 5.12 Reviews and Ratings
-
-### `reviews`
-
-Purpose: Verified-purchase product feedback.
-
-Core fields:
-
-```text
-id UUID PK
-buyer_id UUID FK -> auth.users.id
-order_id UUID FK -> orders.id
-order_item_id UUID FK -> order_items.id
-product_id UUID FK -> products.id
-rating SMALLINT
-body TEXT NULL
-moderation_status TEXT
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Rules:
-
-- Rating must be between 1 and 5.
-- Review requires an eligible delivered purchase.
-- The Buyer must own the Order.
-- The Product must match the purchased OrderItem.
-- One Review per Buyer/Product.
-- Enforce uniqueness using `(buyer_id, product_id)`.
-- Review eligibility must be validated by trusted backend logic.
-- Moderation must not modify the historical purchase.
-
-## 5.13 Discounts
-
-### `discounts`
-
-Purpose: Simple Store-level discount support.
-
-Core fields:
-
-```text
-id UUID PK
-store_id UUID FK -> stores.id
-discount_name TEXT
-discount_type TEXT
-discount_value BIGINT
-minimum_order_amount BIGINT NULL
-maximum_discount_amount BIGINT NULL
-starts_at TIMESTAMPTZ
-ends_at TIMESTAMPTZ
-usage_limit INTEGER NULL
-discount_status TEXT
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-MVP supports simple Store-level discounts.
-
-A full voucher, campaign, coupon, and promotion engine is deferred.
-
-All discount calculations must be server-side.
-
-## 5.14 Notifications
-
-### `notifications`
-
-Purpose: User-facing notification records.
-
-Core fields:
-
-```text
-id UUID PK
-user_id UUID FK -> auth.users.id
-notification_type TEXT
-title TEXT
-body TEXT
-reference_type TEXT NULL
-reference_id UUID NULL
-payload JSONB NULL
-read_at TIMESTAMPTZ NULL
-created_at TIMESTAMPTZ
-```
-
-Rules:
-
-- A Notification belongs to one User.
-- Users can only read and update their own notification state.
-- Notification delivery must not be the source of transaction truth.
-- Transaction state must remain in its authoritative domain table.
-
-### `device_registrations`
-
-Purpose: Push notification endpoints.
-
-Core fields:
-
-```text
-id UUID PK
-user_id UUID FK -> auth.users.id
-device_token TEXT
-platform TEXT
-device_status TEXT
-last_seen_at TIMESTAMPTZ
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-Rules:
-
-- A User may have multiple devices.
-- Tokens must be updateable when rotated.
-- Revoked devices must not receive notifications.
-- Do not expose service-account credentials to clients.
-
-## 5.15 Administration and Moderation
-
-### `moderation_cases`
-
-Purpose: Administrative review workflow.
-
-Core fields:
-
-```text
-id UUID PK
-target_type TEXT
-target_id UUID
-case_type TEXT
-case_status TEXT
-priority TEXT
-assigned_admin_id UUID NULL
-reason TEXT
-resolution TEXT NULL
-created_at TIMESTAMPTZ
-updated_at TIMESTAMPTZ
-```
-
-### `admin_audit_logs`
-
-Purpose: Immutable record of privileged operations.
-
-Core fields:
-
-```text
-id UUID PK
-admin_id UUID
-action_type TEXT
-target_type TEXT
-target_id UUID
-before_snapshot JSONB NULL
-after_snapshot JSONB NULL
-reason TEXT NULL
-created_at TIMESTAMPTZ
-```
-
-Rules:
-
-- Append-only.
-- No ordinary UPDATE or DELETE.
-- Written by trusted backend operations.
-- Record seller verification, suspension, moderation, cancellation, and refund simulation decisions.
-- Never record passwords, tokens, private keys, or unnecessary personal information.
-
----
-
-# 6. RELATIONSHIPS AND DATABASE CONSTRAINTS
-
-## 6.1 Required Relationship Constraints
-
-Implement the logical relationships defined in Phase 02.
-
-Important MVP cardinalities:
-
-| Relationship | Cardinality |
-|---|---|
-| Auth User → UserProfile | 1 : 0..1 |
-| User → RoleAssignment | 1 : many |
-| Seller → active Store | 1 : 0..1 |
-| Store → StoreMember | 1 : many |
-| Store → Product | 1 : many |
-| Product → ProductVariant | 1 : many |
-| ProductVariant → InventoryBalance | 1 : 1 |
-| ProductVariant → InventoryReservation | 1 : many |
-| User → Cart | 1 : many |
-| Cart → CartItem | 1 : many |
-| User → Order | 1 : many |
-| Order → OrderItem | 1 : many |
-| Order → Payment | 1 : 0..many |
-| Payment → PaymentAttempt | 1 : many |
-| Payment → PaymentEvent | 1 : many |
-| Order → Shipment | 1 : 0..1 |
-| Shipment → ShipmentEvent | 1 : many |
-| Payment → Refund | 1 : 0..many |
-| User → Notification | 1 : many |
-| Buyer → Product Review | 1 : 0..1 per product |
-
-The physical schema must enforce the MVP constraints, not merely describe them.
-
-## 6.2 Required Unique Constraints
-
-At minimum:
-
-```text
-user_profiles.user_id
-active user_roles(user_id, role)
-active Store per owner
-store slug
-product slug per Store
-SKU per Store
-product image primary per Product
-product variant inventory balance
-wishlist item per wishlist/product
-active Cart per user/store
-cart item per cart/variant
-order number
-order idempotency key
-payment attempt number per payment
-payment event per provider/event ID
-shipment per order
-review per buyer/product
-```
-
-Use partial unique indexes when uniqueness applies only to active records.
-
-## 6.3 Required Check Constraints
-
-Examples:
-
-```sql
-CHECK (quantity > 0)
-
-CHECK (price_amount > 0)
-
-CHECK (fee_amount >= 0)
-
-CHECK (rating BETWEEN 1 AND 5)
-
-CHECK (on_hand_quantity >= 0)
-
-CHECK (reserved_quantity >= 0)
-
-CHECK (reserved_quantity <= on_hand_quantity)
-
-CHECK (total_amount >= 0)
-
-CHECK (discount_amount >= 0)
-
-CHECK (refund_amount > 0)
-```
-
-Also validate:
-
-- Date ranges.
-- Opening and closing schedules.
+# 6. RELATIONSHIPS, CONSTRAINTS, AND DATA INTEGRITY
+
+## 6.1 Important Cardinalities
+
+Preserve the approved MVP relationships:
+
+- Auth User → UserProfile: 1 to 0..1.
+- User → UserRole: 1 to many.
+- Seller → primary active Store: 1 to 0..1.
+- Store → Product: 1 to many.
+- Product → ProductVariant: 1 to many.
+- ProductVariant → InventoryBalance: 1 to 1.
+- ProductVariant → InventoryReservation: 1 to many.
+- Buyer → Cart: 1 to many.
+- Cart → CartItem: 1 to many.
+- Buyer → Order: 1 to many.
+- Order → OrderItem: 1 to many.
+- Order → Payment: 1 to 0..many.
+- Payment → PaymentAttempt: 1 to many.
+- Payment → PaymentEvent: 1 to many.
+- Order → Shipment: 1 to 0..1.
+- Shipment → ShipmentEvent: 1 to many.
+- Payment → Refund: 1 to 0..many.
+- Buyer → Product Review: one review per Product in MVP.
+
+Enforce cardinalities through appropriate constraints, unique indexes, foreign keys, and trusted operations.
+
+## 6.2 Required Constraints
+
+At minimum, enforce:
+
+- Positive order and cart quantities.
+- Positive product prices.
+- Nonnegative fees and totals.
+- Valid ratings.
+- Nonnegative inventory.
+- Reserved quantity not exceeding on-hand quantity.
+- Valid payment and order amounts.
+- Valid status transitions.
 - Valid currency.
-- Allowed lifecycle states.
-- Accepted Store membership roles.
-- Valid ProductVariant attributes.
-- Shipping method consistency.
-- Refund eligibility.
+- Valid reservation expiration.
+- Valid Store membership.
+- Valid Product/Variant relationships.
+- Valid shipping and return eligibility.
+- Refund amount not exceeding the refundable amount.
 
-## 6.4 Foreign Key Deletion Rules
+## 6.3 Unique Constraints
 
-Choose deletion behavior deliberately.
+Enforce the appropriate uniqueness rules for:
 
-Recommended defaults:
+- Profile per Auth User.
+- Store slug.
+- One primary active Store per Seller.
+- Product slug within Store.
+- SKU within Store.
+- Inventory balance per ProductVariant.
+- Wishlist item per Wishlist/Product.
+- Active Cart per Buyer/Store.
+- Cart item per Cart/Variant.
+- Order number.
+- Order idempotency key within its defined scope.
+- Payment attempt number per Payment.
+- Provider event identity.
+- One Shipment per Order.
+- Review per Buyer/Product.
 
-- Auth/profile references: use controlled account lifecycle handling.
-- Historical Orders: RESTRICT physical deletion.
-- OrderItems: retain historical records.
-- Payments and payment events: retain.
-- Shipments and tracking events: retain.
-- Stock movements: retain.
-- Admin audit records: retain.
-- Product and Store: archive or soft-delete where appropriate.
-- Temporary cart records: may be cleaned according to retention policy.
+### Payment and Refund Live Contract
 
-Do not use cascading deletion across financial and historical transaction records.
+The live backend includes:
 
-Account deletion must not silently erase legally or operationally necessary transaction history.
+- `payments.idempotency_key`.
+- Unique order/idempotency protection.
+- A partial uniqueness rule for one active Payment per Order.
+- Payment initiation replay and race protection.
+- Support for multiple cumulative Refund records.
+- Partial and full refund states.
+
+Do not restore a unique index that prevents multiple refund records for one Payment.
+
+Refund totals must be validated against the remaining refundable amount.
+
+## 6.4 Historical Integrity
+
+Do not cascade-delete financial or historical transaction records.
+
+Preserve:
+
+- Order and OrderItem snapshots.
+- Payment and PaymentEvent history.
+- Shipment and ShipmentEvent history.
+- StockMovement history.
+- Refund records.
+- AdminAuditLog records.
+
+Use RESTRICT, archival, or controlled deletion where appropriate.
 
 ---
 
 # 7. INDEXING AND QUERY PERFORMANCE
 
-## 7.1 Index Principles
+Use indexes based on actual query patterns.
 
-Create indexes based on:
+Review:
 
-1. Foreign key relationships.
-2. RLS ownership predicates.
-3. Common filters.
-4. Sorting requirements.
-5. Unique business constraints.
-6. Search requirements.
-7. Location-based discovery.
+- Foreign-key access paths.
+- Store and Product listing.
+- Product search and filtering.
+- Cart and Order retrieval.
+- Payment and webhook lookup.
+- Inventory reservation expiration.
+- Shipment tracking.
+- RLS policy lookup paths.
 
-Do not create an index for every column.
+Avoid duplicate, unused, or unnecessary indexes.
 
-Every additional index increases write and storage overhead.
+The live Security/Performance review has reported unused indexes and unindexed foreign keys. These are review candidates, not automatic instructions to create or remove indexes.
 
-## 7.2 Essential Index Groups
+Do not mass-create indexes or drop unused indexes without checking workload, constraints, and dependencies.
 
-### Identity and Store
-
-```text
-user_roles(user_id, role)
-stores(owner_id)
-store_members(store_id, user_id)
-store_verifications(store_id, verification_status)
-```
-
-### Catalog
-
-```text
-products(store_id, product_status)
-products(category_id, product_status)
-product_variants(product_id, variant_status)
-product_images(product_id, display_order)
-```
-
-### Inventory
-
-```text
-inventory_reservations(variant_id, reservation_status)
-inventory_reservations(expires_at)
-stock_movements(variant_id, created_at DESC)
-```
-
-### Cart
-
-```text
-carts(user_id, store_id)
-cart_items(cart_id)
-```
-
-### Orders
-
-```text
-orders(buyer_id, created_at DESC)
-orders(store_id, order_status, created_at DESC)
-order_items(order_id)
-order_status_events(order_id, occurred_at)
-```
-
-### Payments
-
-```text
-payments(order_id)
-payment_attempts(payment_id, attempt_number)
-payment_events(provider, provider_event_id)
-```
-
-### Fulfillment
-
-```text
-shipments(order_id)
-shipment_events(shipment_id, occurred_at)
-```
-
-### Notifications
-
-```text
-notifications(user_id, created_at DESC)
-notifications(user_id, read_at)
-```
-
-### Reviews
-
-```text
-reviews(product_id, created_at DESC)
-reviews(buyer_id, product_id)
-```
-
-Create additional indexes only when query plans or measured workloads justify them.
-
-## 7.3 Partial Indexes
-
-Use partial indexes for frequently accessed active records.
-
-Examples:
-
-- Active Carts.
-- Active Store listings.
-- Unread Notifications.
-- Active Store membership.
-- Primary Product images.
-- Unexpired InventoryReservations.
-
-This avoids unnecessary index entries for inactive historical records.
-
-## 7.4 Local Search
-
-Lokara needs location-aware product and Store discovery.
-
-Use:
-
-- PostgreSQL full-text search for text discovery.
-- `pg_trgm` for fuzzy matching where appropriate.
-- `unaccent` for normalized text search.
-- PostGIS for proximity and geographical queries.
-
-Verify the required extensions before depending on them.
-
-For nearby Store discovery, use a spatial index and a distance query instead of retrieving all Stores and calculating distance in Flutter.
-
-Do not expose private address coordinates unnecessarily.
-
-## 7.5 Pagination
-
-Use deterministic ordering.
-
-For large lists, prefer cursor/keyset pagination using stable columns such as:
-
-```text
-created_at
-id
-```
-
-For small lists and simple administrative filters, range/offset pagination may be sufficient.
-
-Always:
-
-- Set a maximum page size.
-- Apply stable sorting.
-- Avoid loading entire transaction histories.
-- Index the filtering and sorting columns.
-- Avoid returning large JSONB payloads in list responses.
+For location search, preserve the existing PostGIS dependency and inspect the actual geography indexes before changing anything.
 
 ---
 
@@ -1910,1707 +459,1016 @@ Always:
 
 ## 8.1 Authentication
 
-Supabase Auth supports:
+Supabase Auth owns authentication and session identity.
 
-- Google OAuth.
-- Email and Password.
+Use `auth.uid()` as the trusted current-user identity.
 
-Email confirmation remains enabled.
-
-Guest is an unauthenticated visitor state, not a database role.
-
-Authentication identifies the account. It does not automatically authorize access to every application resource.
+Never trust client-supplied user IDs for operations that should act on the authenticated user.
 
 ## 8.2 User Initialization
 
-On successful registration:
+Profile initialization must be idempotent.
 
-1. Supabase Auth creates the Auth user.
-2. A trusted initialization mechanism creates the profile.
-3. Buyer capability is assigned by trusted backend logic.
-4. The application initializes the authenticated session.
-5. The application loads the authorized account capabilities.
-6. The user enters the appropriate Buyer experience.
-
-A database trigger on `auth.users` may create the initial profile and Buyer assignment.
-
-If such a trigger requires `SECURITY DEFINER`:
-
-- Keep it narrowly scoped.
-- Set an empty `search_path`.
-- Fully qualify referenced tables.
-- Revoke unnecessary function execution privileges.
-- Test both successful and failed signup cases.
-
-Never trust user-editable `user_metadata` for authorization.
+- Create or reconcile the user's profile.
+- Assign only permitted default roles.
+- Never assign Admin through signup metadata.
+- Handle retries without duplicate profile or role records.
 
 ## 8.3 Buyer and Seller Coexistence
 
-One account may have both Buyer and Seller capabilities.
+Buyer and Seller capabilities may coexist in one account.
 
-The application may switch modes without logging out.
+A Seller must also have valid Store ownership or membership for Store operations.
 
-However:
+Role-aware UI is not an authorization boundary.
 
-- Frontend mode selection is not authorization.
-- Seller access requires approved onboarding.
-- Store ownership is checked independently.
-- Admin privileges are never selectable through ordinary UI.
+## 8.4 Store Onboarding
 
-## 8.4 Seller Onboarding
+A Seller may create and manage permitted draft Store information before verification.
 
-Approved behavior:
+Publishing restrictions must be enforced by trusted backend logic.
 
-1. Authenticated Buyer starts seller onboarding.
-2. User creates a draft Store.
-3. User submits required verification information.
-4. StoreVerification enters review.
-5. Admin reviews the submission.
-6. Admin approves or rejects the submission.
-7. Approval activates the Store and grants Seller capability through trusted backend logic.
-8. Rejection preserves the review history and supports the approved resubmission process.
-
-A draft Store may exist before verification approval.
-
-An unverified Store must not publish purchasable products.
+Store verification is Admin-managed. A Seller cannot approve their own verification.
 
 ## 8.5 Admin Authorization
 
-Admin must be granted only through trusted backend authorization.
+Admin is a platform-level privilege.
 
-Never implement:
+Never trust client route access, Flutter role selection, user-editable metadata, or request-body role values.
 
-```dart
-user.update({'role': 'admin'});
-```
-
-Never trust:
-
-```text
-profiles.is_admin
-user_metadata.role
-frontend_selected_role
-```
-
-Use `user_roles` and trusted authorization checks.
-
-Admin operations must be auditable.
+Privileged operations must be auditable.
 
 ---
 
-# 9. ROW LEVEL SECURITY (RLS)
+# 9. ROW LEVEL SECURITY AND DATABASE PRIVILEGES
 
-## 9.1 Mandatory Rule
+## 9.1 Mandatory Rules
 
-Enable RLS on every application table in exposed schemas.
+Every application table exposed through the Data API requires an explicit security design.
 
-Do not assume that a table is protected merely because the Flutter UI hides it.
+Use RLS, least-privilege grants, and default-deny behavior.
 
-RLS is the actual database authorization boundary.
+RLS and grants are separate authorization layers. Both must be reviewed.
 
-Table privileges and RLS are separate:
+Do not weaken security to resolve a Flutter client issue.
 
-- GRANT determines whether a database role can access a table.
-- RLS determines which rows and operations are permitted.
+## 9.2 Authorization Layers
 
-Both must be configured.
+1. Authentication.
+2. Schema and table privileges.
+3. Column privileges where necessary.
+4. RLS policies.
+5. Trusted function authorization.
+6. Business-state validation.
+7. Audit logging for privileged operations.
 
-## 9.2 Access Categories
+## 9.3 Access Contract
 
-Use these access categories:
+- Guests may read only intentionally public data.
+- Buyers may access their own profile, cart, orders, payments, and eligible reviews.
+- Sellers may manage only authorized Store resources.
+- Admins may perform explicitly authorized platform operations.
+- Private verification evidence must not be publicly accessible.
+- Ordinary users must not directly modify authoritative inventory, payment, or audit records.
 
-| Category | Access |
+## 9.4 Ownership Rules
+
+- Profiles: users access only permitted fields of their own profile.
+- Roles: users cannot assign or revoke privileged roles.
+- Stores: access requires ownership or authorized membership.
+- Products: Seller access requires authorization for the owning Store.
+- Inventory: authoritative changes use trusted operations.
+- Carts and wishlists: Buyer ownership is mandatory.
+- Orders: Buyer and Seller access is restricted to their respective relationship.
+- Payments: provider state changes use trusted processing.
+- Shipments: access follows Order ownership and Store authorization.
+- Returns/refunds: enforce Buyer, Order, Payment, and Store relationships.
+- Reviews: enforce verified purchase and review eligibility.
+- Notifications: users access their own records.
+- Audit logs: ordinary clients cannot directly insert, update, delete, or truncate records.
+
+## 9.5 Policy Design
+
+Use explicit policies for SELECT, INSERT, UPDATE, and DELETE.
+
+For UPDATE, review both `USING` and `WITH CHECK`.
+
+Avoid broad permissive policies and unnecessary overlapping policies.
+
+Test anonymous, authenticated owner, authenticated non-owner, Buyer, Seller, and Admin access where applicable.
+
+## 9.6 Database Grants
+
+Review:
+
+- Schema USAGE.
+- Table SELECT, INSERT, UPDATE, DELETE.
+- TRUNCATE, REFERENCES, and TRIGGER.
+- Sequence privileges.
+- Column-level privileges.
+- Function EXECUTE.
+- Default privileges.
+
+Do not grant broad privileges merely to make client code work.
+
+## 9.7 Live Security Review — 2026-12-23
+
+The latest known Security Advisor review reported:
+
+| Category | Result |
 |---|---|
-| Public catalog | Read eligible published data |
-| Authenticated Buyer | Own profile, addresses, cart, wishlist, orders |
-| Verified Seller | Own Store and authorized Store resources |
-| Pending Seller | Own draft Store and onboarding records |
-| Admin | Authorized platform administration |
-| Service role | Trusted backend operations only |
+| Critical | 1 |
+| Warning | 6 |
+| Informational | 2 |
 
-## 9.3 RLS Ownership Rules
+The findings must be interpreted by object ownership and actual exploitability, not by count alone.
 
-### User Profiles
+### Accepted platform limitation
 
-- Users may read and update their own permitted profile fields.
-- Users cannot modify authorization fields.
-- Admin access is controlled through trusted authorization.
+The remaining Critical finding concerns `public.spatial_ref_sys`:
 
-### User Roles
+- It is associated with PostGIS.
+- It is extension-owned.
+- RLS is disabled.
+- The extension is required by the application's geography dependency.
 
-- No ordinary user may insert or update role assignments.
-- Users may read their own permitted capabilities.
-- Trusted backend operations manage role changes.
+Disposition: `ACCEPTED_PLATFORM_LIMITATION`.
 
-### Stores
+Do not attempt unsafe ownership or extension changes.
 
-- Public users may read eligible active Store information.
-- Store owners may access their own Store.
-- Authorized members may access only permitted Store resources.
-- Admin may access Stores according to administrative permissions.
+### Warning categories
 
-### Products
+The review identified:
 
-- Public users may read published products belonging to eligible Stores.
-- Sellers may manage products belonging to their authorized Store.
-- Draft products must remain private to authorized Store users and Admin.
-- Suspended products must not be purchasable.
+- Three anonymous-executable PostGIS `st_estimatedextent` SECURITY DEFINER overloads.
+- Fourteen authenticated-executable application SECURITY DEFINER functions.
+- Leaked Password Protection disabled.
+- RLS initialization-plan findings.
+- Multiple permissive policy findings.
+- PostGIS installed in `public`.
 
-### Inventory
+Do not automatically classify every finding as an exploitable vulnerability.
 
-- Public users may read only permitted availability information.
-- Sellers may inspect their Store inventory.
-- Inventory mutations must use trusted database operations.
-- Clients must not directly change authoritative stock balances.
+The application SECURITY DEFINER functions were audited in the latest review:
 
-### Carts and Wishlists
+- `search_path=''` was configured.
+- Owner was verified as `postgres`.
+- Anonymous execution was disabled.
+- Execution grants were limited to intended roles.
+- Some authenticated RPC execution is intentional.
 
-- Buyers may access only their own records.
-- Another user's cart or wishlist must never be visible.
-- Seller access to Buyer carts is not permitted.
+Leaked Password Protection is disabled because it is a plan-limited feature. Treat it as an accepted plan limitation, not a reason to introduce unsafe custom authentication logic.
 
-### Orders
+RLS initialization-plan and multiple-permissive-policy findings should be reviewed individually. Fix only when behavior and authorization remain correct.
 
-- Buyer may read only their own Orders.
-- Seller may read Orders belonging to authorized Stores.
-- Seller updates are restricted to permitted fulfillment operations.
-- Admin access requires trusted Admin authorization.
+### Informational findings
 
-### Payments
+The review also reported unindexed foreign keys and unused indexes.
 
-- Buyer may read permitted payment information belonging to their own Orders.
-- Seller must not access sensitive provider credentials or unrestricted payment events.
-- Payment confirmation is performed through trusted backend processing.
-
-### Shipments
-
-- Buyer may read shipment information belonging to their own Orders.
-- Seller may manage shipments belonging to authorized Store Orders.
-- Shipment events must be created through authorized operations.
-
-### Returns and Refunds
-
-- Buyer may create and read their own eligible requests.
-- Seller may review only requests related to authorized Store Orders.
-- Admin may approve or reject authorized requests.
-- Refund simulation decisions must be audited.
-
-### Reviews
-
-- Public users may read approved reviews.
-- Eligible Buyers submit reviews through trusted eligibility validation.
-- Sellers cannot arbitrarily create or rewrite Buyer reviews.
-
-### Notifications
-
-- Users may read and update their own notification read state.
-- Users must never access another user's notifications.
-
-### Admin Audit Logs
-
-- No ordinary user may read or mutate audit records.
-- Authorized administrative read access may be provided.
-- Inserts occur through trusted backend operations.
-- Updates and deletes are prohibited.
-
-## 9.4 RLS Policy Implementation Rules
-
-Use explicit target roles:
-
-```sql
-TO authenticated
-```
-
-Do not rely on deprecated `auth.role()` checks.
-
-Use ownership predicates:
-
-```sql
-USING ((SELECT auth.uid()) = user_id)
-```
-
-For UPDATE policies, use both:
-
-```sql
-USING (...)
-WITH CHECK (...)
-```
-
-An UPDATE policy also requires an appropriate SELECT policy.
-
-Without SELECT permission, updates may silently affect zero rows.
-
-For Store-owned records, check Store ownership or authorized membership through a controlled authorization helper.
-
-Do not assume that:
-
-```sql
-TO authenticated
-```
-
-alone is sufficient authorization.
-
-## 9.5 RLS Helper Functions
-
-Create reusable authorization helpers only when they simplify policy design without weakening security.
-
-Examples:
-
-```text
-private.has_app_role(user_id, role)
-private.is_store_member(user_id, store_id)
-private.can_manage_store(user_id, store_id)
-private.is_store_owner(user_id, store_id)
-```
-
-Prefer `SECURITY INVOKER`.
-
-If a helper genuinely requires `SECURITY DEFINER`:
-
-1. Place it in a non-exposed schema.
-2. Set `search_path = ''`.
-3. Fully qualify every referenced object.
-4. Validate the caller's identity inside the function.
-5. Revoke execution from PUBLIC and unauthorized roles.
-6. Grant execution only to the required roles.
-7. Review the function for privilege escalation.
-8. Run Supabase security advisors.
-
-Never use `SECURITY DEFINER` simply to bypass an inconvenient RLS policy.
-
-## 9.6 Data API Grants
-
-Do not assume that newly created tables automatically receive the correct Data API privileges.
-
-Use explicit grants.
-
-Example direction:
-
-```sql
-GRANT USAGE ON SCHEMA public TO anon, authenticated;
-
-GRANT SELECT ON public.categories TO anon, authenticated;
-
-GRANT SELECT ON public.products TO anon, authenticated;
-
-GRANT SELECT ON public.stores TO anon, authenticated;
-```
-
-Additional privileges must be granted only where required.
-
-Do not grant broad INSERT, UPDATE, or DELETE access merely to make Flutter CRUD operations work.
-
-Every granted table must have appropriate RLS.
-
-Keep automatic privileges for new tables disabled when using explicit permission management.
+Prioritize by actual query patterns and workload. Do not mass-fix them.
 
 ---
 
 # 10. DATABASE FUNCTIONS AND TRANSACTION BOUNDARIES
 
-## 10.1 General Strategy
+## 10.1 General Rules
 
-Use PostgreSQL functions for operations requiring:
+Use PostgreSQL functions for operations requiring atomic multi-table changes.
 
-- Atomic multi-table changes.
-- Row locking.
-- Inventory consistency.
-- State transition validation.
-- Idempotency.
-- Trusted validation.
-- Cross-aggregate consistency.
+Every trusted operation must:
 
-Use Edge Functions for:
+- Derive actor identity from trusted context.
+- Validate authorization and business state.
+- Validate input.
+- Lock affected records where required.
+- Apply related changes transactionally.
+- Record required history and audit events.
+- Be idempotent where retries are possible.
+- Return safe structured results.
+- Reject invalid or stale transitions.
 
-- External HTTP communication.
-- Payment provider integration.
-- Push notification delivery.
-- Secret-dependent operations.
-- Webhook verification.
-- Multi-step backend orchestration.
+Avoid generic privileged functions that can mutate arbitrary tables or columns.
 
-Do not implement a transaction-sensitive workflow as a sequence of independent Flutter requests.
+## 10.2 Required Operations
 
-## 10.2 Required Trusted Operations
+Maintain and verify these operations:
 
-Implement the following operations as controlled database functions and/or Edge Function workflows.
+### `create_order_from_cart`
 
-### A. `create_order_from_cart`
+- Authenticate Buyer.
+- Validate Cart, Store, Product, and Variant.
+- Recalculate prices and discounts.
+- Validate shipping and address/pickup choice.
+- Validate stock.
+- Reserve inventory atomically.
+- Create Order and immutable OrderItem snapshots.
+- Record history.
+- Handle identical idempotent retries safely.
 
-Responsibilities:
+### `initiate_payment`
 
-1. Validate authenticated Buyer.
-2. Validate Cart ownership.
-3. Validate one-Store checkout.
-4. Lock the relevant Cart and Inventory rows.
-5. Revalidate Product and Variant status.
-6. Revalidate current prices.
-7. Validate quantity and stock.
-8. Validate Store status and operating conditions.
-9. Validate Address or local pickup selection.
-10. Validate ShippingOption.
-11. Calculate subtotal, shipping, discounts, and final total.
-12. Create immutable Order snapshots.
-13. Create OrderItems.
-14. Reserve Inventory atomically.
-15. Append StockMovement records.
-16. Create the initial Payment record.
-17. Record the idempotency result.
-18. Return a safe transaction result.
+- Authenticate Buyer.
+- Verify Order ownership and payable state.
+- Use authoritative amount and currency.
+- Persist and enforce idempotency.
+- Create or reuse PaymentAttempt.
+- Protect against duplicate and concurrent initiation.
 
-Use database transactions and appropriate row locks.
+### `process_payment_event`
 
-The client must never supply an authoritative final Order total.
+- Accept only verified provider events.
+- Validate event identity, Order, Payment, amount, and currency.
+- Reject duplicate processing.
+- Handle legitimate subsequent events.
+- Prevent stale state regression.
+- Lock affected Payment, Order, and inventory records.
+- Apply financial and inventory transitions atomically.
+- Record processing outcome.
 
-### B. `initiate_payment`
+### `transition_order`
 
-Responsibilities:
+- Validate actor and resource authorization.
+- Enforce the canonical Order transition matrix.
+- Prevent Sellers from processing unpaid Orders.
+- Protect financial snapshots.
+- Record actor, reason, and transition history.
 
-1. Validate the Order belongs to the Buyer.
-2. Validate the Order is awaiting payment.
-3. Validate Payment status.
-4. Create a PaymentAttempt.
-5. Generate or reuse the idempotency key.
-6. Return the internal Payment reference to the Edge Function.
+### `release_expired_reservations`
 
-The Edge Function then calls Midtrans.
+- Process only eligible expired reservations.
+- Use safe row locking and bounded batches.
+- Skip paid Orders.
+- Release each active reservation exactly once.
+- Maintain inventory consistency.
 
-Never hold database row locks while waiting for an external payment request.
+### `adjust_inventory`
 
-### C. `process_payment_event`
-
-Responsibilities:
-
-1. Receive a provider event after external signature verification.
-2. Deduplicate by provider and event identifier.
-3. Validate the Payment reference.
-4. Validate amount and currency.
-5. Validate that the transition is allowed.
-6. Update Payment.
-7. Consume or release InventoryReservation as appropriate.
-8. Transition Order where permitted.
-9. Append PaymentEvent and OrderStatusEvent.
-10. Generate notification work.
-11. Return an idempotent result.
-
-Duplicate events must return a safe existing result without repeating side effects.
-
-### D. `transition_order`
-
-Responsibilities:
-
-- Validate current status.
-- Validate target status.
-- Validate actor permissions.
-- Validate Store ownership.
-- Validate lifecycle rules.
-- Append OrderStatusEvent.
-- Update Order atomically.
-
-Do not allow arbitrary status changes through direct client updates.
-
-### E. `release_expired_reservations`
-
-Responsibilities:
-
-- Find expired active reservations.
-- Lock reservation and inventory records.
-- Release reserved quantities exactly once.
-- Append StockMovement.
-- Update reservation state.
-- Apply the approved order/payment expiration behavior.
-
-This operation must be safe to retry.
-
-### F. `adjust_inventory`
-
-Responsibilities:
-
-- Validate Seller or Admin authorization.
-- Lock the relevant InventoryBalance.
-- Validate the quantity change.
+- Verify Store authorization.
+- Lock the authoritative balance.
 - Prevent negative stock.
-- Update the balance.
-- Append StockMovement.
-- Return the confirmed result.
+- Record StockMovement and actor/reason.
 
-Never allow Flutter to directly overwrite `on_hand_quantity`.
+### `simulate_order_cancellation`
 
-### G. `simulate_order_cancellation`
+- Validate cancellation eligibility.
+- Release active reservations exactly once.
+- Prevent invalid paid/fulfilled Order cancellation.
+- Record Order and inventory history.
 
-Responsibilities:
+### `simulate_refund`
 
-- Validate Buyer/Admin authorization.
-- Validate the Order lifecycle.
-- Apply only permitted cancellation transitions.
-- Release eligible inventory reservations.
-- Record status events.
-- Record the simulation result.
-- Create notifications where appropriate.
+- Validate Payment and return eligibility.
+- Validate cumulative refundable amount.
+- Support multiple refund records.
+- Prevent duplicate or excessive refunds.
+- Never call a real provider refund endpoint.
 
-Do not initiate a real financial refund.
+### Other trusted operations
 
-### H. `simulate_refund`
+- `verify_store`: Admin-only, with reviewer and decision history.
+- `publish_product`: validate Store, verification, Product completeness, variants, and moderation.
+- `create_review`: validate delivered Order, Buyer ownership, rating, and uniqueness.
 
-Responsibilities:
+## 10.3 Inventory Invariants
 
-- Validate Admin authorization.
-- Validate the related Order and Payment.
-- Validate the refundable amount.
-- Validate ReturnRequest when applicable.
-- Prevent duplicate simulation.
-- Record the simulated Refund.
-- Record the administrative decision.
-- Append AdminAuditLog.
+```text
+available_quantity = on_hand_quantity - reserved_quantity
+```
 
-No actual money transfer is performed.
+Always enforce:
 
-### I. `verify_store`
+```text
+on_hand_quantity >= 0
+reserved_quantity >= 0
+reserved_quantity <= on_hand_quantity
+```
 
-Responsibilities:
+A reservation can become consumed or released only once.
 
-- Validate Admin authorization.
-- Validate the submitted verification record.
-- Apply the approved decision.
-- Update Store verification status.
-- Grant Seller capability after approval.
-- Append audit history.
-- Generate notification work.
+Successful payment consumes the matching active reservation exactly once.
 
-### J. `publish_product`
+Failure, expiry, or eligible cancellation releases it exactly once.
 
-Responsibilities:
+Paid Orders must not be released by expiration workers.
 
-- Validate Store ownership and membership.
-- Validate Store approval.
-- Validate Product and Variant data.
-- Validate required images.
-- Validate moderation status.
-- Validate at least one purchasable variant.
-- Publish the Product through trusted logic.
+## 10.4 Payment and Order Invariants
 
-### K. `create_review`
+Payment and Order are separate state machines.
 
-Responsibilities:
+A successful Payment must not regress to pending, failed, expired, or cancelled because of a late provider event.
 
-- Validate Buyer identity.
-- Validate Order ownership.
-- Validate delivered purchase eligibility.
-- Validate Product and OrderItem relationship.
-- Enforce one review per Buyer/Product.
-- Insert the Review.
-- Return the created Review.
+A late event must not invalidate a paid Order.
 
-## 10.3 Idempotency
+Refund state must not erase the original successful Payment history.
 
-Idempotency is mandatory for:
+Every state transition must be auditable.
 
-- Order creation.
+## 10.5 Concurrency and Locking
+
+For checkout:
+
+1. Lock affected inventory balances.
+2. Lock in deterministic ProductVariant ID order.
+3. Recheck availability after acquiring locks.
+4. Create reservations and Order records atomically.
+5. Commit before external provider communication.
+
+For payment processing:
+
+1. Identify the provider event.
+2. Lock Payment and Order.
+3. Check duplicate processing.
+4. Validate current state and provider semantics.
+5. Apply changes atomically.
+
+For scheduled work, use bounded batches and `SKIP LOCKED` where appropriate.
+
+## 10.6 Live Payment Atomicity Remediation
+
+The live payment/inventory path includes a deployed atomicity remediation.
+
+The verified implementation contract includes:
+
+- Payment, Order, and inventory records are locked in the active processing path.
+- Expected inventory balance rows are validated.
+- Reservation, balance, and StockMovement updates occur transactionally.
+- `GET DIAGNOSTICS ROW_COUNT` is compared against the expected distinct variant count.
+- A mismatch raises an exception and rolls back the transaction.
+- Late-payment processing aggregates OrderItems by Variant and validates the required inventory rows.
+
+The associated acceptance test reported **24/24 passing**.
+
+This is evidence of the tested acceptance cases, not proof of full live concurrency and rollback behavior under every production race condition. Full database concurrency/rollback E2E remains a verification item.
+
+## 10.7 Idempotency
+
+Persist and enforce idempotency keys for retryable operations.
+
+At minimum cover:
+
+- Checkout.
 - Payment initiation.
-- Payment webhook processing.
-- Reservation creation.
+- Provider event processing.
 - Reservation release.
+- Cancellation.
 - Refund simulation.
-- Notification generation where duplicate delivery is undesirable.
 
-Use a unique key scoped to the appropriate user or business operation.
+Define key scope, uniqueness, retention, retry behavior, conflicting reuse, and concurrent request handling.
 
-Example:
-
-```text
-buyer_id + idempotency_key
-```
-
-For provider events:
-
-```text
-provider + provider_event_id
-```
-
-Rules:
-
-- Store the idempotency key with the transaction.
-- Enforce uniqueness in PostgreSQL.
-- Return the existing result for a duplicate request.
-- Do not rely only on client-side request prevention.
-- Preserve idempotency records for an appropriate retention period.
-
-## 10.4 Concurrency Control
-
-Use row-level locks for inventory and transaction-sensitive operations.
-
-Recommended pattern:
-
-```sql
-SELECT *
-FROM public.inventory_balances
-WHERE variant_id = p_variant_id
-FOR UPDATE;
-```
-
-Then validate availability and update the balance inside the same transaction.
-
-For conditional updates, an atomic update pattern may also be used:
-
-```sql
-UPDATE public.inventory_balances
-SET reserved_quantity = reserved_quantity + p_quantity,
-    updated_at = now()
-WHERE variant_id = p_variant_id
-  AND on_hand_quantity - reserved_quantity >= p_quantity
-RETURNING variant_id;
-```
-
-If no row is returned, treat the reservation as unavailable.
-
-Never implement stock validation as:
-
-1. Read stock.
-2. Compare stock in Flutter.
-3. Send a separate update request.
-
-That pattern is vulnerable to race conditions and overselling.
-
-## 10.5 Transaction Design
-
-A PostgreSQL function call executes within a database transaction.
-
-Use one transaction for related database changes.
-
-Example:
-
-```text
-Create Order
-    |
-    +-- Create OrderItems
-    |
-    +-- Reserve Inventory
-    |
-    +-- Create Payment
-    |
-    +-- Record Events
-    |
-    +-- Save Idempotency Result
-```
-
-If any required operation fails, the database transaction must roll back.
-
-Do not place an external HTTP request inside the database transaction.
-
-External integrations must use a safe sequence:
-
-1. Commit the local transaction.
-2. Call the external provider.
-3. Record the provider result.
-4. Retry safely when required.
+Never claim idempotency merely because a request accepts an idempotency parameter.
 
 ---
 
-# 11. PAYMENT PROVIDER INTEGRATION
+# 11. MIDTRANS PAYMENT INTEGRATION
 
 ## 11.1 Approved MVP Direction
 
-Payment provider:
+Use Midtrans Snap Sandbox only.
 
-**Midtrans Snap Sandbox**
+Use `MockPaymentProvider` for deterministic tests.
 
-Development/testing fallback:
+Do not enable Production mode or real financial settlement.
 
-**MockPaymentProvider**
+Keep the Payment domain provider-neutral.
 
-The core Payment domain must remain provider-independent.
+## 11.2 Payment Initiation
 
-Do not embed Midtrans-specific fields throughout Order or Product tables.
+The authenticated `initiate-payment` Edge Function must:
 
-## 11.2 Provider Abstraction
+- Verify Buyer identity and Order ownership.
+- Verify Order payable state.
+- Use authoritative amount and currency.
+- Call the trusted database operation.
+- Create or reuse PaymentAttempt.
+- Call Midtrans Sandbox.
+- Persist safe provider references.
+- Return the Snap token or redirect information.
 
-Define a backend provider interface with operations equivalent to:
+Do not hold a database transaction open during the external provider call.
 
-```text
-createPayment
-getPaymentStatus
-verifyWebhook
-normalizePaymentEvent
-```
+## 11.3 Webhook Verification
 
-Implement:
+The webhook is the authoritative external payment confirmation path.
 
-```text
-MidtransSnapSandboxProvider
-MockPaymentProvider
-```
-
-The mock provider is for local development, automated testing, and deterministic failure simulation.
-
-It must never be mistaken for a real payment provider.
-
-## 11.3 Payment Flow
+Midtrans signature verification uses:
 
 ```text
-Buyer Checkout
-      |
-      v
-Backend Order Creation
-      |
-      v
-Inventory Reservation
-      |
-      v
-Payment Record
-      |
-      v
-Edge Function
-      |
-      v
-Midtrans Snap Sandbox
-      |
-      v
-Payment Presentation
-      |
-      v
-Buyer Completes Payment
-      |
-      v
-Midtrans Webhook
-      |
-      v
-Server-side Verification
-      |
-      v
-process_payment_event
-      |
-      +------------------+
-      |                  |
-      v                  v
-Update Payment       Update Order
-      |                  |
-      +--------+---------+
-               |
-               v
-      Inventory Consumption
-               |
-               v
-       Notification Work
+SHA512(order_id + status_code + gross_amount + ServerKey)
 ```
 
-## 11.4 Payment Security
+Preserve the original `gross_amount` string representation when computing the signature.
 
-- Midtrans Server Key exists only in the backend.
-- Never trust a Flutter success screen.
-- Verify provider webhook authenticity server-side.
-- Validate transaction reference, amount, and currency.
-- Deduplicate provider events.
-- Handle late and duplicate notifications.
-- Never expose raw provider credentials.
-- Do not allow the Buyer to update Payment status.
-
-## 11.5 Payment Failure Handling
-
-Explicitly handle:
-
-- Pending.
-- Processing.
-- Paid.
-- Failed.
-- Expired.
-- Cancelled.
-- Partially refunded.
-- Refunded.
-
-Payment failure must not be interpreted as successful fulfillment.
-
-Payment expiry and inventory release must follow the approved lifecycle.
-
-## 11.6 Sandbox and Production Separation
-
-Keep Sandbox and Production credentials separate.
-
-Do not silently switch to live payment mode.
-
-Production payment activation requires:
-
-- Approved provider configuration.
-- Valid production credentials.
-- Verified webhook endpoint.
-- Tested duplicate-event handling.
-- Verified transaction reconciliation.
-- Product Owner authorization.
-
----
-
-# 12. SHIPPING AND FULFILLMENT
-
-## 12.1 Approved MVP Scope
-
-MVP supports:
-
-- Seller-defined flat-rate delivery.
-- Manual courier selection or entry.
-- Manual tracking-number entry.
-- Local Store pickup.
-
-Deferred:
-
-- Automated courier aggregator.
-- Live courier-rate calculation.
-- Automated shipping-label generation.
-- Complex multi-package fulfillment.
-
-## 12.2 Shipping Calculation
-
-Shipping fees must be calculated by the backend using the selected valid ShippingOption.
-
-The client may display an estimated amount but cannot define the authoritative fee.
-
-Preserve:
-
-- Selected method.
-- Fee.
-- Currency.
-- Store.
-- Relevant delivery or pickup location.
-
-Store the transaction-time ShippingSnapshot.
-
-Changing a Store's shipping configuration must not change an existing Order.
-
-## 12.3 Shipment Lifecycle
-
-Use the canonical Shipment lifecycle from Phase 02.
-
-Typical progression:
-
-```text
-prepared
-ready_for_pickup
-picked_up
-in_transit
-out_for_delivery
-delivered
-```
-
-Failure states may include:
-
-```text
-delivery_failed
-returned_to_sender
-```
-
-Use only transitions supported by the approved fulfillment rules.
-
-For local pickup, use the appropriate pickup-specific progress states.
-
-## 12.4 Shipment Cardinality
-
-MVP:
-
-```text
-One Order = Zero or One Shipment
-```
-
-Enforce:
-
-```sql
-UNIQUE(order_id)
-```
-
-Keep the model extensible for future split shipments.
-
-Do not implement multi-shipment logic in MVP without approval.
-
----
-
-# 13. SUPABASE STORAGE
-
-## 13.1 Storage Responsibilities
-
-Supabase Storage handles:
-
-- Product images.
-- Store logos.
-- Store banners.
-- Seller verification documents.
-- Review evidence where required.
-- Other approved user media.
-
-Do not store image binary data directly in PostgreSQL.
-
-Store only object paths and related metadata.
-
-## 13.2 Bucket Strategy
-
-Recommended buckets:
-
-| Bucket | Access |
-|---|---|
-| `product-media` | Controlled public catalog access |
-| `store-media` | Controlled public Store media |
-| `seller-verification` | Private |
-| `review-evidence` | Private |
-
-Verify existing buckets before creating new ones.
-
-Do not create duplicate buckets for the same purpose.
-
-## 13.3 Object Path Convention
-
-Use predictable, ownership-aware paths.
-
-```text
-product-media/
-    {store_id}/{product_id}/{image_id}.webp
-
-store-media/
-    {store_id}/logo/{image_id}.webp
-
-store-media/
-    {store_id}/banner/{image_id}.webp
-
-seller-verification/
-    {store_id}/{verification_id}/{document_id}
-
-review-evidence/
-    {order_id}/{review_id}/{file_id}
-```
-
-Never accept arbitrary storage paths supplied by a client without ownership validation.
-
-## 13.4 Upload Validation
+Do not convert it to a number before signature verification.
 
 Validate:
 
-- MIME type.
-- File size.
-- File extension.
-- Ownership.
-- Store authorization.
-- Product ownership.
-- Target bucket.
-- Object path.
+- Required fields and types.
+- Signature.
+- Order reference.
+- Stored Payment amount and currency.
+- `status_code`.
+- `transaction_status`.
+- `fraud_status` where applicable.
 
-Do not trust a filename or extension as proof of file content.
+Never trust Flutter callbacks or redirect parameters as payment confirmation.
 
-Compress product images before upload where appropriate.
+Unknown, invalid, or unsafe provider states must not settle an Order.
 
-Generate optimized previews when required.
+## 11.4 Webhook Live Status
 
-## 13.5 Storage RLS
+The latest known deployed Midtrans webhook is **version 22**, active on 2026-12-23.
 
-Use `storage.objects` policies to enforce:
+Its documented security contract includes:
 
-- Public access only for permitted published media.
-- Seller upload only to authorized Store paths.
-- Seller modification only to authorized Store media.
-- Private verification documents accessible only to authorized Seller and Admin operations.
-- Review evidence accessible only to permitted participants.
+- `verify_jwt=false` for the public provider webhook endpoint.
+- Mandatory Midtrans signature verification.
+- Strict payload validation.
+- Idempotent provider-event processing.
+- Fraud-status validation.
+- No settlement based solely on an unverified request.
 
-Storage policies must not rely only on the Flutter UI.
+The webhook must reject `deny`, `challenge`, and unknown fraud outcomes from settlement/capture processing. Handle accepted and missing fraud status only according to the validated provider contract.
 
----
+`authorize` must remain pending; it must not be treated as settlement.
 
-# 14. EDGE FUNCTIONS
+Deployment does not prove complete Sandbox E2E behavior. Full Midtrans Sandbox E2E remains pending until verified with actual provider transactions and webhook delivery.
 
-## 14.1 Responsibilities
+## 11.5 Provider Event Idempotency
 
-Use Edge Functions for trusted orchestration and integrations.
+Use a persisted unique provider event identity.
 
-Recommended initial functions:
-
-| Function | Responsibility |
-|---|---|
-| `create-order` | Coordinate checkout and Order creation |
-| `initiate-payment` | Create Midtrans Snap Sandbox transaction |
-| `midtrans-webhook` | Verify and process provider notifications |
-| `verify-store` | Execute authorized Admin verification |
-| `publish-product` | Validate and publish eligible Products |
-| `cancel-order` | Process permitted cancellation |
-| `simulate-refund` | Record simulation-only refund decisions |
-| `send-notification` | Deliver FCM notifications |
-| `register-device` | Manage push device registration |
-
-Function names may be adjusted to project conventions, but responsibilities must remain explicit.
-
-## 14.2 Edge Function Security
-
-For authenticated functions:
-
-1. Validate the incoming request.
-2. Validate the user's authentication.
-3. Resolve the trusted user identity.
-4. Validate authorization.
-5. Validate the resource ownership.
-6. Validate request data.
-7. Execute the required database operation.
-8. Return a safe response.
-
-For provider webhooks:
-
-1. Validate the expected provider.
-2. Verify the webhook signature.
-3. Validate the payment reference.
-4. Validate amount and transaction state.
-5. Process idempotently.
-6. Log safe operational information.
-7. Return the appropriate HTTP response.
-
-Never trust arbitrary user IDs sent in the request body.
-
-## 14.3 Service Role Usage
-
-Use privileged credentials only in trusted backend environments.
-
-Service-role operations bypass normal RLS protections.
-
-Therefore:
-
-- Validate user identity and resource ownership explicitly.
-- Keep privileged functions narrowly scoped.
-- Do not expose privileged credentials to Flutter.
-- Avoid using service role for ordinary user CRUD.
-- Log important privileged operations.
-- Test unauthorized access paths.
-
----
-
-# 15. NOTIFICATION BACKEND
-
-## 15.1 Approved Direction
-
-Use:
-
-- In-app Notification records.
-- Firebase Cloud Messaging through a provider abstraction.
-
-FCM is the approved initial push provider.
-
-## 15.2 Notification Triggers
-
-Create notification work for:
-
-- Order created.
-- Payment status changed.
-- Order accepted or processed.
-- Order shipped.
-- Order delivered.
-- Cancellation status changed.
-- Refund simulation status changed.
-- Seller verification result.
-- Important Store or Product moderation events.
-
-## 15.3 Delivery Reliability
-
-Do not make push delivery part of the core transaction's success condition.
-
-The Order or Payment transaction must remain valid even if FCM delivery fails.
-
-Use retryable notification processing.
-
-Prevent duplicate notification generation where appropriate.
-
-Store the in-app Notification independently from the push delivery attempt.
-
-Push delivery is a side effect, not the source of transaction truth.
-
----
-
-# 16. DATA API AND DATABASE ACCESS
-
-## 16.1 Data API
-
-Use Supabase Data API for authorized application data access.
-
-The `public` schema must be exposed only as required.
-
-Do not assume that every newly created table is automatically accessible.
-
-For every exposed table:
-
-1. Define explicit table privileges.
-2. Enable RLS.
-3. Add the required policies.
-4. Test each access category.
-5. Confirm the Data API can access the intended resource.
-
-## 16.2 Flutter Data Access
-
-Use the repository pattern.
-
-Example:
-
-```text
-Flutter Screen
-      |
-      v
-Riverpod Provider
-      |
-      v
-Use Case
-      |
-      v
-Repository Interface
-      |
-      v
-Supabase Repository
-      |
-      v
-Supabase Client
-```
-
-Avoid direct Supabase queries inside widgets.
-
-Keep database DTOs separate from domain entities where appropriate.
-
-Do not let the UI become responsible for constructing authoritative transaction payloads.
-
-## 16.3 Views
-
-Views may be used for safe read models and summaries.
-
-PostgreSQL views can bypass RLS unless configured appropriately.
-
-On supported PostgreSQL versions, use:
+The live implementation uses insert-first conflict handling:
 
 ```sql
-WITH (security_invoker = true)
+ON CONFLICT (provider, provider_event_id) DO NOTHING
 ```
 
-Do not expose sensitive data through unrestricted views.
+Duplicate events must not apply financial or inventory effects twice.
 
-Test view access independently from the underlying table policies.
+A provider transaction ID alone may not uniquely identify every status notification.
 
-## 16.4 Realtime
+## 11.6 Out-of-Order Events
 
-Use Supabase Realtime only when a feature requires timely updates.
+Prevent:
 
-Potential uses:
-
-- Order status changes.
-- Seller order notifications.
-- In-app notification updates.
-
-Do not enable Realtime for every table.
-
-Do not treat Realtime delivery as authoritative transaction confirmation.
-
-The client must be able to reload the authoritative record from PostgreSQL.
+- Late pending events from regressing paid state.
+- Late failure/expiry events from cancelling paid Orders.
+- Duplicate settlement from consuming inventory twice.
+- Earlier events from overwriting newer authoritative state.
 
 ---
 
-# 17. HYBRID OFFLINE-FIRST AND SYNCHRONIZATION
+# 12. STORAGE SECURITY AND OBJECT OWNERSHIP
 
-## 17.1 Source of Truth
+## 12.1 Existing Bucket Contract
 
-Supabase PostgreSQL remains the remote source of truth.
+The current Storage implementation must be inspected before changing bucket names or object paths.
 
-Drift/SQLite provides:
+The existing `product_images` bucket is private and has a 5 MB upload limit with JPEG, PNG, and WebP MIME restrictions.
 
-- Local caching.
-- Offline-readable data where supported.
-- Pending-operation storage.
-- Local persistence required by feature workflows.
+Its current ownership policy set includes user-owned INSERT, SELECT, UPDATE, and DELETE access.
 
-## 17.2 Synchronization Rules
+Do not replace this existing bucket with the older conceptual `product-media` design without a coordinated migration and application update.
 
-Every pending operation must have an explicit state.
+Other private evidence buckets must follow the approved feature scope and actual deployed configuration.
 
-Suggested local metadata:
+## 12.2 Object Ownership
 
-```text
-pending
-syncing
-synced
-failed
-conflict
-```
+Product image operations must verify the actual Store/Product ownership relationship.
 
-Do not confuse local synchronization state with domain lifecycle state.
+Private evidence must remain private.
 
-Example:
+Never authorize an object only because its path contains a user-supplied ID.
 
-An Order may be locally displayed as pending synchronization, but that does not mean an authoritative Order exists remotely.
+Use Storage RLS and relational ownership validation.
 
-## 17.3 Transaction-Sensitive Operations
+## 12.3 Storage Tests
 
-The following operations require server confirmation:
+Verify:
 
-- Order creation.
-- Inventory reservation.
-- Payment initiation.
-- Payment confirmation.
-- Order transition.
-- Shipment dispatch.
-- Refund simulation decisions.
-- Seller verification.
+- INSERT.
+- SELECT.
+- UPDATE.
+- DELETE.
+- Signed URL creation and download.
+- Cross-account denial.
+- Wrong Store/Product relationship denial.
+- Unauthorized private evidence access.
 
-Do not optimistically mark these operations as successfully completed before the backend confirms them.
-
-## 17.4 Retry and Conflict Handling
-
-- Reuse idempotency keys for retries.
-- Preserve failed pending operations.
-- Do not silently discard unsynchronized user data.
-- Reconcile local records with server-confirmed results.
-- Apply feature-specific conflict rules.
-- Avoid automatic last-write-wins for financial or inventory data.
-
-Detailed local synchronization contracts belong to the relevant implementation specifications.
+Do not expose private objects through public URLs.
 
 ---
 
-# 18. MIGRATION AND VERSION CONTROL STRATEGY
+# 13. EDGE FUNCTIONS
 
-## 18.1 Migration Authority
+## 13.1 Required Functions
 
-All database schema changes must be version-controlled.
+At minimum:
 
-Use Supabase CLI migrations.
+- `initiate-payment`
+- `midtrans-webhook`
 
-Do not use manual Dashboard SQL changes as the permanent schema-management workflow.
+Additional functions must have a documented trusted orchestration responsibility.
 
-Dashboard inspection is allowed.
+## 13.2 Security
 
-Schema changes must be reproducible from the repository.
+Authenticated functions must verify JWT and resource ownership.
 
-## 18.2 Recommended Structure
+Public provider webhooks may use `verify_jwt=false` only when the provider cannot supply a Supabase JWT and the endpoint performs mandatory provider signature verification.
 
-```text
-supabase/
-├── config.toml
-├── migrations/
-│   ├── <timestamp>_foundation_extensions.sql
-│   ├── <timestamp>_identity_and_authorization.sql
-│   ├── <timestamp>_store_management.sql
-│   ├── <timestamp>_catalog_and_inventory.sql
-│   ├── <timestamp>_cart_and_checkout.sql
-│   ├── <timestamp>_orders_and_payments.sql
-│   ├── <timestamp>_shipping_and_returns.sql
-│   ├── <timestamp>_reviews_and_notifications.sql
-│   ├── <timestamp>_rls_and_grants.sql
-│   ├── <timestamp>_database_functions.sql
-│   └── <timestamp>_storage_policies.sql
-│
-├── seed.sql
-└── tests/
-    ├── rls/
-    ├── domain/
-    └── transactions/
-```
+Validate payloads, apply safe timeouts, and return safe errors.
 
-This is a logical organization, not a requirement to create all migrations immediately.
+## 13.3 Service Role
 
-Use actual timestamped filenames generated by the Supabase CLI.
+Use service-role credentials only in trusted backend execution environments.
 
-## 18.3 Initial Database Inspection
+Never expose them to Flutter.
 
-Before the first migration:
+When service role bypasses RLS, the Edge Function must explicitly validate the complete actor/resource authorization chain.
 
-1. Inspect repository state.
-2. Inspect `.gitignore`.
-3. Confirm `.env` and secrets are excluded.
-4. Check whether `supabase/` already exists.
-5. Check Supabase CLI version.
-6. Check current migration files.
-7. Check remote migration history.
-8. Inspect the remote schema read-only.
-9. Check existing extensions.
-10. Check existing Storage buckets and policies.
-11. Identify existing Dashboard-created schema changes.
-12. Reconcile the local migration baseline with the remote database.
+## 13.4 Deployment and Source Parity
 
-Do not assume that a newly created Supabase project contains no existing objects.
+A deployed function version is not proof that the local source matches it.
 
-If the remote schema contains existing changes, capture and review them before generating new migrations.
+Record and verify:
 
-## 18.4 CLI Workflow
+- Local function source.
+- Deployed function version.
+- Deployment timestamp.
+- JWT verification configuration.
+- Required secret names (never secret values).
+- Runtime behavior.
+- Error and webhook logs.
 
-Discover command support through:
-
-```bash
-supabase --help
-supabase db --help
-supabase migration --help
-```
-
-Initialize only if the repository does not already have a Supabase configuration:
-
-```bash
-supabase init
-```
-
-Authenticate and link the existing project when authorized:
-
-```bash
-supabase login
-
-supabase link --project-ref xjdninjkieutaqjswfdw
-```
-
-Create migrations through:
-
-```bash
-supabase migration new identity_and_authorization
-```
-
-Do not invent migration timestamps manually.
-
-## 18.5 Local Validation
-
-Use the local Supabase stack.
-
-Typical workflow:
-
-```bash
-supabase start
-
-supabase db reset
-
-supabase migration list
-```
-
-`db reset` is intended for the local development database.
-
-Never use a remote destructive reset as an ordinary development shortcut.
-
-After modifying migrations:
-
-- Reapply them locally.
-- Check for SQL errors.
-- Run database tests.
-- Validate constraints.
-- Validate RLS.
-- Validate Storage policies.
-- Run security advisors.
-
-## 18.6 Remote Deployment
-
-Before deployment:
-
-1. Review the migration diff.
-2. Confirm the target project.
-3. Confirm the remote migration history.
-4. Back up or establish recovery procedures.
-5. Run local validation.
-6. Run RLS and integration tests.
-7. Review Supabase security advisors.
-8. Obtain deployment authorization.
-
-Use a dry run where supported:
-
-```bash
-supabase db push --dry-run
-```
-
-Deploy only after approval:
-
-```bash
-supabase db push --remote
-```
-
-Never execute an unreviewed migration against the production project.
+Local-versus-deployed source parity remains a verification requirement unless direct comparison evidence is recorded.
 
 ---
 
-# 19. DATABASE TESTING AND VALIDATION
+# 14. DATA API AND FLUTTER ACCESS
 
-## 19.1 Testing Strategy
+## 14.1 Data API
 
-Test the database independently from Flutter UI behavior.
+Use the Data API for authorized CRUD operations.
 
-Recommended test layers:
+Use RPC for trusted operations requiring atomicity or business invariants.
 
-| Layer | Purpose |
-|---|---|
-| Migration tests | Schema creation and reproducibility |
-| Constraint tests | Keys, uniqueness, checks, and relationships |
-| RLS tests | Unauthorized row access prevention |
-| Function tests | Trusted operation correctness |
-| Transaction tests | Atomicity and rollback |
-| Concurrency tests | Inventory and duplicate requests |
-| Integration tests | Edge Functions and external providers |
-| Flutter integration | End-to-end application workflows |
+Do not expose privileged database functions to anonymous users.
 
-## 19.2 RLS Test Matrix
+Review function execution grants and schema exposure.
 
-At minimum, test:
+## 14.2 Flutter Repositories
 
-| Scenario | Expected |
-|---|---|
-| Guest reads published catalog | Allowed |
-| Guest reads private Buyer data | Denied |
-| Buyer reads own Cart | Allowed |
-| Buyer reads another Cart | Denied |
-| Buyer reads own Order | Allowed |
-| Buyer reads another Order | Denied |
-| Seller reads own Store Orders | Allowed |
-| Seller reads unrelated Store Orders | Denied |
-| Seller updates unrelated Product | Denied |
-| Pending Seller publishes Product | Denied |
-| Verified Seller publishes eligible Product | Allowed |
-| Buyer changes own role to Admin | Denied |
-| Seller changes own role to Admin | Denied |
-| Non-Admin verifies Store | Denied |
-| Admin performs authorized verification | Allowed |
-| User reads another user's Notifications | Denied |
-| Ordinary user modifies AdminAuditLog | Denied |
+Repositories must:
 
-Test both positive and negative cases.
+- Use authenticated Supabase sessions.
+- Map remote records into domain models.
+- Handle safe errors and pagination.
+- Respect RLS.
+- Avoid trusting client-calculated financial values.
+- Use RPC for protected operations.
+- Keep local cache separate from remote confirmation.
 
-A test that proves the owner can access a row is insufficient without proving that another user cannot access it.
+## 14.3 Realtime
 
-## 19.3 Domain Invariant Tests
+Subscribe only to data required by the active feature.
 
-Test all DM-01 through DM-22 invariants from Phase 02.
+RLS must still restrict visibility.
 
-Critical cases include:
+Do not use Realtime as a substitute for authoritative transaction confirmation.
 
-- One active Store per Seller.
-- Product belongs to one Store.
-- Variant has one authoritative inventory balance.
-- Inventory cannot become negative.
-- Reservations cannot exceed available stock.
-- Cart belongs to one Buyer and one Store.
-- Cart price is not authoritative.
-- Order belongs to one Buyer and one Store.
-- Order snapshots remain immutable.
-- Order transitions follow allowed states.
-- Payment state is independent of fulfillment.
-- Provider events are idempotent.
-- Shipping snapshots remain immutable.
-- Refund does not exceed eligible amount.
-- Return quantity does not exceed eligible purchased quantity.
-- Reviews require an eligible purchase.
-- Notifications belong to the intended User.
-- Admin decisions are auditable.
+## 14.4 Views and RPCs
 
-## 19.4 Concurrency Tests
+Review view security semantics and function grants.
 
-Simulate multiple Buyers attempting to purchase the last available unit.
+A view must not unintentionally bypass underlying authorization.
 
-Expected:
-
-- Only a valid reservation succeeds.
-- Available stock never becomes negative.
-- Failed attempts return a clear error.
-- Duplicate requests do not create duplicate Orders.
-- Reservation release occurs exactly once.
-
-## 19.5 Payment Tests
-
-Test:
-
-- Successful Sandbox payment.
-- Failed payment.
-- Expired payment.
-- Cancelled payment.
-- Invalid webhook signature.
-- Duplicate webhook event.
-- Unknown transaction reference.
-- Amount mismatch.
-- Late webhook.
-- Provider timeout.
-- Payment initiation retry.
-
-No test may use real money.
-
-## 19.6 Refund Simulation Tests
-
-Test:
-
-- Eligible request creation.
-- Ineligible request rejection.
-- Admin authorization.
-- Duplicate simulation prevention.
-- Refund amount validation.
-- Audit history.
-- No real provider refund request.
-
-## 19.7 Validation Tools
-
-Use appropriate tools supported by the installed environment:
-
-```text
-Supabase CLI
-PostgreSQL
-pgTAP where available
-Supabase security advisors
-Flutter integration tests
-Edge Function tests
-```
-
-Do not report a test as passed unless it was actually executed.
+A SECURITY DEFINER function must have a justified purpose, safe `search_path`, restricted execution grants, and validated inputs.
 
 ---
 
-# 20. SECURITY, PERFORMANCE, AND MAINTAINABILITY
+# 15. HYBRID OFFLINE-FIRST AND SYNCHRONIZATION
 
-## 20.1 Security Baseline
+Supabase remains the remote source of truth.
 
-Mandatory:
+Drift/SQLite stores permitted cache and pending operations.
 
-- RLS enabled on exposed application tables.
-- Explicit database grants.
-- Ownership-based policies.
-- Trusted role assignment.
-- Server-side payment verification.
-- Server-side financial calculations.
-- Atomic inventory operations.
-- Private verification documents.
-- Protected Storage paths.
-- Append-only administrative audit records.
-- Idempotent transaction operations.
-- No client-side privileged credentials.
+- Mark unconfirmed operations as pending.
+- Do not show locally queued checkout/payment as successful.
+- Do not perform offline stock reservation or payment settlement.
+- Define retry and conflict behavior.
+- Prevent duplicate operations after reconnect.
+- Preserve server-confirmed timestamps and states.
 
-## 20.2 Common Security Mistakes to Avoid
-
-Never:
-
-1. Trust `user_metadata` for authorization.
-2. Trust frontend role selection.
-3. Allow clients to modify payment status.
-4. Allow clients to set Order totals.
-5. Allow clients to overwrite stock balances.
-6. Use `SECURITY DEFINER` to bypass RLS casually.
-7. Expose service-role credentials.
-8. Create unrestricted public views.
-9. Grant broad table privileges without policies.
-10. Trust payment callback parameters without server verification.
-11. Allow Storage access based only on guessed paths.
-12. Delete financial history through cascading foreign keys.
-
-## 20.3 Performance Recommendations
-
-- Index RLS ownership columns.
-- Avoid N+1 queries.
-- Select only required columns.
-- Paginate large collections.
-- Avoid unbounded Realtime subscriptions.
-- Keep API responses small.
-- Use efficient search indexes.
-- Use PostGIS for spatial queries.
-- Avoid excessive JSONB usage for relational data.
-- Monitor slow queries before adding speculative indexes.
-
-## 20.4 Maintainability
-
-- Keep domain naming consistent across Phase 01–03.
-- Keep database functions narrowly scoped.
-- Separate provider adapters from domain logic.
-- Use explicit error codes.
-- Document migration dependencies.
-- Keep RLS policies understandable.
-- Avoid duplicate business rules across Flutter, Edge Functions, and SQL.
-- Preserve an audit trail for privileged changes.
-- Prefer reversible migrations when practical.
+Transaction-sensitive operations require connectivity.
 
 ---
 
-# 21. DEFERRED AND EXCLUDED BACKEND SCOPE
+# 16. MIGRATION AND VERSION CONTROL
 
-Do not implement these as part of the initial MVP unless separately approved.
+## 16.1 Migration Authority
 
-| Feature | Decision |
-|---|---|
-| Buyer-Seller chat | Deferred |
-| Live commerce | Excluded |
-| Digital recharge and bill payment | Deferred |
-| Full voucher and campaign engine | Deferred |
-| Automated courier aggregator | Deferred |
-| Automated shipping labels | Deferred |
-| Multi-store checkout | Deferred |
-| Split shipments | Deferred |
-| Advanced analytics | Deferred |
-| Complex seller staff permissions | Deferred |
-| Real financial refund processing | Not part of simulation-only MVP |
-| Advanced offline conflict resolution | Separate implementation specification |
+All schema changes must be represented by version-controlled SQL migrations.
 
-Keep extension points where useful, but do not build unnecessary infrastructure for deferred capabilities.
+Local migration files and remote migration history must be reconciled.
+
+A local migration file does not prove deployment.
+
+A remote schema object does not prove that the corresponding local migration is reproducible.
+
+## 16.2 Before Any Migration
+
+Inspect:
+
+- Local migration files.
+- Remote migration history.
+- Actual remote schema.
+- Existing data and dependencies.
+- Functions and triggers.
+- Grants and policies.
+- Indexes and constraints.
+- Storage dependencies.
+
+Compare migration effects, not only filenames or version counts.
+
+## 16.3 Safe Migration Rules
+
+- Prefer additive migrations.
+- Preserve existing data.
+- Use explicit constraints and indexes.
+- Keep backfills bounded and recoverable.
+- Avoid long locks and unnecessary table rewrites.
+- Do not silently edit deployed migrations.
+- Use corrective migrations for deployed changes.
+- Never run `db reset` against live data.
+- Never blindly run `db push` when migration history is inconsistent.
+- Never delete or repair remote migration history without a verified reconciliation plan and explicit authorization.
+
+## 16.4 Migration Parity Status
+
+Migration parity is **NOT YET VERIFIED**.
+
+Previous reports of equal local and remote migration counts are not sufficient proof of parity.
+
+Verify:
+
+1. Every local migration against its remote counterpart.
+2. Duplicate or conflicting timestamps.
+3. Missing local or remote versions.
+4. Actual schema effects.
+5. Whether deployed changes are represented locally.
+6. Whether a clean environment can reproduce the intended schema.
+
+Do not claim local and remote schemas are identical until this comparison is complete.
 
 ---
 
-# 22. IMPLEMENTATION ORDER
+# 17. DATABASE TESTING AND SECURITY VALIDATION
 
-Implement the backend through controlled vertical slices.
+## 17.1 Test Strategy
 
-## Phase 03.1 — Baseline and Infrastructure
+Separate:
 
-- Inspect the existing Supabase project.
-- Inspect migration history.
-- Establish local Supabase workflow.
-- Confirm environment and secret handling.
-- Establish extension requirements.
-- Establish explicit grants and RLS baseline.
-
-## Phase 03.2 — Identity and Authorization
-
-- User profiles.
-- Buyer capability initialization.
-- Role assignments.
-- Store ownership.
-- Store membership.
-- Admin authorization helpers.
-- Initial RLS policies.
-
-## Phase 03.3 — Store and Catalog
-
-- Stores.
-- Store verification.
-- Operating schedules.
-- Categories.
-- Products.
-- Variants.
-- Product options.
-- Product images.
-- Moderation records.
-- Storage buckets and policies.
-
-## Phase 03.4 — Inventory
-
-- Inventory balances.
-- Reservations.
-- Stock movements.
-- Atomic inventory operations.
-- Concurrency tests.
-
-## Phase 03.5 — Buyer Shopping
-
-- Addresses.
-- Wishlists.
-- Carts.
-- Cart items.
-- Checkout validation.
-- Order creation.
-- Order snapshots.
-- Order history.
-
-## Phase 03.6 — Payment
-
-- Payment records.
-- Payment attempts.
-- Payment events.
-- Midtrans Snap Sandbox adapter.
-- MockPaymentProvider.
-- Webhook verification.
-- Idempotent payment processing.
-
-## Phase 03.7 — Fulfillment
-
-- Shipping options.
-- Local pickup.
-- Shipments.
-- Shipment events.
-- Seller order transitions.
-- Manual tracking.
-
-## Phase 03.8 — Returns and Reviews
-
-- Return requests.
-- Return items.
-- Simulation-only refunds.
-- Verified-purchase reviews.
-- Review uniqueness.
-- Moderation.
-
-## Phase 03.9 — Notifications and Admin
-
-- Notifications.
-- Device registrations.
-- FCM integration.
-- Moderation cases.
-- Admin audit logs.
-- Administrative trusted operations.
-
-## Phase 03.10 — Final Validation
-
-- Full migration replay.
-- RLS matrix.
-- Domain invariant tests.
-- Concurrency tests.
-- Payment tests.
-- Storage tests.
+- SQL/unit tests.
+- RLS behavioral tests.
+- Database integration tests.
+- Concurrency and rollback tests.
 - Edge Function tests.
-- Security advisors.
-- Performance review.
-- Specification-to-implementation traceability.
+- Midtrans Sandbox E2E.
+- Flutter repository and workflow tests.
 
-Do not proceed to broad feature implementation before the foundational backend contracts are stable.
+A passing SQL test does not prove the entire live integration works.
+
+## 17.2 RLS Test Matrix
+
+Test anonymous, authenticated owner, authenticated non-owner, Buyer, Seller, and Admin.
+
+Verify both allowed and denied operations.
+
+Use at least two real accounts for cross-account tests.
+
+## 17.3 Inventory and Checkout Tests
+
+Test:
+
+- Available and insufficient stock.
+- Concurrent checkout.
+- Duplicate checkout.
+- Reservation expiry.
+- Payment success.
+- Payment failure.
+- Cancellation.
+- Exact-once stock consumption and release.
+- Rollback when expected inventory rows are missing.
+
+## 17.4 Payment Tests
+
+Test:
+
+- Valid and invalid signatures.
+- Original `gross_amount` string handling.
+- Amount/currency mismatch.
+- Duplicate provider events.
+- Out-of-order events.
+- Fraud status.
+- Provider timeout.
+- Payment initiation replay.
+- Multiple payment attempts.
+- Cumulative and partial refund simulation.
+
+## 17.5 Storage Tests
+
+Test all permitted operations and cross-account denials.
+
+Verify that private objects cannot be read without authorization.
+
+## 17.6 Function Security Tests
+
+Review every SECURITY DEFINER function:
+
+- Owner.
+- `search_path`.
+- Execution grants.
+- Input validation.
+- Authorization.
+- Dynamic SQL safety.
+- Intended exposed roles.
+
+Do not classify functions as vulnerable solely because they use SECURITY DEFINER.
+
+## 17.7 Security Advisor Review
+
+Record each finding with:
+
+- Object and schema.
+- Finding category.
+- Ownership.
+- Actual exposure.
+- Exploitability assessment.
+- Remediation or accepted limitation.
+- Verification evidence.
+
+Do not mass-fix findings without understanding their impact.
 
 ---
 
-# 23. PHASE 03 ACCEPTANCE CRITERIA
+# 18. OPERATIONAL SECURITY AND MAINTAINABILITY
 
-Phase 03 is complete only when the following are satisfied.
+## 18.1 General Security
 
-## Database
+- Keep secrets out of client code and logs.
+- Use least privilege.
+- Validate untrusted inputs.
+- Preserve audit trails.
+- Apply safe timeouts and bounded retries.
+- Do not expose internal SQL errors or stack traces.
+- Protect personal and payment information.
 
-- [ ] Every approved domain entity has an explicit physical mapping.
-- [ ] Primary and foreign keys are defined.
-- [ ] Required unique constraints are enforced.
-- [ ] Required check constraints are enforced.
-- [ ] Indexes support important queries and RLS.
-- [ ] Historical transaction snapshots are protected.
-- [ ] Inventory consistency is database-enforced.
-- [ ] Payment and fulfillment lifecycles remain separate.
+## 18.2 SECURITY DEFINER
 
-## Authentication and Authorization
+Every SECURITY DEFINER function must have a documented purpose, trusted owner, safe `search_path`, limited execution grants, and explicit authorization checks.
 
-- [ ] Supabase Auth integration is documented and validated.
-- [ ] Buyer initialization is trusted.
-- [ ] Seller verification controls Seller capability.
-- [ ] Draft Store creation is supported.
-- [ ] Admin privilege cannot be self-assigned.
-- [ ] Store ownership and membership are enforced.
-- [ ] RLS is enabled on all exposed application tables.
-- [ ] Grants and policies are tested independently.
+Review anonymous and authenticated execution separately.
 
-## Backend Operations
+## 18.3 Audit and Logging
 
-- [ ] Order creation is atomic and idempotent.
+Use structured logs and correlation IDs across Flutter, Edge Functions, database operations, and provider requests.
+
+Do not log secrets or unnecessary personal/payment data.
+
+## 18.4 Performance
+
+Use bounded pagination, selective columns, query-plan review, appropriate indexes, efficient RLS helpers, and bounded background processing.
+
+Do not mass-add indexes or remove unused indexes without workload evidence.
+
+---
+
+# 19. LIVE IMPLEMENTATION STATUS AND REMAINING VERIFICATION
+
+This section records the known live baseline as of **2026-12-23**.
+
+## 19.1 Resolved Critical Issues
+
+### CRIT-01 — Payment amount validation
+
+Status: `RESOLVED / DEPLOYED / VERIFIED`.
+
+- Migration: `20261223014211_fix_process_payment_regex.sql`.
+- The payment amount validation regex was corrected.
+- `'200.00'` passes the intended decimal validation.
+- Integer values pass.
+- Invalid nonzero fractional values are rejected by the split-part guard.
+- Helper `_t_regex` had zero dependents, was rewritten with a bracket-class regex, uses `search_path=''`, and has execution revoked from PUBLIC, anon, and authenticated.
+
+### CRIT-02 — Payment and inventory atomicity
+
+Status: `RESOLVED / DEPLOYED / ACCEPTANCE TESTED`.
+
+- Migration: `20261223015026_fix_payment_atomicity.sql`.
+- Active payment processing locks relevant Payment, Order, and inventory records.
+- Expected balance rows are validated.
+- Reservation, balance, and stock movement changes are transactional.
+- Row counts are checked against expected distinct variants.
+- Mismatches raise exceptions and roll back.
+- Late-payment inventory processing validates aggregated variant quantities.
+- Acceptance tests: 24/24 passing.
+
+Full live concurrency and rollback E2E remains pending.
+
+### CRIT-03 — PostGIS extension-owned RLS finding
+
+Status: `ACCEPTED_PLATFORM_LIMITATION`.
+
+Do not attempt unsafe extension ownership changes or destructive workarounds.
+
+## 19.2 Resolved Major Issues
+
+The latest known implementation includes:
+
+| ID | Area | Known Result |
+|---|---|---|
+| MAJ-01 | Payment idempotency | Persisted key and uniqueness protections implemented; full Sandbox E2E pending |
+| MAJ-02 | Payment initiation | Order locking, replay handling, and race protection implemented |
+| MAJ-03 | Refund records | Multiple cumulative refunds supported; partial/full refund states supported |
+| MAJ-04 | Admin audit logs | Authenticated SELECT is protected by admin-only RLS; Buyer returns no rows |
+| MAJ-05 | SECURITY DEFINER | Fourteen application functions audited; safe search path and restricted grants verified |
+| MAJ-06 | Webhook event idempotency | Insert-first conflict handling implemented |
+| MAJ-07 | `_t_regex` | Zero dependents; rewritten and execution revoked from ordinary roles |
+
+Do not reintroduce already-resolved issues without new evidence.
+
+## 19.3 Edge Function Status
+
+- Midtrans webhook version 22 is the latest known active deployment.
+- `verify_jwt=false` is intentional for the public webhook endpoint.
+- Provider signature verification remains mandatory.
+- Full Sandbox transaction and webhook E2E remains pending.
+- Local-versus-deployed Edge Function source parity remains pending verification.
+
+## 19.4 Remaining Verification Items
+
+The following must not be marked complete without evidence:
+
+1. Local/remote migration parity.
+2. Local/deployed Edge Function source parity.
+3. Two-account RLS behavioral tests.
+4. Full Storage ownership and cross-account tests.
+5. Auth and OAuth integration verification.
+6. Database grants and column-level privilege review.
+7. Cron/scheduled job behavior and authorization.
+8. Flutter-to-backend CRUD and synchronization round-trip.
+9. Full Midtrans Sandbox E2E.
+10. Live database concurrency and rollback E2E.
+11. Final Security Advisor disposition.
+12. Documentation and implementation consistency.
+
+Record exact evidence, date, test result, and blocker for each item.
+
+---
+
+# 20. IMPLEMENTATION AND VERIFICATION ORDER
+
+For future Phase 03 work, follow this order:
+
+1. Inspect repository, project guidance, and Phase 01–02 contracts.
+2. Inspect actual live schema, migration history, policies, grants, functions, Storage, and Edge Functions.
+3. Build a gap matrix between specification, local implementation, and live implementation.
+4. Reconcile migrations without destructive history manipulation.
+5. Verify schema and constraints.
+6. Verify Auth, roles, RLS, grants, and SECURITY DEFINER functions.
+7. Verify Storage ownership and policies.
+8. Verify inventory, checkout, Order, and payment transactions.
+9. Verify Midtrans Sandbox initiation and webhook behavior.
+10. Verify Edge Function source/deployment parity.
+11. Run integration, security, concurrency, and Flutter tests.
+12. Update evidence, documentation, and acceptance status.
+
+Do not repeat resolved remediation work without identifying a new defect.
+
+---
+
+# 21. SUPABASE PLUGIN, SKILLS, MCP, AND CLI
+
+`AGENTS.md` is the authoritative guide for plugins, skills, MCP, and CLI.
+
+Before using Supabase tools:
+
+1. Read the mandatory Supabase skill.
+2. Discover currently available MCP tools.
+3. Confirm the correct project reference.
+4. Inspect tool permissions and operation impact.
+5. Prefer read-only inspection before modification.
+6. Use narrow SQL queries.
+7. Verify remote state after every authorized deployment.
+
+Follow the installed CLI version and official Supabase documentation.
+
+Never assume an old tool name, schema, or capability is still available.
+
+Never expose credentials in tool output or documentation.
+
+---
+
+# 22. FINAL ACCEPTANCE CRITERIA
+
+Phase 03 may be marked `IMPLEMENTATION_COMPLETE` only when the defined implementation scope exists.
+
+It may be marked `FINAL_VERIFIED` only when the required verification evidence is complete or every remaining limitation has been explicitly accepted.
+
+## 22.1 Database
+
+- [ ] Schema matches the approved Phase 02 domain model.
+- [ ] Relationships and constraints are enforced.
+- [ ] Historical snapshots are protected.
+- [ ] Migration history is reconciled.
+- [ ] Local and remote schema parity is verified.
+
+## 22.2 Security
+
+- [ ] Auth identity mapping works.
+- [ ] Buyer/Seller coexistence is supported.
+- [ ] Admin privilege is protected.
+- [ ] Application RLS is reviewed.
+- [ ] Grants and column write surfaces follow least privilege.
+- [ ] SECURITY DEFINER functions are audited.
+- [ ] Storage ownership is verified.
+- [ ] Cross-account denial tests pass.
+- [ ] Security Advisor findings are resolved or dispositioned.
+
+## 22.3 Transactions
+
+- [ ] Checkout is atomic and idempotent.
 - [ ] Inventory reservation is concurrency-safe.
-- [ ] Payment events are verified and deduplicated.
-- [ ] Order transitions are backend-controlled.
-- [ ] Shipment transitions are authorized.
-- [ ] Cancellation/refund is simulation-only.
-- [ ] Review eligibility is backend-enforced.
-- [ ] Admin operations are auditable.
+- [ ] Payment success consumes reservations exactly once.
+- [ ] Failure, expiry, and cancellation release reservations correctly.
+- [ ] Paid Orders cannot be invalidated by stale events.
+- [ ] Refund simulation cannot trigger real settlement.
 
-## Integrations
+## 22.4 Integrations
 
-- [ ] Midtrans Snap Sandbox adapter is defined.
-- [ ] MockPaymentProvider is available for development/testing.
-- [ ] No payment secret is exposed to Flutter.
-- [ ] FCM uses a provider abstraction.
-- [ ] Storage policies protect private documents and draft media.
-- [ ] External provider failures do not corrupt core database state.
+- [ ] Midtrans Sandbox initiation works.
+- [ ] Webhook signature verification is correct.
+- [ ] Provider fraud and status semantics are validated.
+- [ ] Duplicate and out-of-order events are safe.
+- [ ] Edge Function source and deployment are reconciled.
+- [ ] Required secrets are configured.
+- [ ] Storage authorization tests pass.
 
-## Engineering Quality
+## 22.5 Quality
 
-- [ ] Migrations are reproducible.
-- [ ] Local database validation succeeds.
-- [ ] RLS tests cover allowed and denied access.
-- [ ] Domain invariant tests pass.
-- [ ] Concurrency tests pass.
-- [ ] Supabase security advisors are reviewed.
-- [ ] No destructive remote operation is performed without authorization.
-- [ ] Documentation and implementation remain traceable.
+- [ ] SQL and RLS tests pass.
+- [ ] Two-account tests pass.
+- [ ] Checkout concurrency and rollback tests pass.
+- [ ] Payment and webhook tests pass.
+- [ ] Storage tests pass.
+- [ ] Flutter analysis and relevant tests pass.
+- [ ] Backend integration workflows pass.
+- [ ] Documentation matches implementation.
+
+## 22.6 Evidence Status
+
+Every acceptance item must distinguish:
+
+- `IMPLEMENTED`
+- `DEPLOYED`
+- `TESTED`
+- `VERIFIED`
+- `PENDING`
+- `BLOCKED`
+- `ACCEPTED_PLATFORM_LIMITATION`
+- `NOT_APPLICABLE`
+
+Deployment alone is not behavioral verification.
+
+A passing unit test is not proof of full live integration.
+
+A migration count is not proof of schema parity.
+
+A Security Advisor warning is not automatically proof of an exploitable vulnerability.
+
+Never claim final acceptance without evidence.
 
 ---
 
-# 24. FINAL ENGINEERING RULES
+# 23. FINAL ENGINEERING RULES
 
-1. Phase 01 and Phase 02 remain the authoritative product and domain baselines.
-2. This document translates those baselines into backend implementation contracts.
-3. REA research informs engineering decisions but never overrides approved Lokara requirements.
-4. PostgreSQL owns authoritative remote business data.
-5. RLS protects exposed records.
-6. Database constraints protect critical invariants.
-7. Trusted operations control financial, inventory, and lifecycle transitions.
-8. External integrations must remain behind provider abstractions.
-9. Payment and refund operations must follow the approved Sandbox and simulation-only scope.
-10. Historical Orders, Payments, Shipments, and audit records must remain consistent.
-11. All schema changes must be version-controlled through migrations.
-12. Never bypass security or consistency controls to accelerate development.
-13. Inspect the existing project before creating or changing infrastructure.
-14. Validate every meaningful implementation change.
-15. Update `context/PROGRESS_TRACKER.md` and relevant project documentation after meaningful work.
-
-**End of Phase 03 Database and Backend Specification.**
+1. Preserve Phase 01 product decisions and Phase 02 domain contracts.
+2. Treat the live Supabase project as an existing system with data and dependencies.
+3. Inspect before modifying.
+4. Never trust Flutter for authorization, prices, stock, or payment status.
+5. Use RLS and least-privilege grants.
+6. Keep sensitive transactions atomic and idempotent.
+7. Preserve historical financial and operational records.
+8. Keep Midtrans Sandbox only; Production payment is out of scope.
+9. Keep refunds simulated/manual; never call a real refund endpoint.
+10. Preserve PostGIS and its application dependencies.
+11. Do not use destructive extension, migration, or ownership workarounds.
+12. Do not weaken security to bypass implementation problems.
+13. Verify deployed behavior, not only source code or migration files.
+14. Keep local migrations, remote schema, Edge Functions, and documentation consistent.
+15. Do not restart already-resolved remediation without new evidence.
+16. Keep Phase 04–06 outside Phase 03 implementation scope.
+17. Follow `AGENTS.md` and the mandatory Supabase skill.
+18. Update `PROJECT_GUIDANCE.md` and `PROGRESS_TRACKER.md` when material implementation, deployment, verification, or blocker status changes.
+19. Never mark pending verification as complete.
+20. Never claim Phase 03 final acceptance without evidence.
